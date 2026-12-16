@@ -1,6 +1,6 @@
 # Прототип контекстных рекомендаций спортивных событий
 
-Status: ready-for-agent
+Status: resolved
 
 ## Задача
 
