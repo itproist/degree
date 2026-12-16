@@ -1,32 +1,9 @@
-# Issue tracker: Local Markdown
+# GitHub Issues
 
-Issues and specs for this repo live as markdown files in `.scratch/`.
+[Issues in itproist/degree](https://github.com/itproist/degree/issues) are the project tracker. [Issue #1](https://github.com/itproist/degree/issues/1) contains the prototype specification and links to the implementation issues.
 
-The current thesis map is [Контекстные рекомендации спортивных событий для «Лиги Ставок»](../../.scratch/sports-recs/map.md).
-
-## Conventions
-
-- One feature per directory: `.scratch/<feature-slug>/`
-- The spec is `.scratch/<feature-slug>/spec.md`
-- Implementation issues are one file per ticket at `.scratch/<feature-slug>/issues/<NN>-<slug>.md`, numbered from `01`, never a single combined tickets file
-- Triage state is recorded as a `Status:` line near the top of each issue file (see `triage-labels.md` for the role strings)
-- Comments and conversation history append to the bottom of the file under a `## Comments` heading
-
-## When a skill says "publish to the issue tracker"
-
-Create a new file under `.scratch/<feature-slug>/` (creating the directory if needed).
-
-## When a skill says "fetch the relevant ticket"
-
-Read the file at the referenced path. The user will normally pass the path or the issue number directly.
-
-## Wayfinding operations
-
-Used by `/wayfinder`. The **map** is a file with one **child** file per ticket. Wayfinder uses its own labels and statuses. Triage roles apply to implementation issues.
-
-- **Map**: `.scratch/<effort>/map.md` (the Notes / Decisions-so-far / Fog body).
-- **Child ticket**: `.scratch/<effort>/issues/NN-<slug>.md`, numbered from `01`, with the question in the body. A `Type:` line records the ticket type (`research`/`prototype`/`grilling`/`task`); a `Status:` line records `open`, `claimed`, or `resolved`.
-- **Blocking**: a `Blocked by: NN, NN` line near the top. A ticket is unblocked when every file it lists is `resolved`.
-- **Frontier**: scan `.scratch/<effort>/issues/` for files that are open, unblocked, and unclaimed; first by number wins.
-- **Claim**: set `Status: claimed` and save before any work.
-- **Resolve**: append the answer under an `## Answer` heading, set `Status: resolved`, then add a context pointer (gist + link) under the `## Decisions so far` heading in `map.md`.
+- Record specs and planning maps in GitHub issues. Create one sub-issue per implementation ticket or map question.
+- Record dependencies with **Blocked by**. Start with open, unblocked issues and claim work through the assignee or issue status.
+- Record decisions, verification, blockers and status updates on the relevant GitHub issue. Apply the [triage labels](triage-labels.md) to implementation issues.
+- Close a completed issue after verification. Reference the issue in the implementing change and use a closing keyword where appropriate.
+- Use the GitHub CLI when available or the GitHub web interface. Keep research notes and technical reference material in repository documentation.

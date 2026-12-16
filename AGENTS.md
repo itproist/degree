@@ -2,7 +2,7 @@
 
 ### Issue tracker
 
-Issues and Wayfinder maps are tracked as local Markdown files under `.scratch/`. See [issue-tracker.md](docs/agents/issue-tracker.md).
+Track all project work in [GitHub Issues](https://github.com/itproist/degree/issues). See [issue-tracker.md](docs/agents/issue-tracker.md).
 
 ### Triage labels
 
