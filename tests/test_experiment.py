@@ -21,8 +21,9 @@ def card(event_id, start=0, **kwargs):
                        START + start * MINUTE, START, **kwargs)
 
 
-def request(request_id, minute, *, end=105, session=None):
-    ranking = RankingRequest(START + minute * MINUTE, session_id=session or request_id)
+def request(request_id, minute, *, end=105, session=None, user=None):
+    ranking = RankingRequest(START + minute * MINUTE, session_id=session or request_id,
+                             user_id=user)
     return LoggedRequest(request_id, ranking, START + end * MINUTE)
 
 
@@ -95,6 +96,52 @@ class ExperimentTest(unittest.TestCase):
         self.assertEqual(periods["test"]["labels"]["observed"], 1)
         self.assertEqual(periods["test"]["labels"]["no_open"], 3)
         self.assertEqual(periods["test"]["slices"]["request"]["repeat"]["base"]["targets"], 0)
+
+    def test_requests_from_different_users_with_the_same_session_id_are_independent(self):
+        requests = (
+            request("first", 85, session="visit", user="a"),
+            request("other-user", 86, session="visit", user="b"),
+            request("repeat", 89, session="visit", user="a"),
+        )
+        interactions = (
+            interaction("first", "A", "impression", 85),
+            interaction("first", "A", "open", 87),
+            interaction("other-user", "A", "impression", 86),
+            interaction("other-user", "A", "open", 88),
+            interaction("repeat", "A", "impression", 89),
+            interaction("repeat", "A", "open", 90),
+        )
+        data = Dataset((card("A"),), requests, interactions, START, START + 100 * MINUTE)
+        test = run_experiment(data)["periods"]["test"]
+        self.assertEqual(test["labels"]["observed"], 3)
+        self.assertEqual(test["slices"]["request"]["first"]["base"]["targets"], 2)
+        self.assertEqual(test["slices"]["request"]["repeat"]["base"]["targets"], 1)
+
+    def test_bootstrap_groups_repeat_visits_by_user_and_anonymous_requests_by_session(self):
+        requests = (
+            request("first", 85, session="one", user="shared"),
+            request("second", 88, session="two", user="shared"),
+            request("anonymous", 91, session="shared"),
+            request("anonymous-repeat", 94, session="shared"),
+        )
+        interactions = tuple(
+            log
+            for logged in requests
+            for log in (
+                Interaction(logged.request_id, "A", "impression", logged.ranking.at, 1),
+                Interaction(logged.request_id, "A", "open", logged.ranking.at + MINUTE),
+            )
+        )
+        for size, expected in ((2, {"users": 1}), (4, {"users": 1, "sessions": 1})):
+            with self.subTest(requests=size):
+                data = Dataset((card("A"),), requests[:size], interactions[:2 * size],
+                               START, START + 100 * MINUTE)
+                test = run_experiment(data)["periods"]["test"]
+                comparison = test["context_minus_base"]
+                self.assertEqual(test["metrics"]["context"]["targets"], size)
+                self.assertEqual(comparison, {
+                    **expected, "mrr_difference": 0.0, "confidence_interval_95": [0.0, 0.0],
+                })
 
     def test_pairs_use_unique_eligible_alternatives_visible_strictly_before_open(self):
         requests = (request("train", 11), request("lost", 86), request("unknown", 91))
@@ -175,6 +222,23 @@ class ExperimentTest(unittest.TestCase):
             replay = subprocess.run([sys.executable, "-m", "sports_recs.experiment",
                                      "--input", str(journal)], capture_output=True)
             self.assertEqual(replay.returncode, 2)
+
+    def test_cli_preserves_input_catalog_when_an_output_uses_its_path(self):
+        sample = Path(__file__).resolve().parents[1] / "sports_recs" / "sample_catalog.json"
+        original = sample.read_bytes()
+        with tempfile.TemporaryDirectory() as output:
+            catalog = Path(output) / "catalog.json"
+            for flag in ("--output", "--log", "--benchmark"):
+                with self.subTest(flag=flag):
+                    catalog.write_bytes(original)
+                    result = subprocess.run(
+                        [sys.executable, "-m", "sports_recs.experiment", "--days", "1",
+                         "--bootstrap-samples", "2", "--repeats", "1",
+                         "--catalog", str(catalog), flag, str(catalog)],
+                        capture_output=True,
+                    )
+                    self.assertEqual(result.returncode, 2)
+                    self.assertEqual(catalog.read_bytes(), original)
 
     def test_cli_separates_timings_and_replays_saved_log(self):
         with tempfile.TemporaryDirectory() as output:

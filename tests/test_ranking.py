@@ -95,6 +95,19 @@ class RankingTests(TestCase):
         self.assertEqual((result.context[0].card.event_id, result.context[0].score),
                          (hockey.event_id, 5.0))
 
+    def test_unknown_local_offset_does_not_activate_evening_features(self):
+        evening = NOW + timedelta(hours=5)
+        event = card("match", starts_at=evening)
+        unknown = RankingRequest(evening)
+        known_utc = RankingRequest(evening, local_utc_offset_minutes=0)
+
+        self.assertIsNone(unknown.local_utc_offset_minutes)
+        for request, expected in ((unknown, 0.0), (known_utc, 1.0)):
+            with self.subTest(offset=request.local_utc_offset_minutes):
+                features = rank([event], request).candidates[0].context_features
+                self.assertEqual(features["evening_near_start"], expected)
+                self.assertEqual(features["evening_sport:Футбол"], expected)
+
     def test_empty_calendar_and_reasons_for_non_event_cards(self):
         season = card("season", kind="season_outcome", format="multiple", participants=())
         disabled = card("blocked", available=False)

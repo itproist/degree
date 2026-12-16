@@ -69,20 +69,31 @@ class DemoTests(unittest.TestCase):
         self.assertEqual(event_order(page, "base"), ["football-2", "ski-1", "hockey-1", "football-1"])
         self.assertEqual(event_order(page, "context"), ["hockey-1", "ski-1", "football-1", "football-2"])
 
-    def test_model_rejects_non_numeric_weights_before_starting_the_server(self):
+    def test_unavailable_models_fall_back_to_popularity_and_preserve_filters(self):
         with TemporaryDirectory() as directory:
-            model = Path(directory) / "quality.json"
-            model.write_text(json.dumps({"training": {"weights": {
+            directory = Path(directory)
+            invalid = directory / "invalid.json"
+            invalid.write_text(json.dumps({"training": {"weights": {
                 "base": {"starts_soon": "0"},
                 "context": {"session_sport_match": 1.0},
             }}}), encoding="utf-8")
-            process = subprocess.run(
-                [sys.executable, "-B", "-m", "sports_recs.demo", "--port", "0",
-                 "--model", str(model)], timeout=5, capture_output=True,
-            )
-        self.assertEqual(process.returncode, 2)
-        self.assertNotIn(b"http://", process.stdout)
-        self.assertIn(b"base.starts_soon", process.stderr)
+            overflowing = directory / "overflowing.json"
+            overflowing.write_text(json.dumps({"training": {"weights": {
+                "base": {"participant_count": 1.7e308},
+                "context": {"session_sport_match": 1.0},
+            }}}), encoding="utf-8")
+            for model in (directory / "missing.json", invalid, overflowing):
+                with self.subTest(model=model.name):
+                    with serve("--model", str(model)) as url:
+                        section = "sport?" + urlencode({"sport": "Футбол"})
+                        page = page_at(url, section)
+                        self.assertEqual(event_order(page, "popularity"), ["football-1", "football-2"])
+                        self.assertIn("Обученная модель недоступна", page)
+                        self.assertNotIn('id="base"', page)
+                        self.assertNotIn('id="context"', page)
+                        self.assertIn('name="finish" value="football-1"', page)
+                        finished = page_at(url, section + "&finish=football-1")
+                        self.assertEqual(event_order(finished, "popularity"), ["football-2"])
 
     def test_completion_removes_cards_and_reset_restores_the_calendar(self):
         with serve() as url:

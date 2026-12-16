@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import sys
 from collections import Counter
 from dataclasses import replace
 from datetime import datetime, timedelta
@@ -45,18 +46,20 @@ def _load_model(path):
     return {"base_weights": base, "context_weights": context}
 
 
-def _ranking_section(ranking, title, items, model_version, local_zone, event_url, previous=None):
+def _ranking_section(ranking, title, items, model_version, local_zone, event_url, *,
+                     previous=None, can_finish=False):
     rows = []
     for item in items:
         card = item.card
         delta_text = ""
         finish_button = ""
-        if previous is not None:
+        if can_finish:
             finish_button = (
                 f'<button class="finish" form="finish-event" name="finish" '
                 f'value="{escape(card.event_id)}" '
                 f'aria-label="Завершить событие «{escape(card.title)}»">Завершить</button>'
             )
+        if previous is not None:
             position = previous.get(card.event_id)
             if position is None:
                 delta_text = '<span class="delta moved">Вошло в топ‑10</span>'
@@ -119,8 +122,16 @@ def _page(calendar, at, session, completed, eligible, model, path, filters, open
         known = (*snapshot, *(item.card for item in excluded))
         wanted = {card.event_id for card in known if matching(card)}
         scoped_calendar = tuple(card for card in calendar if card.event_id in wanted)
-    result = rank(scoped_calendar, RankingRequest(at, device=device, actions=actions),
-                  openings, **model)
+    request = RankingRequest(at, device=device, actions=actions,
+                             local_utc_offset_minutes=int(at.utcoffset().total_seconds() // 60))
+    try:
+        result = rank(scoped_calendar, request, openings, **(model or {}))
+    except ArithmeticError:
+        if not model:
+            raise
+        model = None
+        result = rank(scoped_calendar, request, openings)
+    fallback = model is None
     input_cards = (*[item.card for item in result.candidates],
                    *[item.card for item in result.excluded])
     reasons = Counter(item.reason for item in result.excluded)
@@ -141,25 +152,30 @@ def _page(calendar, at, session, completed, eligible, model, path, filters, open
         return url("/event", event=event)
     popularity = _ranking_section(
         "popularity", "По популярности", result.popularity, result.model_versions["popularity"],
-        at.tzinfo, event_url,
+        at.tzinfo, event_url, can_finish=fallback,
     )
     base = _ranking_section(
         "base", "Базовая модель", result.base, result.model_versions["base"], at.tzinfo, event_url,
     ) if model else ""
-    layout = "rankings trained" if model else "rankings"
-    comparison = result.base if model else result.popularity
-    context = _ranking_section(
-        "context", "Связанные события" if current else "С учётом контекста",
-        result.context, result.model_versions["context"], at.tzinfo, event_url,
-        previous={item.card.event_id: item.position for item in comparison},
-    )
-    method = (
-        "Базовая и контекстная модели используют веса из отчёта. "
-        "Сдвиг показывает изменение позиции относительно базовой модели."
-        if model else
-        "Контекстное правило работает без обученных весов. "
-        "Сдвиг показывает изменение позиции относительно выдачи по популярности."
-    )
+    layout = "rankings"
+    context = ""
+    if fallback:
+        layout += " fallback"
+        method = "Обученная модель недоступна. Показана выдача по популярности."
+    else:
+        comparison = result.base if model else result.popularity
+        context = _ranking_section(
+            "context", "Связанные события" if current else "С учётом контекста",
+            result.context, result.model_versions["context"], at.tzinfo, event_url,
+            previous={item.card.event_id: item.position for item in comparison}, can_finish=True,
+        )
+        if model:
+            layout += " trained"
+            method = ("Базовая и контекстная модели используют веса из отчёта. "
+                      "Сдвиг показывает изменение позиции относительно базовой модели.")
+        else:
+            method = ("Контекстное правило работает без обученных весов. "
+                      "Сдвиг показывает изменение позиции относительно выдачи по популярности.")
     options = "".join(
         f'<button name="session" value="{key}" aria-pressed="{str(key == session).lower()}">'
         f'{label}</button>' for key, label in _SESSIONS.items()
@@ -191,6 +207,7 @@ def _page(calendar, at, session, completed, eligible, model, path, filters, open
     )
     finished_list = f"<ul>{finished_notes}</ul>" if finished_notes else ""
     timestamp = at.isoformat(sep=" ", timespec="seconds")
+    comparison_ranking = result.popularity if fallback else result.context
     return f"""<!doctype html>
 <html lang="ru">
 <head>
@@ -227,7 +244,8 @@ def _page(calendar, at, session, completed, eligible, model, path, filters, open
         из {len(result.candidates) + len(result.excluded)} карточек</p>
       <p>Турниров на входе {len({(card.sport, card.tournament) for card in input_cards})},
         среди кандидатов {len({(item.card.sport, item.card.tournament) for item in result.candidates})},
-        в контекстной выдаче {len({(item.card.sport, item.card.tournament) for item in result.context})}</p>
+        в {'выдаче по популярности' if fallback else 'контекстной выдаче'}
+        {len({(item.card.sport, item.card.tournament) for item in comparison_ranking})}</p>
       {f"<p>Исключения. {explanation}</p>" if explanation else ""}
       {finished_list}
     </section>
@@ -299,9 +317,15 @@ def main():
     parser.add_argument("--at", type=datetime.fromisoformat, default=SAMPLE_AT,
                         help="Время снимка ISO 8601 со смещением")
     args = parser.parse_args()
+    model = {}
+    if args.model:
+        try:
+            model = _load_model(args.model)
+        except (OSError, ValueError, OverflowError) as error:
+            print(f"Обученная модель недоступна. {error}", file=sys.stderr)
+            model = None
     try:
         calendar = load_catalog(args.catalog) if args.catalog else sample_catalog()
-        model = _load_model(args.model) if args.model else {}
         result = rank(calendar, RankingRequest(args.at))
         eligible = {entry.card.event_id: entry.card for entry in result.candidates}
         handler = partial(_Handler, calendar=calendar, at=args.at, eligible=eligible, model=model)

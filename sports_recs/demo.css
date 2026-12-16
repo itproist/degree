@@ -172,7 +172,7 @@ button[aria-pressed="true"] {
 .finish { padding: 0.28rem 0.45rem; color: var(--green); }
 .empty { padding: 1rem 1.15rem; color: var(--quiet); }
 
-.rankings.trained { grid-template-columns: minmax(0, 1fr); }
+.rankings.trained, .rankings.fallback { grid-template-columns: minmax(0, 1fr); }
 
 @media (min-width: 68rem) {
     .rankings.trained { grid-template-columns: repeat(3, minmax(0, 1fr)); }

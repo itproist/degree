@@ -6,7 +6,7 @@ from collections import Counter
 from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
-from math import log1p
+from math import isfinite, log1p
 from pathlib import Path
 
 
@@ -68,14 +68,10 @@ class RankingRequest:
     session_id: str | None = None
 
     def __post_init__(self):
-        offset = self.at.utcoffset()
         object.__setattr__(self, "at", _utc(self.at))
         object.__setattr__(self, "actions", tuple(self.actions))
         minutes = self.local_utc_offset_minutes
-        if minutes is None:
-            minutes = int(offset.total_seconds() // 60)
-            object.__setattr__(self, "local_utc_offset_minutes", minutes)
-        if not -1440 < minutes < 1440:
+        if minutes is not None and not -1440 < minutes < 1440:
             raise ValueError("Смещение местного времени должно быть меньше суток")
         if self.k < 0:
             raise ValueError("Число мест должно быть неотрицательным")
@@ -188,8 +184,10 @@ def _features(card, request, popularity, prior_sport, prior_tournament, last_act
         "prior_sport": log1p(prior_sport),
         "prior_tournament": log1p(prior_tournament),
     }
-    local = request.at + timedelta(minutes=request.local_utc_offset_minutes)
-    evening = 18 <= local.hour < 24
+    evening = False
+    if request.local_utc_offset_minutes is not None:
+        local = request.at + timedelta(minutes=request.local_utc_offset_minutes)
+        evening = local.hour >= 18
     tournament_match = last_action is not None and last_action.tournament == card.tournament
     context = {
         **base,
@@ -212,6 +210,8 @@ def score_candidates(candidates, feature_set, weights, k):
                                 for name, value in getattr(item, feature_set).items())
         for item in candidates
     }
+    if not all(map(isfinite, scores.values())):
+        raise ArithmeticError("Модель вернула неконечную оценку")
     return _order((item.card for item in candidates), scores, k)
 
 
@@ -337,7 +337,10 @@ def main():
     try:
         actions = (SessionAction(args.at - timedelta(minutes=1), sport=sport),) if sport else ()
         calendar = load_catalog(args.catalog) if args.catalog else sample_catalog()
-        result = rank(calendar, RankingRequest(args.at, k=args.k, actions=actions))
+        offset = args.at.utcoffset()
+        minutes = int(offset.total_seconds() // 60) if offset is not None else None
+        result = rank(calendar, RankingRequest(args.at, k=args.k, actions=actions,
+                                              local_utc_offset_minutes=minutes))
     except (OSError, ValueError) as error:
         parser.error(str(error))
 
