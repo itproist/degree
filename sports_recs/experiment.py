@@ -8,12 +8,12 @@ import random
 from collections import Counter, defaultdict
 from dataclasses import asdict, dataclass, replace
 from datetime import datetime, timedelta, timezone
-from math import exp
 from pathlib import Path
 from statistics import mean, median
 from time import perf_counter_ns
 
 from .experiment_data import DATA_VERSION, SCENARIOS, Dataset, LoggedRequest, generate_dataset, load_dataset
+from .pairwise import fit_pairwise
 from .ranking import (
     DEVICE_SPORT_PREFIX, TIME_SPORT_PREFIX, CardVersion, Opening, RankingRequest, RankingResult,
     load_catalog, rank, score_candidates,
@@ -161,24 +161,8 @@ def _training_pairs(observations):
 def _fit(pairs, feature_set, excluded=(), excluded_prefixes=()):
     feature_pairs = [(getattr(positive, feature_set), getattr(negative, feature_set))
                      for positive, negative in pairs]
-    features = {name for pair in feature_pairs for candidate in pair for name in candidate}
-    names = sorted(name for name in features if name not in excluded
-                   and not name.startswith(excluded_prefixes))
-    differences = [
-        tuple(positive.get(name, 0.0) - negative.get(name, 0.0) for name in names)
-        for positive, negative in feature_pairs
-    ]
-    weights = [0.0] * len(names)
-    for _ in range(EPOCHS):
-        gradient = [0.0] * len(names)
-        for values in differences:
-            margin = sum(weight * value for weight, value in zip(weights, values))
-            factor = 1.0 / (1.0 + exp(max(-700.0, min(700.0, margin))))
-            for index, value in enumerate(values):
-                gradient[index] += factor * value
-        weights = [weight + LEARNING_RATE * (update / len(pairs) - L2 * weight)
-                   for weight, update in zip(weights, gradient)]
-    return dict(zip(names, weights))
+    return fit_pairwise(feature_pairs, epochs=EPOCHS, learning_rate=LEARNING_RATE, l2=L2,
+                        excluded=excluded, excluded_prefixes=excluded_prefixes)
 
 
 def _ranked_ids(row, models):

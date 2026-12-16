@@ -95,6 +95,9 @@ class Candidate:
     card: CardVersion
     base_features: dict[str, float]
     context_features: dict[str, float]
+    interest: tuple[float, float, float] | None = None
+    profile: str | None = None
+    session_evidence: float = 0.0
 
 
 @dataclass(frozen=True)
@@ -330,7 +333,7 @@ def main():
     parser.add_argument("--at", type=datetime.fromisoformat, default=SAMPLE_AT,
                         help="Время запроса ISO 8601 со смещением")
     parser.add_argument("--session", choices=("none", "football", "hockey"), default="none",
-                        help="Учебная сессия без действий, с футболом или с хоккеем")
+                        help="Демонстрационная сессия без действий, с футболом или с хоккеем")
     parser.add_argument("--k", type=int, default=10, help="Число мест в каждой выдаче")
     args = parser.parse_args()
     sport = {"football": "Футбол", "hockey": "Хоккей"}.get(args.session)

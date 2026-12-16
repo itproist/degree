@@ -1,0 +1,4477 @@
+{
+  "source": "синтетический сценарий context",
+  "seed": 42,
+  "periods": {
+    "start": "2026-09-07T00:00:00+00:00",
+    "validation_start": "2026-09-27T00:00:00+00:00",
+    "test_start": "2026-10-04T00:00:00+00:00",
+    "end": "2026-10-12T00:00:00+00:00"
+  },
+  "protocol": {
+    "k": 5,
+    "window_minutes": 30,
+    "min_weekly_bets": 101,
+    "min_sports": 2,
+    "bootstrap_samples": 1000,
+    "max_sampled_alternatives": 8,
+    "epochs": 20,
+    "learning_rate": 0.2,
+    "trees": {
+      "iterations": 24,
+      "depth": 2,
+      "learning_rate": 0.15,
+      "l2": 1.0,
+      "max_bins": 8,
+      "min_leaf": 8
+    }
+  },
+  "cohort_users": 8,
+  "eligible_catalog_events": 192,
+  "query_counts": {
+    "train": {
+      "requests": 400,
+      "no_bet": 30,
+      "available_target": 370,
+      "unavailable_target": 0
+    },
+    "validation": {
+      "requests": 140,
+      "no_bet": 18,
+      "available_target": 122,
+      "unavailable_target": 0
+    },
+    "test": {
+      "requests": 160,
+      "outside_cohort": 32,
+      "no_bet": 14,
+      "available_target": 114,
+      "unavailable_target": 0
+    }
+  },
+  "training_pairs": 2960,
+  "validation_grid": [
+    {
+      "half_life_days": 7,
+      "l2": 0.01,
+      "queries": 122,
+      "hit_rate_at_5": 0.2786885245901639,
+      "mrr_at_5": 0.1180327868852459
+    },
+    {
+      "half_life_days": 7,
+      "l2": 0.1,
+      "queries": 122,
+      "hit_rate_at_5": 0.2459016393442623,
+      "mrr_at_5": 0.10751366120218579
+    },
+    {
+      "half_life_days": 30,
+      "l2": 0.01,
+      "queries": 122,
+      "hit_rate_at_5": 0.2459016393442623,
+      "mrr_at_5": 0.125
+    },
+    {
+      "half_life_days": 30,
+      "l2": 0.1,
+      "queries": 122,
+      "hit_rate_at_5": 0.23770491803278687,
+      "mrr_at_5": 0.11775956284153005
+    },
+    {
+      "half_life_days": 60,
+      "l2": 0.01,
+      "queries": 122,
+      "hit_rate_at_5": 0.23770491803278687,
+      "mrr_at_5": 0.12295081967213115
+    },
+    {
+      "half_life_days": 60,
+      "l2": 0.1,
+      "queries": 122,
+      "hit_rate_at_5": 0.22950819672131148,
+      "mrr_at_5": 0.12308743169398907
+    }
+  ],
+  "parameters": {
+    "half_life_days": 7,
+    "l2": 0.01
+  },
+  "test_metrics": {
+    "popularity": {
+      "queries": 114,
+      "hit_rate_at_5": 0.23684210526315788,
+      "mrr_at_5": 0.11125730994152047,
+      "recommended_events": 47,
+      "catalog_coverage_at_5": 0.24479166666666666
+    },
+    "history_rule": {
+      "queries": 114,
+      "hit_rate_at_5": 0.2631578947368421,
+      "mrr_at_5": 0.1340643274853801,
+      "recommended_events": 95,
+      "catalog_coverage_at_5": 0.4947916666666667
+    },
+    "context_rule": {
+      "queries": 114,
+      "hit_rate_at_5": 0.47368421052631576,
+      "mrr_at_5": 0.2415204678362573,
+      "recommended_events": 147,
+      "catalog_coverage_at_5": 0.765625
+    },
+    "line_or_popularity": {
+      "queries": 114,
+      "hit_rate_at_5": 0.23684210526315788,
+      "mrr_at_5": 0.11125730994152047,
+      "recommended_events": 47,
+      "catalog_coverage_at_5": 0.24479166666666666
+    },
+    "history_pairwise": {
+      "queries": 114,
+      "hit_rate_at_5": 0.2631578947368421,
+      "mrr_at_5": 0.12105263157894737,
+      "recommended_events": 119,
+      "catalog_coverage_at_5": 0.6197916666666666
+    },
+    "context_pairwise": {
+      "queries": 114,
+      "hit_rate_at_5": 0.49122807017543857,
+      "mrr_at_5": 0.2535087719298246,
+      "recommended_events": 181,
+      "catalog_coverage_at_5": 0.9427083333333334
+    },
+    "without_time": {
+      "queries": 114,
+      "hit_rate_at_5": 0.5175438596491229,
+      "mrr_at_5": 0.25160818713450295,
+      "recommended_events": 179,
+      "catalog_coverage_at_5": 0.9322916666666666
+    },
+    "without_device": {
+      "queries": 114,
+      "hit_rate_at_5": 0.49122807017543857,
+      "mrr_at_5": 0.25204678362573096,
+      "recommended_events": 175,
+      "catalog_coverage_at_5": 0.9114583333333334
+    },
+    "without_actions": {
+      "queries": 114,
+      "hit_rate_at_5": 0.22807017543859648,
+      "mrr_at_5": 0.10964912280701754,
+      "recommended_events": 175,
+      "catalog_coverage_at_5": 0.9114583333333334
+    },
+    "history_trees": {
+      "queries": 114,
+      "hit_rate_at_5": 0.2631578947368421,
+      "mrr_at_5": 0.12456140350877193,
+      "recommended_events": 106,
+      "catalog_coverage_at_5": 0.5520833333333334
+    },
+    "context_trees": {
+      "queries": 114,
+      "hit_rate_at_5": 0.6052631578947368,
+      "mrr_at_5": 0.3431286549707602,
+      "recommended_events": 180,
+      "catalog_coverage_at_5": 0.9375
+    },
+    "trees_without_time": {
+      "queries": 114,
+      "hit_rate_at_5": 0.6228070175438597,
+      "mrr_at_5": 0.3507309941520468,
+      "recommended_events": 174,
+      "catalog_coverage_at_5": 0.90625
+    },
+    "trees_without_device": {
+      "queries": 114,
+      "hit_rate_at_5": 0.6140350877192983,
+      "mrr_at_5": 0.34649122807017546,
+      "recommended_events": 177,
+      "catalog_coverage_at_5": 0.921875
+    },
+    "trees_without_actions": {
+      "queries": 114,
+      "hit_rate_at_5": 0.24561403508771928,
+      "mrr_at_5": 0.11271929824561404,
+      "recommended_events": 139,
+      "catalog_coverage_at_5": 0.7239583333333334
+    }
+  },
+  "reference_distribution": {
+    "recorded_order": 0,
+    "popularity_distinguishes": 114,
+    "start_time_tiebreak": 0
+  },
+  "depth_analysis": {
+    "observed_targets": 114,
+    "available_targets": 114,
+    "target_recall": 1.0,
+    "depths": [
+      {
+        "k": 1,
+        "history_hits": 7,
+        "context_hits": 13
+      },
+      {
+        "k": 3,
+        "history_hits": 17,
+        "context_hits": 46
+      },
+      {
+        "k": 5,
+        "history_hits": 30,
+        "context_hits": 56
+      },
+      {
+        "k": 10,
+        "history_hits": 61,
+        "context_hits": 71
+      }
+    ]
+  },
+  "paired_comparisons": {
+    "context_vs_history": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": 0.22807017543859648,
+      "mrr_difference": 0.1324561403508772,
+      "hit_rate_ci95": [
+        0.14285714285714285,
+        0.31361507582515613
+      ],
+      "mrr_ci95": [
+        0.08347341840497262,
+        0.1814558163396178
+      ]
+    },
+    "context_rule_vs_history_rule": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": 0.21052631578947367,
+      "mrr_difference": 0.1074561403508772,
+      "hit_rate_ci95": [
+        0.125,
+        0.2982456140350877
+      ],
+      "mrr_ci95": [
+        0.06070312499999999,
+        0.16186127002288328
+      ]
+    },
+    "history_vs_reference": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": 0.02631578947368421,
+      "mrr_difference": 0.0097953216374269,
+      "hit_rate_ci95": [
+        -0.05129310344827587,
+        0.11607142857142858
+      ],
+      "mrr_ci95": [
+        -0.037643678160919535,
+        0.06850518341307815
+      ]
+    },
+    "context_vs_reference": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": 0.2543859649122807,
+      "mrr_difference": 0.14225146198830407,
+      "hit_rate_ci95": [
+        0.18914695945945947,
+        0.3070854680950163
+      ],
+      "mrr_ci95": [
+        0.08576867816091953,
+        0.19881324404761905
+      ]
+    },
+    "context_vs_without_time": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": -0.02631578947368421,
+      "mrr_difference": 0.0019005847953216374,
+      "hit_rate_ci95": [
+        -0.05172413793103449,
+        -0.008547008547008548
+      ],
+      "mrr_ci95": [
+        -0.008908045977011492,
+        0.018120632763975155
+      ]
+    },
+    "context_vs_without_device": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": 0.0,
+      "mrr_difference": 0.0014619883040935674,
+      "hit_rate_ci95": [
+        -0.026321611551001396,
+        0.02564102564102564
+      ],
+      "mrr_ci95": [
+        -0.005073576150521231,
+        0.007834757834757835
+      ]
+    },
+    "context_vs_without_actions": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": 0.2631578947368421,
+      "mrr_difference": 0.143859649122807,
+      "hit_rate_ci95": [
+        0.16510008340283572,
+        0.3628914967295114
+      ],
+      "mrr_ci95": [
+        0.09502076540909796,
+        0.18908554572271385
+      ]
+    },
+    "trees_context_vs_history": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": 0.34210526315789475,
+      "mrr_difference": 0.21856725146198833,
+      "hit_rate_ci95": [
+        0.23930678466076696,
+        0.4513274336283185
+      ],
+      "mrr_ci95": [
+        0.14898561276794037,
+        0.2863053097345133
+      ]
+    },
+    "trees_vs_linear_history": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": 0.0,
+      "mrr_difference": 0.0035087719298245606,
+      "hit_rate_ci95": [
+        -0.08851532869785082,
+        0.09912162162162162
+      ],
+      "mrr_ci95": [
+        -0.06016908212560386,
+        0.06549086186994998
+      ]
+    },
+    "trees_vs_linear_context": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": 0.11403508771929824,
+      "mrr_difference": 0.08961988304093567,
+      "hit_rate_ci95": [
+        0.05172413793103449,
+        0.18584070796460178
+      ],
+      "mrr_ci95": [
+        0.034449400299850066,
+        0.13559252332689833
+      ]
+    },
+    "trees_context_vs_without_time": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": -0.017543859649122806,
+      "mrr_difference": -0.00760233918128655,
+      "hit_rate_ci95": [
+        -0.05264322310200279,
+        0.026548672566371685
+      ],
+      "mrr_ci95": [
+        -0.030459770114942525,
+        0.014583333333333332
+      ]
+    },
+    "trees_context_vs_without_device": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": -0.008771929824561403,
+      "mrr_difference": -0.0033625730994152046,
+      "hit_rate_ci95": [
+        -0.02678571428571428,
+        0.0
+      ],
+      "mrr_ci95": [
+        -0.007957957957957958,
+        0.0
+      ]
+    },
+    "trees_context_vs_without_actions": {
+      "users": 8,
+      "queries": 114,
+      "hit_rate_difference": 0.35964912280701755,
+      "mrr_difference": 0.2304093567251462,
+      "hit_rate_ci95": [
+        0.2844219717064545,
+        0.4414414414414414
+      ],
+      "mrr_ci95": [
+        0.1754203195012663,
+        0.2843686778884147
+      ]
+    }
+  },
+  "slices": [
+    {
+      "dimension": "actions",
+      "value": "no",
+      "context": {
+        "queries": 21,
+        "hit_rate_at_5": 0.19047619047619047,
+        "mrr_at_5": 0.1111111111111111
+      },
+      "history": {
+        "queries": 21,
+        "hit_rate_at_5": 0.19047619047619047,
+        "mrr_at_5": 0.08492063492063492
+      }
+    },
+    {
+      "dimension": "actions",
+      "value": "yes",
+      "context": {
+        "queries": 93,
+        "hit_rate_at_5": 0.5591397849462365,
+        "mrr_at_5": 0.285663082437276
+      },
+      "history": {
+        "queries": 93,
+        "hit_rate_at_5": 0.27956989247311825,
+        "mrr_at_5": 0.1292114695340502
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-04",
+      "context": {
+        "queries": 12,
+        "hit_rate_at_5": 0.5,
+        "mrr_at_5": 0.2569444444444444
+      },
+      "history": {
+        "queries": 12,
+        "hit_rate_at_5": 0.16666666666666666,
+        "mrr_at_5": 0.06944444444444445
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-05",
+      "context": {
+        "queries": 15,
+        "hit_rate_at_5": 0.26666666666666666,
+        "mrr_at_5": 0.15
+      },
+      "history": {
+        "queries": 15,
+        "hit_rate_at_5": 0.3333333333333333,
+        "mrr_at_5": 0.16
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-06",
+      "context": {
+        "queries": 13,
+        "hit_rate_at_5": 0.6153846153846154,
+        "mrr_at_5": 0.2692307692307692
+      },
+      "history": {
+        "queries": 13,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-07",
+      "context": {
+        "queries": 15,
+        "hit_rate_at_5": 0.6666666666666666,
+        "mrr_at_5": 0.2911111111111111
+      },
+      "history": {
+        "queries": 15,
+        "hit_rate_at_5": 0.4,
+        "mrr_at_5": 0.1711111111111111
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-08",
+      "context": {
+        "queries": 16,
+        "hit_rate_at_5": 0.25,
+        "mrr_at_5": 0.14583333333333334
+      },
+      "history": {
+        "queries": 16,
+        "hit_rate_at_5": 0.375,
+        "mrr_at_5": 0.13958333333333334
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-09",
+      "context": {
+        "queries": 14,
+        "hit_rate_at_5": 0.5714285714285714,
+        "mrr_at_5": 0.26785714285714285
+      },
+      "history": {
+        "queries": 14,
+        "hit_rate_at_5": 0.14285714285714285,
+        "mrr_at_5": 0.09523809523809523
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-10",
+      "context": {
+        "queries": 16,
+        "hit_rate_at_5": 0.4375,
+        "mrr_at_5": 0.27291666666666664
+      },
+      "history": {
+        "queries": 16,
+        "hit_rate_at_5": 0.4375,
+        "mrr_at_5": 0.20208333333333334
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-11",
+      "context": {
+        "queries": 13,
+        "hit_rate_at_5": 0.6923076923076923,
+        "mrr_at_5": 0.40384615384615385
+      },
+      "history": {
+        "queries": 13,
+        "hit_rate_at_5": 0.15384615384615385,
+        "mrr_at_5": 0.09230769230769231
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Баскетбол",
+      "context": {
+        "queries": 12,
+        "hit_rate_at_5": 0.4166666666666667,
+        "mrr_at_5": 0.2708333333333333
+      },
+      "history": {
+        "queries": 12,
+        "hit_rate_at_5": 0.08333333333333333,
+        "mrr_at_5": 0.08333333333333333
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Теннис",
+      "context": {
+        "queries": 16,
+        "hit_rate_at_5": 0.3125,
+        "mrr_at_5": 0.125
+      },
+      "history": {
+        "queries": 16,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Футбол",
+      "context": {
+        "queries": 35,
+        "hit_rate_at_5": 0.5714285714285714,
+        "mrr_at_5": 0.27476190476190476
+      },
+      "history": {
+        "queries": 35,
+        "hit_rate_at_5": 0.14285714285714285,
+        "mrr_at_5": 0.05285714285714286
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Хоккей",
+      "context": {
+        "queries": 51,
+        "hit_rate_at_5": 0.5098039215686274,
+        "mrr_at_5": 0.2751633986928105
+      },
+      "history": {
+        "queries": 51,
+        "hit_rate_at_5": 0.47058823529411764,
+        "mrr_at_5": 0.21470588235294116
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Баскетбол / Лига Востока",
+      "context": {
+        "queries": 12,
+        "hit_rate_at_5": 0.4166666666666667,
+        "mrr_at_5": 0.2708333333333333
+      },
+      "history": {
+        "queries": 12,
+        "hit_rate_at_5": 0.08333333333333333,
+        "mrr_at_5": 0.08333333333333333
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Теннис / Открытый кубок",
+      "context": {
+        "queries": 16,
+        "hit_rate_at_5": 0.3125,
+        "mrr_at_5": 0.125
+      },
+      "history": {
+        "queries": 16,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Футбол / Кубок Севера",
+      "context": {
+        "queries": 17,
+        "hit_rate_at_5": 0.5294117647058824,
+        "mrr_at_5": 0.29411764705882354
+      },
+      "history": {
+        "queries": 17,
+        "hit_rate_at_5": 0.058823529411764705,
+        "mrr_at_5": 0.011764705882352941
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Футбол / Лига Юга",
+      "context": {
+        "queries": 18,
+        "hit_rate_at_5": 0.6111111111111112,
+        "mrr_at_5": 0.2564814814814815
+      },
+      "history": {
+        "queries": 18,
+        "hit_rate_at_5": 0.2222222222222222,
+        "mrr_at_5": 0.09166666666666667
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Хоккей / Городская лига",
+      "context": {
+        "queries": 32,
+        "hit_rate_at_5": 0.46875,
+        "mrr_at_5": 0.25364583333333335
+      },
+      "history": {
+        "queries": 32,
+        "hit_rate_at_5": 0.40625,
+        "mrr_at_5": 0.21822916666666667
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Хоккей / Зимний кубок",
+      "context": {
+        "queries": 19,
+        "hit_rate_at_5": 0.5789473684210527,
+        "mrr_at_5": 0.31140350877192985
+      },
+      "history": {
+        "queries": 19,
+        "hit_rate_at_5": 0.5789473684210527,
+        "mrr_at_5": 0.20877192982456141
+      }
+    }
+  ],
+  "tree_slices": [
+    {
+      "dimension": "actions",
+      "value": "no",
+      "context": {
+        "queries": 21,
+        "hit_rate_at_5": 0.2857142857142857,
+        "mrr_at_5": 0.1365079365079365
+      },
+      "history": {
+        "queries": 21,
+        "hit_rate_at_5": 0.14285714285714285,
+        "mrr_at_5": 0.08095238095238096
+      }
+    },
+    {
+      "dimension": "actions",
+      "value": "yes",
+      "context": {
+        "queries": 93,
+        "hit_rate_at_5": 0.6774193548387096,
+        "mrr_at_5": 0.3897849462365591
+      },
+      "history": {
+        "queries": 93,
+        "hit_rate_at_5": 0.2903225806451613,
+        "mrr_at_5": 0.13440860215053763
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-04",
+      "context": {
+        "queries": 12,
+        "hit_rate_at_5": 0.6666666666666666,
+        "mrr_at_5": 0.4513888888888889
+      },
+      "history": {
+        "queries": 12,
+        "hit_rate_at_5": 0.16666666666666666,
+        "mrr_at_5": 0.0625
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-05",
+      "context": {
+        "queries": 15,
+        "hit_rate_at_5": 0.4666666666666667,
+        "mrr_at_5": 0.21888888888888888
+      },
+      "history": {
+        "queries": 15,
+        "hit_rate_at_5": 0.26666666666666666,
+        "mrr_at_5": 0.10555555555555556
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-06",
+      "context": {
+        "queries": 13,
+        "hit_rate_at_5": 0.6153846153846154,
+        "mrr_at_5": 0.40384615384615385
+      },
+      "history": {
+        "queries": 13,
+        "hit_rate_at_5": 0.46153846153846156,
+        "mrr_at_5": 0.19487179487179487
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-07",
+      "context": {
+        "queries": 15,
+        "hit_rate_at_5": 0.7333333333333333,
+        "mrr_at_5": 0.5
+      },
+      "history": {
+        "queries": 15,
+        "hit_rate_at_5": 0.4,
+        "mrr_at_5": 0.24888888888888888
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-08",
+      "context": {
+        "queries": 16,
+        "hit_rate_at_5": 0.5,
+        "mrr_at_5": 0.24479166666666666
+      },
+      "history": {
+        "queries": 16,
+        "hit_rate_at_5": 0.25,
+        "mrr_at_5": 0.11666666666666667
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-09",
+      "context": {
+        "queries": 14,
+        "hit_rate_at_5": 0.7857142857142857,
+        "mrr_at_5": 0.4464285714285714
+      },
+      "history": {
+        "queries": 14,
+        "hit_rate_at_5": 0.07142857142857142,
+        "mrr_at_5": 0.023809523809523808
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-10",
+      "context": {
+        "queries": 16,
+        "hit_rate_at_5": 0.5,
+        "mrr_at_5": 0.20833333333333334
+      },
+      "history": {
+        "queries": 16,
+        "hit_rate_at_5": 0.375,
+        "mrr_at_5": 0.19166666666666665
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-10-11",
+      "context": {
+        "queries": 13,
+        "hit_rate_at_5": 0.6153846153846154,
+        "mrr_at_5": 0.3205128205128205
+      },
+      "history": {
+        "queries": 13,
+        "hit_rate_at_5": 0.07692307692307693,
+        "mrr_at_5": 0.02564102564102564
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Баскетбол",
+      "context": {
+        "queries": 12,
+        "hit_rate_at_5": 0.5,
+        "mrr_at_5": 0.3194444444444444
+      },
+      "history": {
+        "queries": 12,
+        "hit_rate_at_5": 0.16666666666666666,
+        "mrr_at_5": 0.04861111111111111
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Теннис",
+      "context": {
+        "queries": 16,
+        "hit_rate_at_5": 0.6875,
+        "mrr_at_5": 0.2760416666666667
+      },
+      "history": {
+        "queries": 16,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Футбол",
+      "context": {
+        "queries": 35,
+        "hit_rate_at_5": 0.6571428571428571,
+        "mrr_at_5": 0.36523809523809525
+      },
+      "history": {
+        "queries": 35,
+        "hit_rate_at_5": 0.34285714285714286,
+        "mrr_at_5": 0.1742857142857143
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Хоккей",
+      "context": {
+        "queries": 51,
+        "hit_rate_at_5": 0.5686274509803921,
+        "mrr_at_5": 0.3545751633986928
+      },
+      "history": {
+        "queries": 51,
+        "hit_rate_at_5": 0.3137254901960784,
+        "mrr_at_5": 0.14738562091503268
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Баскетбол / Лига Востока",
+      "context": {
+        "queries": 12,
+        "hit_rate_at_5": 0.5,
+        "mrr_at_5": 0.3194444444444444
+      },
+      "history": {
+        "queries": 12,
+        "hit_rate_at_5": 0.16666666666666666,
+        "mrr_at_5": 0.04861111111111111
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Теннис / Открытый кубок",
+      "context": {
+        "queries": 16,
+        "hit_rate_at_5": 0.6875,
+        "mrr_at_5": 0.2760416666666667
+      },
+      "history": {
+        "queries": 16,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Футбол / Кубок Севера",
+      "context": {
+        "queries": 17,
+        "hit_rate_at_5": 0.7058823529411765,
+        "mrr_at_5": 0.3696078431372549
+      },
+      "history": {
+        "queries": 17,
+        "hit_rate_at_5": 0.17647058823529413,
+        "mrr_at_5": 0.09803921568627451
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Футбол / Лига Юга",
+      "context": {
+        "queries": 18,
+        "hit_rate_at_5": 0.6111111111111112,
+        "mrr_at_5": 0.3611111111111111
+      },
+      "history": {
+        "queries": 18,
+        "hit_rate_at_5": 0.5,
+        "mrr_at_5": 0.2462962962962963
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Хоккей / Городская лига",
+      "context": {
+        "queries": 32,
+        "hit_rate_at_5": 0.5,
+        "mrr_at_5": 0.3203125
+      },
+      "history": {
+        "queries": 32,
+        "hit_rate_at_5": 0.25,
+        "mrr_at_5": 0.11822916666666666
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Хоккей / Зимний кубок",
+      "context": {
+        "queries": 19,
+        "hit_rate_at_5": 0.6842105263157895,
+        "mrr_at_5": 0.41228070175438597
+      },
+      "history": {
+        "queries": 19,
+        "hit_rate_at_5": 0.42105263157894735,
+        "mrr_at_5": 0.19649122807017544
+      }
+    }
+  ],
+  "tree_examples": {
+    "improved": {
+      "request": "27-4-0",
+      "target": "Синтетическое событие 28.4",
+      "target_top_5_positions": {
+        "popularity": 5,
+        "history_rule": null,
+        "context_rule": null,
+        "line_or_popularity": 5,
+        "history_pairwise": null,
+        "context_pairwise": null,
+        "without_time": null,
+        "without_device": null,
+        "without_actions": null,
+        "history_trees": null,
+        "context_trees": 1,
+        "trees_without_time": 1,
+        "trees_without_device": 1,
+        "trees_without_actions": null
+      },
+      "top_5": {
+        "popularity": [
+          {
+            "title": "Синтетическое событие 28.7",
+            "score": 2.6390573296152584
+          },
+          {
+            "title": "Синтетическое событие 28.9",
+            "score": 2.302585092994046
+          },
+          {
+            "title": "Синтетическое событие 28.10",
+            "score": 2.302585092994046
+          },
+          {
+            "title": "Синтетическое событие 28.15",
+            "score": 2.302585092994046
+          },
+          {
+            "title": "Синтетическое событие 28.4",
+            "score": 2.1972245773362196
+          }
+        ],
+        "history_rule": [
+          {
+            "title": "Синтетическое событие 28.7",
+            "score": 11.155610953574344
+          },
+          {
+            "title": "Синтетическое событие 28.20",
+            "score": 10.78055846140012
+          },
+          {
+            "title": "Синтетическое событие 28.2",
+            "score": 10.70400873113064
+          },
+          {
+            "title": "Синтетическое событие 28.8",
+            "score": 10.608339767795117
+          },
+          {
+            "title": "Синтетическое событие 28.1",
+            "score": 10.564744454824078
+          }
+        ],
+        "context_rule": [
+          {
+            "title": "Синтетическое событие 28.7",
+            "score": 11.242152891646953
+          },
+          {
+            "title": "Синтетическое событие 28.20",
+            "score": 10.86710039947273
+          },
+          {
+            "title": "Синтетическое событие 28.2",
+            "score": 10.79055066920325
+          },
+          {
+            "title": "Синтетическое событие 28.8",
+            "score": 10.694881705867726
+          },
+          {
+            "title": "Синтетическое событие 28.1",
+            "score": 10.651286392896687
+          }
+        ],
+        "line_or_popularity": [
+          {
+            "title": "Синтетическое событие 28.7",
+            "score": 2.6390573296152584
+          },
+          {
+            "title": "Синтетическое событие 28.9",
+            "score": 2.302585092994046
+          },
+          {
+            "title": "Синтетическое событие 28.10",
+            "score": 2.302585092994046
+          },
+          {
+            "title": "Синтетическое событие 28.15",
+            "score": 2.302585092994046
+          },
+          {
+            "title": "Синтетическое событие 28.4",
+            "score": 2.1972245773362196
+          }
+        ],
+        "history_pairwise": [
+          {
+            "title": "Синтетическое событие 28.1",
+            "score": 0.8058349980307393
+          },
+          {
+            "title": "Синтетическое событие 28.13",
+            "score": 0.8058044123061013
+          },
+          {
+            "title": "Синтетическое событие 28.19",
+            "score": 0.8057915511710062
+          },
+          {
+            "title": "Синтетическое событие 28.14",
+            "score": 0.7991925463170283
+          },
+          {
+            "title": "Синтетическое событие 28.8",
+            "score": 0.7936680630826165
+          }
+        ],
+        "context_pairwise": [
+          {
+            "title": "Синтетическое событие 28.1",
+            "score": 0.8865931295625766
+          },
+          {
+            "title": "Синтетическое событие 28.13",
+            "score": 0.8865640302889524
+          },
+          {
+            "title": "Синтетическое событие 28.19",
+            "score": 0.8865517941986297
+          },
+          {
+            "title": "Синтетическое событие 28.14",
+            "score": 0.8797502509517905
+          },
+          {
+            "title": "Синтетическое событие 28.8",
+            "score": 0.8765005567825048
+          }
+        ],
+        "without_time": [
+          {
+            "title": "Синтетическое событие 28.17",
+            "score": 0.845500824951148
+          },
+          {
+            "title": "Синтетическое событие 28.11",
+            "score": 0.8338432716659406
+          },
+          {
+            "title": "Синтетическое событие 28.1",
+            "score": 0.822872583255989
+          },
+          {
+            "title": "Синтетическое событие 28.13",
+            "score": 0.8228451480822891
+          },
+          {
+            "title": "Синтетическое событие 28.19",
+            "score": 0.8228336117371644
+          }
+        ],
+        "without_device": [
+          {
+            "title": "Синтетическое событие 28.1",
+            "score": 0.8889846928546687
+          },
+          {
+            "title": "Синтетическое событие 28.13",
+            "score": 0.8889563938373227
+          },
+          {
+            "title": "Синтетическое событие 28.19",
+            "score": 0.8889444942505236
+          },
+          {
+            "title": "Синтетическое событие 28.14",
+            "score": 0.8821442980931652
+          },
+          {
+            "title": "Синтетическое событие 28.8",
+            "score": 0.8779940616081575
+          }
+        ],
+        "without_actions": [
+          {
+            "title": "Синтетическое событие 28.1",
+            "score": 0.8728156083254042
+          },
+          {
+            "title": "Синтетическое событие 28.13",
+            "score": 0.8727823499888563
+          },
+          {
+            "title": "Синтетическое событие 28.19",
+            "score": 0.872768365034619
+          },
+          {
+            "title": "Синтетическое событие 28.14",
+            "score": 0.8661271389843693
+          },
+          {
+            "title": "Синтетическое событие 28.8",
+            "score": 0.8628665718504633
+          }
+        ],
+        "history_trees": [
+          {
+            "title": "Синтетическое событие 28.5",
+            "score": 0.5010551996769318
+          },
+          {
+            "title": "Синтетическое событие 28.23",
+            "score": 0.5010551996769318
+          },
+          {
+            "title": "Синтетическое событие 28.11",
+            "score": 0.4415999148876202
+          },
+          {
+            "title": "Синтетическое событие 28.2",
+            "score": 0.39328393232944453
+          },
+          {
+            "title": "Синтетическое событие 28.8",
+            "score": 0.39328393232944453
+          }
+        ],
+        "context_trees": [
+          {
+            "title": "Синтетическое событие 28.4",
+            "score": 1.0145545292842848
+          },
+          {
+            "title": "Синтетическое событие 28.10",
+            "score": 1.0145545292842848
+          },
+          {
+            "title": "Синтетическое событие 28.16",
+            "score": 1.0145545292842848
+          },
+          {
+            "title": "Синтетическое событие 28.22",
+            "score": 1.0145545292842848
+          },
+          {
+            "title": "Синтетическое событие 28.1",
+            "score": -0.1622565619230232
+          }
+        ],
+        "trees_without_time": [
+          {
+            "title": "Синтетическое событие 28.4",
+            "score": 1.0286507449631581
+          },
+          {
+            "title": "Синтетическое событие 28.10",
+            "score": 1.0286507449631581
+          },
+          {
+            "title": "Синтетическое событие 28.16",
+            "score": 1.0286507449631581
+          },
+          {
+            "title": "Синтетическое событие 28.22",
+            "score": 1.0286507449631581
+          },
+          {
+            "title": "Синтетическое событие 28.5",
+            "score": -0.09368894066085405
+          }
+        ],
+        "trees_without_device": [
+          {
+            "title": "Синтетическое событие 28.4",
+            "score": 0.965693059261065
+          },
+          {
+            "title": "Синтетическое событие 28.10",
+            "score": 0.965693059261065
+          },
+          {
+            "title": "Синтетическое событие 28.16",
+            "score": 0.965693059261065
+          },
+          {
+            "title": "Синтетическое событие 28.22",
+            "score": 0.965693059261065
+          },
+          {
+            "title": "Синтетическое событие 28.1",
+            "score": -0.11081053397843985
+          }
+        ],
+        "trees_without_actions": [
+          {
+            "title": "Синтетическое событие 28.1",
+            "score": 0.28304739108104704
+          },
+          {
+            "title": "Синтетическое событие 28.2",
+            "score": 0.28304739108104704
+          },
+          {
+            "title": "Синтетическое событие 28.7",
+            "score": 0.28304739108104704
+          },
+          {
+            "title": "Синтетическое событие 28.8",
+            "score": 0.28304739108104704
+          },
+          {
+            "title": "Синтетическое событие 28.13",
+            "score": 0.28304739108104704
+          }
+        ]
+      }
+    },
+    "worsened": {
+      "request": "29-1-1",
+      "target": "Синтетическое событие 30.21",
+      "target_top_5_positions": {
+        "popularity": null,
+        "history_rule": null,
+        "context_rule": null,
+        "line_or_popularity": null,
+        "history_pairwise": null,
+        "context_pairwise": null,
+        "without_time": null,
+        "without_device": null,
+        "without_actions": null,
+        "history_trees": 1,
+        "context_trees": null,
+        "trees_without_time": null,
+        "trees_without_device": null,
+        "trees_without_actions": null
+      },
+      "top_5": {
+        "popularity": [
+          {
+            "title": "Синтетическое событие 30.4",
+            "score": 2.70805020110221
+          },
+          {
+            "title": "Синтетическое событие 30.22",
+            "score": 2.4849066497880004
+          },
+          {
+            "title": "Синтетическое событие 30.1",
+            "score": 2.3978952727983707
+          },
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 2.302585092994046
+          },
+          {
+            "title": "Синтетическое событие 30.14",
+            "score": 2.302585092994046
+          }
+        ],
+        "history_rule": [
+          {
+            "title": "Синтетическое событие 30.4",
+            "score": 10.690824619814247
+          },
+          {
+            "title": "Синтетическое событие 30.22",
+            "score": 10.516083573557365
+          },
+          {
+            "title": "Синтетическое событие 30.16",
+            "score": 10.3197053822101
+          },
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 10.109006549280826
+          },
+          {
+            "title": "Синтетическое событие 30.14",
+            "score": 10.094446583793337
+          }
+        ],
+        "context_rule": [
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 12.153241419526733
+          },
+          {
+            "title": "Синтетическое событие 30.14",
+            "score": 12.138681454039244
+          },
+          {
+            "title": "Синтетическое событие 30.8",
+            "score": 11.988963872460442
+          },
+          {
+            "title": "Синтетическое событие 30.20",
+            "score": 11.775785206656124
+          },
+          {
+            "title": "Синтетическое событие 30.1",
+            "score": 10.827511642103842
+          }
+        ],
+        "line_or_popularity": [
+          {
+            "title": "Синтетическое событие 30.4",
+            "score": 2.70805020110221
+          },
+          {
+            "title": "Синтетическое событие 30.22",
+            "score": 2.4849066497880004
+          },
+          {
+            "title": "Синтетическое событие 30.1",
+            "score": 2.3978952727983707
+          },
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 2.302585092994046
+          },
+          {
+            "title": "Синтетическое событие 30.14",
+            "score": 2.302585092994046
+          }
+        ],
+        "history_pairwise": [
+          {
+            "title": "Синтетическое событие 30.3",
+            "score": 0.7611810740968945
+          },
+          {
+            "title": "Синтетическое событие 30.10",
+            "score": 0.7546849033247218
+          },
+          {
+            "title": "Синтетическое событие 30.15",
+            "score": 0.750743304058448
+          },
+          {
+            "title": "Синтетическое событие 30.16",
+            "score": 0.7400728856913662
+          },
+          {
+            "title": "Синтетическое событие 30.19",
+            "score": 0.7297461350505038
+          }
+        ],
+        "context_pairwise": [
+          {
+            "title": "Синтетическое событие 30.20",
+            "score": 1.232007081860945
+          },
+          {
+            "title": "Синтетическое событие 30.8",
+            "score": 1.2259984404220647
+          },
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 1.2213303746397395
+          },
+          {
+            "title": "Синтетическое событие 30.14",
+            "score": 1.2212302846877952
+          },
+          {
+            "title": "Синтетическое событие 30.19",
+            "score": 0.970687734559751
+          }
+        ],
+        "without_time": [
+          {
+            "title": "Синтетическое событие 30.20",
+            "score": 1.2435346151945785
+          },
+          {
+            "title": "Синтетическое событие 30.8",
+            "score": 1.2353314448006687
+          },
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 1.2289615933806457
+          },
+          {
+            "title": "Синтетическое событие 30.14",
+            "score": 1.2288672272719705
+          },
+          {
+            "title": "Синтетическое событие 30.19",
+            "score": 0.9846135528371179
+          }
+        ],
+        "without_device": [
+          {
+            "title": "Синтетическое событие 30.20",
+            "score": 1.203617377904501
+          },
+          {
+            "title": "Синтетическое событие 30.8",
+            "score": 1.195926567051559
+          },
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 1.189953912848103
+          },
+          {
+            "title": "Синтетическое событие 30.14",
+            "score": 1.1898565754601393
+          },
+          {
+            "title": "Синтетическое событие 30.19",
+            "score": 0.9445379775002964
+          }
+        ],
+        "without_actions": [
+          {
+            "title": "Синтетическое событие 30.20",
+            "score": 0.7417839948722346
+          },
+          {
+            "title": "Синтетическое событие 30.19",
+            "score": 0.7398458174306466
+          },
+          {
+            "title": "Синтетическое событие 30.8",
+            "score": 0.7357630751866338
+          },
+          {
+            "title": "Синтетическое событие 30.13",
+            "score": 0.7351468393535703
+          },
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 0.7310844277990026
+          }
+        ],
+        "history_trees": [
+          {
+            "title": "Синтетическое событие 30.21",
+            "score": 0.2542042782463458
+          },
+          {
+            "title": "Синтетическое событие 30.13",
+            "score": 0.24761702963636983
+          },
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 0.2273593162959853
+          },
+          {
+            "title": "Синтетическое событие 30.7",
+            "score": 0.2273593162959853
+          },
+          {
+            "title": "Синтетическое событие 30.8",
+            "score": 0.2273593162959853
+          }
+        ],
+        "context_trees": [
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 1.4892245938982709
+          },
+          {
+            "title": "Синтетическое событие 30.8",
+            "score": 1.4892245938982709
+          },
+          {
+            "title": "Синтетическое событие 30.14",
+            "score": 1.321813995194902
+          },
+          {
+            "title": "Синтетическое событие 30.20",
+            "score": 1.321813995194902
+          },
+          {
+            "title": "Синтетическое событие 30.1",
+            "score": -0.1622565619230232
+          }
+        ],
+        "trees_without_time": [
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 1.455064266648473
+          },
+          {
+            "title": "Синтетическое событие 30.8",
+            "score": 1.455064266648473
+          },
+          {
+            "title": "Синтетическое событие 30.14",
+            "score": 1.2960191718219358
+          },
+          {
+            "title": "Синтетическое событие 30.20",
+            "score": 1.2960191718219358
+          },
+          {
+            "title": "Синтетическое событие 30.1",
+            "score": -0.1487423452794683
+          }
+        ],
+        "trees_without_device": [
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 1.4916366631442102
+          },
+          {
+            "title": "Синтетическое событие 30.8",
+            "score": 1.4916366631442102
+          },
+          {
+            "title": "Синтетическое событие 30.14",
+            "score": 1.3242260644408417
+          },
+          {
+            "title": "Синтетическое событие 30.20",
+            "score": 1.3242260644408417
+          },
+          {
+            "title": "Синтетическое событие 30.1",
+            "score": -0.11081053397843985
+          }
+        ],
+        "trees_without_actions": [
+          {
+            "title": "Синтетическое событие 30.11",
+            "score": 0.7312849731641137
+          },
+          {
+            "title": "Синтетическое событие 30.17",
+            "score": 0.512653312004273
+          },
+          {
+            "title": "Синтетическое событие 30.1",
+            "score": 0.3062657079411118
+          },
+          {
+            "title": "Синтетическое событие 30.2",
+            "score": 0.3062657079411118
+          },
+          {
+            "title": "Синтетическое событие 30.7",
+            "score": 0.3062657079411118
+          }
+        ]
+      }
+    }
+  },
+  "example": {
+    "request": "27-1-1",
+    "target": "Синтетическое событие 28.17",
+    "target_top_5_positions": {
+      "popularity": null,
+      "history_rule": null,
+      "context_rule": null,
+      "line_or_popularity": null,
+      "history_pairwise": null,
+      "context_pairwise": 1,
+      "without_time": 4,
+      "without_device": 1,
+      "without_actions": null,
+      "history_trees": null,
+      "context_trees": 3,
+      "trees_without_time": 3,
+      "trees_without_device": 3,
+      "trees_without_actions": null
+    },
+    "top_5": {
+      "popularity": [
+        {
+          "title": "Синтетическое событие 28.7",
+          "score": 2.6390573296152584
+        },
+        {
+          "title": "Синтетическое событие 28.10",
+          "score": 2.4849066497880004
+        },
+        {
+          "title": "Синтетическое событие 28.4",
+          "score": 2.302585092994046
+        },
+        {
+          "title": "Синтетическое событие 28.9",
+          "score": 2.302585092994046
+        },
+        {
+          "title": "Синтетическое событие 28.15",
+          "score": 2.302585092994046
+        }
+      ],
+      "history_rule": [
+        {
+          "title": "Синтетическое событие 28.10",
+          "score": 10.38412353580929
+        },
+        {
+          "title": "Синтетическое событие 28.4",
+          "score": 10.263984306095663
+        },
+        {
+          "title": "Синтетическое событие 28.7",
+          "score": 10.226645115124233
+        },
+        {
+          "title": "Синтетическое событие 28.9",
+          "score": 10.197584079829632
+        },
+        {
+          "title": "Синтетическое событие 28.15",
+          "score": 10.19132037798184
+        }
+      ],
+      "context_rule": [
+        {
+          "title": "Синтетическое событие 28.10",
+          "score": 10.482507408051639
+        },
+        {
+          "title": "Синтетическое событие 28.4",
+          "score": 10.362368178338013
+        },
+        {
+          "title": "Синтетическое событие 28.7",
+          "score": 10.314851349475589
+        },
+        {
+          "title": "Синтетическое событие 28.9",
+          "score": 10.295967952071981
+        },
+        {
+          "title": "Синтетическое событие 28.15",
+          "score": 10.28970425022419
+        }
+      ],
+      "line_or_popularity": [
+        {
+          "title": "Синтетическое событие 28.7",
+          "score": 2.6390573296152584
+        },
+        {
+          "title": "Синтетическое событие 28.10",
+          "score": 2.4849066497880004
+        },
+        {
+          "title": "Синтетическое событие 28.4",
+          "score": 2.302585092994046
+        },
+        {
+          "title": "Синтетическое событие 28.9",
+          "score": 2.302585092994046
+        },
+        {
+          "title": "Синтетическое событие 28.15",
+          "score": 2.302585092994046
+        }
+      ],
+      "history_pairwise": [
+        {
+          "title": "Синтетическое событие 28.16",
+          "score": 0.7348887657919237
+        },
+        {
+          "title": "Синтетическое событие 28.14",
+          "score": 0.7330455239704606
+        },
+        {
+          "title": "Синтетическое событие 28.22",
+          "score": 0.7300548928037656
+        },
+        {
+          "title": "Синтетическое событие 28.21",
+          "score": 0.7284274238310069
+        },
+        {
+          "title": "Синтетическое событие 28.8",
+          "score": 0.7275537690900583
+        }
+      ],
+      "context_pairwise": [
+        {
+          "title": "Синтетическое событие 28.17",
+          "score": 0.8768005836412771
+        },
+        {
+          "title": "Синтетическое событие 28.11",
+          "score": 0.868257805058055
+        },
+        {
+          "title": "Синтетическое событие 28.5",
+          "score": 0.8574940417567023
+        },
+        {
+          "title": "Синтетическое событие 28.23",
+          "score": 0.857370839132402
+        },
+        {
+          "title": "Синтетическое событие 28.14",
+          "score": 0.7599770252003744
+        }
+      ],
+      "without_time": [
+        {
+          "title": "Синтетическое событие 28.16",
+          "score": 0.7734890747092812
+        },
+        {
+          "title": "Синтетическое событие 28.22",
+          "score": 0.769613562756997
+        },
+        {
+          "title": "Синтетическое событие 28.21",
+          "score": 0.7668699335883378
+        },
+        {
+          "title": "Синтетическое событие 28.17",
+          "score": 0.7638634637589594
+        },
+        {
+          "title": "Синтетическое событие 28.4",
+          "score": 0.763311527411304
+        }
+      ],
+      "without_device": [
+        {
+          "title": "Синтетическое событие 28.17",
+          "score": 0.8390764316552966
+        },
+        {
+          "title": "Синтетическое событие 28.11",
+          "score": 0.828164805549234
+        },
+        {
+          "title": "Синтетическое событие 28.5",
+          "score": 0.8144166785334357
+        },
+        {
+          "title": "Синтетическое событие 28.23",
+          "score": 0.8142968640924583
+        },
+        {
+          "title": "Синтетическое событие 28.14",
+          "score": 0.7642322511425353
+        }
+      ],
+      "without_actions": [
+        {
+          "title": "Синтетическое событие 28.14",
+          "score": 0.7434638232967719
+        },
+        {
+          "title": "Синтетическое событие 28.8",
+          "score": 0.7402388443539315
+        },
+        {
+          "title": "Синтетическое событие 28.2",
+          "score": 0.7374645787016821
+        },
+        {
+          "title": "Синтетическое событие 28.20",
+          "score": 0.7348053463975638
+        },
+        {
+          "title": "Синтетическое событие 28.13",
+          "score": 0.7237149592771309
+        }
+      ],
+      "history_trees": [
+        {
+          "title": "Синтетическое событие 28.7",
+          "score": 0.2909774156302018
+        },
+        {
+          "title": "Синтетическое событие 28.16",
+          "score": 0.2542042782463458
+        },
+        {
+          "title": "Синтетическое событие 28.21",
+          "score": 0.2542042782463458
+        },
+        {
+          "title": "Синтетическое событие 28.22",
+          "score": 0.2542042782463458
+        },
+        {
+          "title": "Синтетическое событие 28.13",
+          "score": 0.24761702963636983
+        }
+      ],
+      "context_trees": [
+        {
+          "title": "Синтетическое событие 28.5",
+          "score": 1.6543793333505004
+        },
+        {
+          "title": "Синтетическое событие 28.11",
+          "score": 1.6543793333505004
+        },
+        {
+          "title": "Синтетическое событие 28.17",
+          "score": 1.4869687346471314
+        },
+        {
+          "title": "Синтетическое событие 28.23",
+          "score": 1.4869687346471314
+        },
+        {
+          "title": "Синтетическое событие 28.3",
+          "score": -0.1622565619230232
+        }
+      ],
+      "trees_without_time": [
+        {
+          "title": "Синтетическое событие 28.5",
+          "score": 1.441870381581843
+        },
+        {
+          "title": "Синтетическое событие 28.11",
+          "score": 1.441870381581843
+        },
+        {
+          "title": "Синтетическое событие 28.17",
+          "score": 1.1514150586221232
+        },
+        {
+          "title": "Синтетическое событие 28.23",
+          "score": 1.1004076876855748
+        },
+        {
+          "title": "Синтетическое событие 28.1",
+          "score": -0.1487423452794683
+        }
+      ],
+      "trees_without_device": [
+        {
+          "title": "Синтетическое событие 28.5",
+          "score": 1.6055178633272802
+        },
+        {
+          "title": "Синтетическое событие 28.11",
+          "score": 1.6055178633272802
+        },
+        {
+          "title": "Синтетическое событие 28.17",
+          "score": 1.4381072646239117
+        },
+        {
+          "title": "Синтетическое событие 28.23",
+          "score": 1.4381072646239117
+        },
+        {
+          "title": "Синтетическое событие 28.3",
+          "score": -0.17368685149509516
+        }
+      ],
+      "trees_without_actions": [
+        {
+          "title": "Синтетическое событие 28.5",
+          "score": 0.4477715476243042
+        },
+        {
+          "title": "Синтетическое событие 28.11",
+          "score": 0.3881341654197891
+        },
+        {
+          "title": "Синтетическое событие 28.1",
+          "score": 0.27822331826784863
+        },
+        {
+          "title": "Синтетическое событие 28.2",
+          "score": 0.27822331826784863
+        },
+        {
+          "title": "Синтетическое событие 28.7",
+          "score": 0.27822331826784863
+        }
+      ]
+    }
+  },
+  "worse_example": {
+    "request": "30-5-0",
+    "target": "Синтетическое событие 31.8",
+    "target_top_5_positions": {
+      "popularity": null,
+      "history_rule": null,
+      "context_rule": null,
+      "line_or_popularity": null,
+      "history_pairwise": 1,
+      "context_pairwise": 5,
+      "without_time": 5,
+      "without_device": 5,
+      "without_actions": 4,
+      "history_trees": null,
+      "context_trees": null,
+      "trees_without_time": null,
+      "trees_without_device": null,
+      "trees_without_actions": null
+    },
+    "top_5": {
+      "popularity": [
+        {
+          "title": "Синтетическое событие 31.22",
+          "score": 2.70805020110221
+        },
+        {
+          "title": "Синтетическое событие 31.20",
+          "score": 2.3978952727983707
+        },
+        {
+          "title": "Синтетическое событие 31.13",
+          "score": 2.302585092994046
+        },
+        {
+          "title": "Синтетическое событие 31.3",
+          "score": 2.1972245773362196
+        },
+        {
+          "title": "Синтетическое событие 31.12",
+          "score": 2.1972245773362196
+        }
+      ],
+      "history_rule": [
+        {
+          "title": "Синтетическое событие 31.20",
+          "score": 10.871735352875938
+        },
+        {
+          "title": "Синтетическое событие 31.13",
+          "score": 10.76595548849858
+        },
+        {
+          "title": "Синтетическое событие 31.14",
+          "score": 10.650572127057874
+        },
+        {
+          "title": "Синтетическое событие 31.7",
+          "score": 10.51828173228482
+        },
+        {
+          "title": "Синтетическое событие 31.19",
+          "score": 10.51449657500803
+        }
+      ],
+      "context_rule": [
+        {
+          "title": "Синтетическое событие 31.12",
+          "score": 12.120114727911542
+        },
+        {
+          "title": "Синтетическое событие 31.6",
+          "score": 11.554501312409169
+        },
+        {
+          "title": "Синтетическое событие 31.18",
+          "score": 11.34926671883578
+        },
+        {
+          "title": "Синтетическое событие 31.24",
+          "score": 11.347632336269193
+        },
+        {
+          "title": "Синтетическое событие 31.20",
+          "score": 10.957849546843002
+        }
+      ],
+      "line_or_popularity": [
+        {
+          "title": "Синтетическое событие 31.22",
+          "score": 2.70805020110221
+        },
+        {
+          "title": "Синтетическое событие 31.20",
+          "score": 2.3978952727983707
+        },
+        {
+          "title": "Синтетическое событие 31.13",
+          "score": 2.302585092994046
+        },
+        {
+          "title": "Синтетическое событие 31.3",
+          "score": 2.1972245773362196
+        },
+        {
+          "title": "Синтетическое событие 31.12",
+          "score": 2.1972245773362196
+        }
+      ],
+      "history_pairwise": [
+        {
+          "title": "Синтетическое событие 31.8",
+          "score": 0.8200681345076604
+        },
+        {
+          "title": "Синтетическое событие 31.1",
+          "score": 0.8053460971385633
+        },
+        {
+          "title": "Синтетическое событие 31.2",
+          "score": 0.7951794609913294
+        },
+        {
+          "title": "Синтетическое событие 31.7",
+          "score": 0.7852229701920929
+        },
+        {
+          "title": "Синтетическое событие 31.19",
+          "score": 0.7851956206102433
+        }
+      ],
+      "context_pairwise": [
+        {
+          "title": "Синтетическое событие 31.18",
+          "score": 1.3623518151049563
+        },
+        {
+          "title": "Синтетическое событие 31.24",
+          "score": 1.3623405798260892
+        },
+        {
+          "title": "Синтетическое событие 31.6",
+          "score": 1.3562885635223558
+        },
+        {
+          "title": "Синтетическое событие 31.12",
+          "score": 1.339108466873559
+        },
+        {
+          "title": "Синтетическое событие 31.8",
+          "score": 0.8692729445259976
+        }
+      ],
+      "without_time": [
+        {
+          "title": "Синтетическое событие 31.18",
+          "score": 1.3267277098886339
+        },
+        {
+          "title": "Синтетическое событие 31.24",
+          "score": 1.326717117121568
+        },
+        {
+          "title": "Синтетическое событие 31.6",
+          "score": 1.3184730523408492
+        },
+        {
+          "title": "Синтетическое событие 31.12",
+          "score": 1.2951208045881222
+        },
+        {
+          "title": "Синтетическое событие 31.8",
+          "score": 0.8315756413297128
+        }
+      ],
+      "without_device": [
+        {
+          "title": "Синтетическое событие 31.18",
+          "score": 1.300077263786896
+        },
+        {
+          "title": "Синтетическое событие 31.24",
+          "score": 1.3000663374883343
+        },
+        {
+          "title": "Синтетическое событие 31.6",
+          "score": 1.2923333446184562
+        },
+        {
+          "title": "Синтетическое событие 31.12",
+          "score": 1.2704181528450376
+        },
+        {
+          "title": "Синтетическое событие 31.8",
+          "score": 0.8755485438227093
+        }
+      ],
+      "without_actions": [
+        {
+          "title": "Синтетическое событие 31.18",
+          "score": 0.8720808080603134
+        },
+        {
+          "title": "Синтетическое событие 31.24",
+          "score": 0.8720679669602023
+        },
+        {
+          "title": "Синтетическое событие 31.6",
+          "score": 0.8659974729837917
+        },
+        {
+          "title": "Синтетическое событие 31.8",
+          "score": 0.8508339455396774
+        },
+        {
+          "title": "Синтетическое событие 31.12",
+          "score": 0.8487480793476455
+        }
+      ],
+      "history_trees": [
+        {
+          "title": "Синтетическое событие 31.7",
+          "score": 0.39328393232944453
+        },
+        {
+          "title": "Синтетическое событие 31.14",
+          "score": 0.39328393232944453
+        },
+        {
+          "title": "Синтетическое событие 31.19",
+          "score": 0.39328393232944453
+        },
+        {
+          "title": "Синтетическое событие 31.2",
+          "score": 0.361350640490335
+        },
+        {
+          "title": "Синтетическое событие 31.13",
+          "score": 0.34083010997536706
+        }
+      ],
+      "context_trees": [
+        {
+          "title": "Синтетическое событие 31.6",
+          "score": 1.2220763323805703
+        },
+        {
+          "title": "Синтетическое событие 31.12",
+          "score": 1.2220763323805703
+        },
+        {
+          "title": "Синтетическое событие 31.18",
+          "score": 1.2220763323805703
+        },
+        {
+          "title": "Синтетическое событие 31.24",
+          "score": 1.2220763323805703
+        },
+        {
+          "title": "Синтетическое событие 31.1",
+          "score": -0.1622565619230232
+        }
+      ],
+      "trees_without_time": [
+        {
+          "title": "Синтетическое событие 31.6",
+          "score": 1.439208399261585
+        },
+        {
+          "title": "Синтетическое событие 31.12",
+          "score": 1.439208399261585
+        },
+        {
+          "title": "Синтетическое событие 31.18",
+          "score": 1.439208399261585
+        },
+        {
+          "title": "Синтетическое событие 31.24",
+          "score": 1.439208399261585
+        },
+        {
+          "title": "Синтетическое событие 31.1",
+          "score": -0.1487423452794683
+        }
+      ],
+      "trees_without_device": [
+        {
+          "title": "Синтетическое событие 31.6",
+          "score": 1.1043935650972116
+        },
+        {
+          "title": "Синтетическое событие 31.12",
+          "score": 1.1043935650972116
+        },
+        {
+          "title": "Синтетическое событие 31.18",
+          "score": 1.1043935650972116
+        },
+        {
+          "title": "Синтетическое событие 31.24",
+          "score": 1.1043935650972116
+        },
+        {
+          "title": "Синтетическое событие 31.1",
+          "score": -0.11081053397843985
+        }
+      ],
+      "trees_without_actions": [
+        {
+          "title": "Синтетическое событие 31.12",
+          "score": 0.4768781942009627
+        },
+        {
+          "title": "Синтетическое событие 31.6",
+          "score": 0.41724081199644764
+        },
+        {
+          "title": "Синтетическое событие 31.18",
+          "score": 0.41724081199644764
+        },
+        {
+          "title": "Синтетическое событие 31.24",
+          "score": 0.41724081199644764
+        },
+        {
+          "title": "Синтетическое событие 31.2",
+          "score": 0.28304739108104704
+        }
+      ]
+    }
+  },
+  "models": {
+    "popularity": [
+      "base_features",
+      {
+        "popularity": 1.0
+      }
+    ],
+    "history_rule": [
+      "base_features",
+      {
+        "popularity": 0.7,
+        "sport_history": 0.9,
+        "tournament_history": 1.2,
+        "near_start": 0.3
+      }
+    ],
+    "context_rule": [
+      "context_features",
+      {
+        "popularity": 0.7,
+        "sport_history": 0.9,
+        "tournament_history": 1.2,
+        "near_start": 0.3,
+        "session_sport": 1.0,
+        "session_tournament": 2.0,
+        "hour_affinity": 0.6,
+        "weekday_affinity": 0.4
+      }
+    ],
+    "line_or_popularity": null,
+    "history_pairwise": [
+      "base_features",
+      {
+        "near_start": 0.002167644289234863,
+        "popularity": -0.035929760339157096,
+        "sport_history": 0.07069976430589114,
+        "tournament_history": 0.1285083777023331
+      }
+    ],
+    "context_pairwise": [
+      "context_features",
+      {
+        "device_sport:desktop:Баскетбол": 0.07129050815380344,
+        "device_sport:desktop:Теннис": -0.023592032299141922,
+        "device_sport:desktop:Футбол": -0.011157149130913356,
+        "device_sport:desktop:Хоккей": -0.03654132672374817,
+        "device_sport:mobile:Баскетбол": 0.03134536293703506,
+        "device_sport:mobile:Теннис": 0.03322992521692645,
+        "device_sport:mobile:Футбол": -0.04362975099785338,
+        "device_sport:mobile:Хоккей": -0.020945537156108123,
+        "hour_affinity": -0.009215958578033659,
+        "hour_sport:2:Баскетбол": -0.018994924829894313,
+        "hour_sport:2:Теннис": -0.00037137646484395936,
+        "hour_sport:2:Футбол": -0.00438934545148146,
+        "hour_sport:2:Хоккей": 0.023755646746219727,
+        "hour_sport:3:Баскетбол": 0.12163079592073282,
+        "hour_sport:3:Теннис": 0.010009269382628489,
+        "hour_sport:3:Футбол": -0.050397554677285274,
+        "hour_sport:3:Хоккей": -0.08124251062607603,
+        "near_start": 0.0020622978542833913,
+        "popularity": -0.021168391859898886,
+        "session_sport": 0.3272997337739935,
+        "session_tournament": 0.39983432351195325,
+        "sport_history": 0.08676659203344482,
+        "tournament_history": 0.13243622064594024,
+        "weekday_affinity": -0.0063697730742067705,
+        "weekday_sport:0:Баскетбол": 0.02428797605330981,
+        "weekday_sport:0:Теннис": 0.006668444629715278,
+        "weekday_sport:0:Футбол": -0.03278164639397971,
+        "weekday_sport:0:Хоккей": 0.0018252257109546224,
+        "weekday_sport:1:Баскетбол": 0.031992238998657746,
+        "weekday_sport:1:Теннис": -0.019079720082489815,
+        "weekday_sport:1:Футбол": -0.013139474864969119,
+        "weekday_sport:1:Хоккей": 0.00022695594880118496,
+        "weekday_sport:2:Баскетбол": 0.014700703287466749,
+        "weekday_sport:2:Теннис": -0.0042025827932766725,
+        "weekday_sport:2:Футбол": -0.009853108744474535,
+        "weekday_sport:2:Хоккей": -0.0006450117497155477,
+        "weekday_sport:3:Баскетбол": 0.010380874951710752,
+        "weekday_sport:3:Теннис": -0.00029258225977660116,
+        "weekday_sport:3:Футбол": 0.007205921905611744,
+        "weekday_sport:3:Хоккей": -0.0172942145975459,
+        "weekday_sport:4:Баскетбол": -0.002704310797356041,
+        "weekday_sport:4:Теннис": 0.028887433501269908,
+        "weekday_sport:4:Футбол": -0.013762023642907802,
+        "weekday_sport:4:Хоккей": -0.012421099061006063,
+        "weekday_sport:5:Баскетбол": 0.03796920662219309,
+        "weekday_sport:5:Теннис": -0.02056241464165308,
+        "weekday_sport:5:Футбол": -0.0029350123330288435,
+        "weekday_sport:5:Хоккей": -0.01447177964751116,
+        "weekday_sport:6:Баскетбол": -0.013990818025143592,
+        "weekday_sport:6:Теннис": 0.018219314563995514,
+        "weekday_sport:6:Футбол": 0.01047844394498152,
+        "weekday_sport:6:Хоккей": -0.014706940483833445
+      }
+    ],
+    "without_time": [
+      "context_features",
+      {
+        "device_sport:desktop:Баскетбол": 0.07766039166771446,
+        "device_sport:desktop:Теннис": -0.023926788987439697,
+        "device_sport:desktop:Футбол": -0.014899763324802655,
+        "device_sport:desktop:Хоккей": -0.03883383935547213,
+        "device_sport:mobile:Баскетбол": 0.03869395607488944,
+        "device_sport:mobile:Теннис": 0.03356813999599841,
+        "device_sport:mobile:Футбол": -0.04824920999230473,
+        "device_sport:mobile:Хоккей": -0.024012886078583137,
+        "near_start": 0.0019443612436360988,
+        "popularity": -0.02878057853065468,
+        "session_sport": 0.32766139838025904,
+        "session_tournament": 0.4009855092168001,
+        "sport_history": 0.07888202928890382,
+        "tournament_history": 0.13172459781150808
+      }
+    ],
+    "without_device": [
+      "context_features",
+      {
+        "hour_affinity": -0.00899855589758029,
+        "hour_sport:2:Баскетбол": -0.01494467891404072,
+        "hour_sport:2:Теннис": 0.0002538163348608914,
+        "hour_sport:2:Футбол": -0.007024750905598285,
+        "hour_sport:2:Хоккей": 0.021715613484778115,
+        "hour_sport:3:Баскетбол": 0.1262789385972809,
+        "hour_sport:3:Теннис": 0.010724669275331791,
+        "hour_sport:3:Футбол": -0.05346877392374953,
+        "hour_sport:3:Хоккей": -0.08353483394886312,
+        "near_start": 0.002005582802665608,
+        "popularity": -0.027007957662527015,
+        "session_sport": 0.32700220948202563,
+        "session_tournament": 0.40003527578189063,
+        "sport_history": 0.081061078910292,
+        "tournament_history": 0.1324046279988848,
+        "weekday_affinity": -0.006928022928110291,
+        "weekday_sport:0:Баскетбол": 0.025646450535897668,
+        "weekday_sport:0:Теннис": 0.00686667132182974,
+        "weekday_sport:0:Футбол": -0.033609431146364124,
+        "weekday_sport:0:Хоккей": 0.0010963092886367124,
+        "weekday_sport:1:Баскетбол": 0.0336817354955033,
+        "weekday_sport:1:Теннис": -0.01916630573278022,
+        "weekday_sport:1:Футбол": -0.01388112404502065,
+        "weekday_sport:1:Хоккей": -0.0006343057177024315,
+        "weekday_sport:2:Баскетбол": 0.016041908766441,
+        "weekday_sport:2:Теннис": -0.004068466036073356,
+        "weekday_sport:2:Футбол": -0.010860328319781024,
+        "weekday_sport:2:Хоккей": -0.0011131144105866217,
+        "weekday_sport:3:Баскетбол": 0.011657690121618335,
+        "weekday_sport:3:Теннис": -0.00023793477340221822,
+        "weekday_sport:3:Футбол": 0.0064218471584699555,
+        "weekday_sport:3:Хоккей": -0.017841602506686073,
+        "weekday_sport:4:Баскетбол": -0.001722645881182644,
+        "weekday_sport:4:Теннис": 0.029405753376863616,
+        "weekday_sport:4:Футбол": -0.014584981998335775,
+        "weekday_sport:4:Хоккей": -0.013098125497345202,
+        "weekday_sport:5:Баскетбол": 0.03949362854274692,
+        "weekday_sport:5:Теннис": -0.020441669192471958,
+        "weekday_sport:5:Футбол": -0.0038927732259817337,
+        "weekday_sport:5:Хоккей": -0.015159186124293225,
+        "weekday_sport:6:Баскетбол": -0.013464507897784455,
+        "weekday_sport:6:Теннис": 0.01862043664622708,
+        "weekday_sport:6:Футбол": 0.009913266747665529,
+        "weekday_sport:6:Хоккей": -0.015069195496108155
+      }
+    ],
+    "without_actions": [
+      "context_features",
+      {
+        "device_sport:desktop:Баскетбол": 0.07262022157959186,
+        "device_sport:desktop:Теннис": -0.022189920318073198,
+        "device_sport:desktop:Футбол": -0.01109355646289279,
+        "device_sport:desktop:Хоккей": -0.03933674479862588,
+        "device_sport:mobile:Баскетбол": 0.029630757390240844,
+        "device_sport:mobile:Теннис": 0.03185852140531071,
+        "device_sport:mobile:Футбол": -0.042805543157377675,
+        "device_sport:mobile:Хоккей": -0.018683735638173896,
+        "hour_affinity": -0.007985510419695977,
+        "hour_sport:2:Баскетбол": -0.021748801186668915,
+        "hour_sport:2:Теннис": -0.0004436536096361792,
+        "hour_sport:2:Футбол": -0.0017528652166103249,
+        "hour_sport:2:Хоккей": 0.02394532001291542,
+        "hour_sport:3:Баскетбол": 0.12399978015650165,
+        "hour_sport:3:Теннис": 0.010112254696873707,
+        "hour_sport:3:Футбол": -0.05214623440366015,
+        "hour_sport:3:Хоккей": -0.08196580044971519,
+        "near_start": 0.002357055264849615,
+        "popularity": -0.021251376634909253,
+        "sport_history": 0.08543674775119066,
+        "tournament_history": 0.12934730829541785,
+        "weekday_affinity": -0.006796459303800196,
+        "weekday_sport:0:Баскетбол": 0.024854607624034086,
+        "weekday_sport:0:Теннис": 0.006425752643483092,
+        "weekday_sport:0:Футбол": -0.033328830369298776,
+        "weekday_sport:0:Хоккей": 0.0020484701017816085,
+        "weekday_sport:1:Баскетбол": 0.03157367747560071,
+        "weekday_sport:1:Теннис": -0.019228878163164143,
+        "weekday_sport:1:Футбол": -0.012986326051610318,
+        "weekday_sport:1:Хоккей": 0.000641526739173753,
+        "weekday_sport:2:Баскетбол": 0.015593232756651755,
+        "weekday_sport:2:Теннис": -0.0038702777265941435,
+        "weekday_sport:2:Футбол": -0.012751265739496361,
+        "weekday_sport:2:Хоккей": 0.001028310709438753,
+        "weekday_sport:3:Баскетбол": 0.011671871285915875,
+        "weekday_sport:3:Теннис": -0.0008241744888953311,
+        "weekday_sport:3:Футбол": 0.00705447150895488,
+        "weekday_sport:3:Хоккей": -0.01790216830597542,
+        "weekday_sport:4:Баскетбол": -0.004051873337454538,
+        "weekday_sport:4:Теннис": 0.030454476927482522,
+        "weekday_sport:4:Футбол": -0.012006067884761891,
+        "weekday_sport:4:Хоккей": -0.014396535705266096,
+        "weekday_sport:5:Баскетбол": 0.03762957159106604,
+        "weekday_sport:5:Теннис": -0.020911410455533137,
+        "weekday_sport:5:Футбол": -0.0024162575621145006,
+        "weekday_sport:5:Хоккей": -0.014301903573418403,
+        "weekday_sport:6:Баскетбол": -0.01502010842598121,
+        "weekday_sport:6:Теннис": 0.017623112350458655,
+        "weekday_sport:6:Футбол": 0.01253517647805652,
+        "weekday_sport:6:Хоккей": -0.015138180402533969
+      }
+    ],
+    "history_trees": {
+      "kind": "pairlogit_trees",
+      "features": "base_features",
+      "learning_rate": 0.15,
+      "trees": [
+        [
+          "tournament_history",
+          2.0715166199683868,
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.512751677852349,
+            0.03018867924528302
+          ],
+          [
+            "near_start",
+            0.16901408450704225,
+            0.34801762114537443,
+            0.06369426751592357
+          ]
+        ],
+        [
+          "tournament_history",
+          2.0715166199683868,
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.4394084795650259,
+            0.02332840411259785
+          ],
+          [
+            "near_start",
+            0.16901408450704225,
+            0.2999230052280307,
+            0.05397767394378911
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.20477815699658705,
+            -0.29689660740354984,
+            0.12044685335024552
+          ],
+          [
+            "popularity",
+            2.70805020110221,
+            0.22338956885511765,
+            -1.7257264647772033
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.29833624974300904,
+            0.038996014362189343
+          ],
+          [
+            "popularity",
+            2.70805020110221,
+            0.19775791810222865,
+            -1.5162098777350133
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.20477815699658705,
+            -0.23770205518997067,
+            0.10328103177262635
+          ],
+          [
+            "popularity",
+            2.70805020110221,
+            0.17544622737754184,
+            -1.367410950009741
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.24378847712237534,
+            0.04137230143508261
+          ],
+          [
+            "sport_history",
+            3.9882457492495593,
+            0.3005296330461853,
+            0.031353470748452114
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.21912187581336032,
+            0.0409917280175231
+          ],
+          [
+            "popularity",
+            2.70805020110221,
+            0.13910311233281797,
+            -1.264679226797256
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.20477815699658705,
+            -0.1733018165639484,
+            0.0880144252543534
+          ],
+          [
+            "popularity",
+            2.70805020110221,
+            0.12377113158092952,
+            -1.1754747623856217
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "popularity",
+            1.9459101490553132,
+            0.009413276873790987,
+            -0.22779848188198737
+          ],
+          [
+            "sport_history",
+            3.9882457492495593,
+            0.2398619558097356,
+            0.0019730543929984195
+          ]
+        ],
+        [
+          "tournament_history",
+          2.0715166199683868,
+          [
+            "popularity",
+            2.3978952727983707,
+            -0.03159232979966686,
+            -0.7378141650328416
+          ],
+          [
+            "near_start",
+            0.16901408450704225,
+            0.15524090862288084,
+            -0.018855360801082847
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.16901408450704225,
+            -0.18425184595794872,
+            0.028629563017190277
+          ],
+          [
+            "near_start",
+            0.16901408450704225,
+            0.18577930736321094,
+            -0.03705343218645791
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.39882722294741274,
+            -0.03528666201417055
+          ],
+          [
+            "popularity",
+            2.70805020110221,
+            0.08362423501396934,
+            -1.1137702391924478
+          ]
+        ],
+        [
+          "popularity",
+          2.3978952727983707,
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.22987584861321622,
+            0.04493488002555102
+          ],
+          [
+            "tournament_history",
+            0.9121764104317631,
+            -1.0599820082166143,
+            -0.02450535504426466
+          ]
+        ],
+        [
+          "popularity",
+          1.9459101490553132,
+          [
+            "popularity",
+            1.6094379124341003,
+            -0.059945043921981134,
+            0.15843269660238168
+          ],
+          [
+            "sport_history",
+            4.274121656912588,
+            -0.12914909862655133,
+            0.17533049771783846
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.20477815699658705,
+            -0.11353273886435558,
+            0.10002053570753607
+          ],
+          [
+            "sport_history",
+            3.9882457492495593,
+            0.18758481699146243,
+            -0.030695900207139883
+          ]
+        ],
+        [
+          "popularity",
+          2.3978952727983707,
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.18673104245677763,
+            0.036006906048206076
+          ],
+          [
+            "tournament_history",
+            1.1492192111924668,
+            -0.7718950263874935,
+            0.02102168315122031
+          ]
+        ],
+        [
+          "popularity",
+          1.9459101490553132,
+          [
+            "popularity",
+            1.6094379124341003,
+            -0.04792553354883484,
+            0.13006529118888016
+          ],
+          [
+            "sport_history",
+            4.274121656912588,
+            -0.11037865701734656,
+            0.1559787319453849
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.16901408450704225,
+            -0.1405392694977128,
+            0.04660888809497871
+          ],
+          [
+            "sport_history",
+            3.9882457492495593,
+            0.1681799466320563,
+            -0.03783800036551684
+          ]
+        ],
+        [
+          "popularity",
+          1.9459101490553132,
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.02665714493266987,
+            0.1423164765948875
+          ],
+          [
+            "sport_history",
+            4.274121656912588,
+            -0.09673961600156605,
+            0.14342022545609892
+          ]
+        ],
+        [
+          "popularity",
+          2.70805020110221,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.03692427464512084,
+            0.04899770485078228
+          ],
+          [
+            "near_start",
+            0.10638297872340426,
+            0.5171805456320565,
+            -1.185461834710565
+          ]
+        ],
+        [
+          "popularity",
+          2.3978952727983707,
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.1553505390448782,
+            0.027881684778923697
+          ],
+          [
+            "tournament_history",
+            0.9121764104317631,
+            -0.8047107974839474,
+            0.004141267977006648
+          ]
+        ],
+        [
+          "near_start",
+          0.20477815699658705,
+          [
+            "popularity",
+            2.1972245773362196,
+            0.030286704029106045,
+            -0.15864572523664294
+          ],
+          [
+            "popularity",
+            2.5649493574615367,
+            0.033225230635700105,
+            0.5655117676325289
+          ]
+        ],
+        [
+          "near_start",
+          0.20477815699658705,
+          [
+            "popularity",
+            2.1972245773362196,
+            0.024372941027719516,
+            -0.13638677873371463
+          ],
+          [
+            "sport_history",
+            3.9882457492495593,
+            0.12885648423001814,
+            -0.15753199858127778
+          ]
+        ],
+        [
+          "popularity",
+          1.0986122886681098,
+          [
+            "tournament_history",
+            0.9121764104317631,
+            0.25596433492092635,
+            -0.40679233056734787
+          ],
+          [
+            "tournament_history",
+            1.1492192111924668,
+            -0.052231338523257405,
+            0.03783694612579027
+          ]
+        ]
+      ]
+    },
+    "context_trees": {
+      "kind": "pairlogit_trees",
+      "features": "context_features",
+      "learning_rate": 0.15,
+      "trees": [
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.0715166199683868,
+            -1.0141509433962264,
+            -0.1921470342522974
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            1.1074380165289257,
+            1.370873786407767
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.0715166199683868,
+            -0.8495461819688181,
+            -0.15814095983778895
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.9279072069296873,
+            1.1492699384622231
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "weekday_affinity",
+            0.1680521504000653,
+            -0.746335955191924,
+            -0.13326571397220463
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.7942442617948977,
+            0.9919402755208648
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.0715166199683868,
+            -0.6465794514706111,
+            -0.09515251621496211
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.766671712456276,
+            0.464546255127313
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.3669349074485611,
+            0.5377143172505138
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.6760448717221421,
+            0.3743284997113291
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.4848919080179895,
+            0.02184874934127479
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.5119199609921568,
+            0.7173508848852823
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.28669322430328364,
+            0.5166001015605812
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.5330393155031198,
+            0.21207233244968074
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "weekday_affinity",
+            0.1680521504000653,
+            -0.4799723999040205,
+            0.011832256640256191
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.4716763814470624,
+            0.14917722692614457
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.3753666153318208,
+            0.07153286875660103
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.4228430145154371,
+            0.09612420472740658
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.21028288593313002,
+            0.5274726108723282
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.3779897069590502,
+            0.05449509011333474
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.32561792435180775,
+            0.0927259256415893
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.24371896954273004,
+            0.47186418853471757
+          ]
+        ],
+        [
+          "hour_sport:3:Баскетбол",
+          1.0,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.29978467790177216,
+            0.15736747717636554
+          ],
+          [
+            "popularity",
+            1.9459101490553132,
+            0.5814985665426071,
+            -0.6641662102486814
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "hour_affinity",
+            0.06684984733291825,
+            0.02160467844997465,
+            -0.3876764330096184
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.3045929662549127,
+            -0.06257545921423595
+          ]
+        ],
+        [
+          "hour_sport:3:Баскетбол",
+          1.0,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.2682218337837304,
+            0.13754577561818881
+          ],
+          [
+            "popularity",
+            1.9459101490553132,
+            0.5259430094809032,
+            -0.573564574152167
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "weekday_affinity",
+            0.1680521504000653,
+            -0.3200629138736143,
+            0.04206842562682903
+          ],
+          [
+            "weekday_affinity",
+            0.18536771238215494,
+            0.33769351843917533,
+            0.12664731747174496
+          ]
+        ],
+        [
+          "hour_sport:3:Баскетбол",
+          1.0,
+          [
+            "hour_affinity",
+            0.06684984733291825,
+            0.06418649799917975,
+            -0.3545127969660757
+          ],
+          [
+            "sport_history",
+            3.5341015954716033,
+            0.5039204737271249,
+            -0.3513828020565975
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.13299216491272337,
+            0.3593930098498677
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.2494418891065546,
+            -0.12402545216295761
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.22286020563967335,
+            0.39268647171042476
+          ],
+          [
+            "device_sport:mobile:Теннис",
+            1.0,
+            0.05883615111291908,
+            0.8489232606859158
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "weekday_affinity",
+            0.2024562601788155,
+            -0.20810100084097768,
+            0.1118376115526272
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.22978791227399412,
+            -0.12007115101972332
+          ]
+        ],
+        [
+          "hour_affinity",
+          0.046529022407083155,
+          [
+            "weekday_sport:1:Теннис",
+            1.0,
+            0.10864494095621022,
+            -1.3770745155645332
+          ],
+          [
+            "popularity",
+            2.5649493574615367,
+            -0.09859573058520996,
+            -1.2366568280716357
+          ]
+        ],
+        [
+          "weekday_sport:5:Баскетбол",
+          1.0,
+          [
+            "hour_affinity",
+            0.06684984733291825,
+            0.061657913953201936,
+            -0.21704763714727338
+          ],
+          [
+            "device_sport:desktop:Баскетбол",
+            1.0,
+            -0.16289839827140362,
+            1.176492404659538
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "weekday_affinity",
+            0.2024562601788155,
+            -0.17990150921143425,
+            0.08918821373834102
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.21076959464616676,
+            -0.18110034576279682
+          ]
+        ],
+        [
+          "weekday_sport:1:Баскетбол",
+          1.0,
+          [
+            "session_tournament",
+            0.6480046621276351,
+            -0.08177359879382652,
+            0.15529800470997956
+          ],
+          [
+            "hour_affinity",
+            0.02361223250894115,
+            0.8557860021491361,
+            0.15124491377281618
+          ]
+        ],
+        [
+          "popularity",
+          2.70805020110221,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.09635755990330082,
+            0.11382344162844472
+          ],
+          [
+            "near_start",
+            0.10638297872340426,
+            -0.09211401574258178,
+            -1.6044673202806872
+          ]
+        ]
+      ]
+    },
+    "trees_without_time": {
+      "kind": "pairlogit_trees",
+      "features": "context_features",
+      "learning_rate": 0.15,
+      "trees": [
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.0715166199683868,
+            -1.0141509433962264,
+            -0.1921470342522974
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            1.1074380165289257,
+            1.370873786407767
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.0715166199683868,
+            -0.8495461819688181,
+            -0.15814095983778895
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.9279072069296873,
+            1.1492699384622231
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.0715166199683868,
+            -0.7265125743100634,
+            -0.1313491607607298
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.7942442617948977,
+            0.9919402755208648
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.5736014896538542,
+            -0.055269307098889636
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.6886734590379814,
+            0.870716643311277
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            1.1492192111924668,
+            -0.6296958146850321,
+            -0.11511809804993535
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.6809595935251129,
+            0.46047736521576815
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.4491642981816022,
+            -0.02155003243486468
+          ],
+          [
+            "near_start",
+            0.16901408450704225,
+            0.6472040427668742,
+            0.48563218556105003
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.3975106345831933,
+            -0.01250635255455033
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.4513309077454891,
+            0.6470938405117628
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "device_sport:desktop:Баскетбол",
+            1.0,
+            -0.23309097929571207,
+            0.43603631595453696
+          ],
+          [
+            "tournament_history",
+            2.7064467003873793,
+            0.36946666032442604,
+            0.5435804266186718
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            1.1492192111924668,
+            -0.4348953946584025,
+            -0.03486296795818558
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.42407896413759233,
+            0.1015878367503233
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "device_sport:desktop:Баскетбол",
+            1.0,
+            -0.18385568461046883,
+            0.4109582154579506
+          ],
+          [
+            "tournament_history",
+            2.7064467003873793,
+            0.2691172939717737,
+            0.4514773067792021
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.2899440141390977,
+            0.05128819030434335
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.33956913960700424,
+            0.009056052620712388
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.2590394873069454,
+            0.048473346910542864
+          ],
+          [
+            "tournament_history",
+            2.7064467003873793,
+            0.18865544368988035,
+            0.38242584441386923
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "device_sport:desktop:Баскетбол",
+            1.0,
+            -0.13572910596546112,
+            0.41205495714949486
+          ],
+          [
+            "near_start",
+            0.16901408450704225,
+            0.33377864369794996,
+            0.14246831174829772
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "device_sport:desktop:Теннис",
+            1.0,
+            -0.04438564160276675,
+            -0.7616502039976473
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.25652730990740397,
+            -0.016181320909363747
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.20477815699658705,
+            -0.2550175215858903,
+            0.20811752401529943
+          ],
+          [
+            "device_sport:mobile:Теннис",
+            1.0,
+            0.06674361488242891,
+            0.8065356490513872
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "session_tournament",
+            0.6480046621276351,
+            -0.10977510440946497,
+            0.17157252866475503
+          ],
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.8422922215103903,
+            0.5224597281875452
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.20477815699658705,
+            -0.23254387804439028,
+            0.18038926390897167
+          ],
+          [
+            "device_sport:mobile:Теннис",
+            1.0,
+            0.06455084573281965,
+            0.7236629937520597
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "device_sport:mobile:Баскетбол",
+            1.0,
+            -0.07197443717492455,
+            0.29504826028250375
+          ],
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.04759309940295232,
+            0.767042271504098
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.24997283178491947,
+            0.09007630779206871
+          ],
+          [
+            "popularity",
+            2.70805020110221,
+            0.12408713881174094,
+            -1.480979636111929
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "device_sport:desktop:Теннис",
+            1.0,
+            -0.035191650294019355,
+            -0.6259864216062567
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.20573595173836323,
+            -0.17218937529004213
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "device_sport:mobile:Баскетбол",
+            1.0,
+            -0.16675826953731698,
+            0.29748084031017685
+          ],
+          [
+            "device_sport:mobile:Теннис",
+            1.0,
+            0.054286369128994774,
+            0.6396418318864358
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.531471193091312,
+            -0.028021179281309937
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.18689031141283263,
+            -0.16472713168865624
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.12734575702538375,
+            0.06358755271758543
+          ],
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.702790762413637,
+            0.4173978843039497
+          ]
+        ],
+        [
+          "popularity",
+          2.70805020110221,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.08186540724040335,
+            0.09833500189645807
+          ],
+          [
+            "near_start",
+            0.10638297872340426,
+            -0.03554972763508943,
+            -1.5505638774453523
+          ]
+        ]
+      ]
+    },
+    "trees_without_device": {
+      "kind": "pairlogit_trees",
+      "features": "context_features",
+      "learning_rate": 0.15,
+      "trees": [
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.0715166199683868,
+            -1.0141509433962264,
+            -0.1921470342522974
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            1.1074380165289257,
+            1.370873786407767
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.0715166199683868,
+            -0.8495461819688181,
+            -0.15814095983778895
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.9279072069296873,
+            1.1492699384622231
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "weekday_affinity",
+            0.1680521504000653,
+            -0.746335955191924,
+            -0.13326571397220463
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.7942442617948977,
+            0.9919402755208648
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.0715166199683868,
+            -0.6465794514706111,
+            -0.09515251621496211
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.766671712456276,
+            0.464546255127313
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.3669349074485611,
+            0.5377143172505138
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.6760448717221421,
+            0.3743284997113291
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.4848919080179895,
+            0.02184874934127479
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.5119199609921568,
+            0.7173508848852823
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.28669322430328364,
+            0.5166001015605812
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.5330393155031198,
+            0.21207233244968074
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "weekday_affinity",
+            0.1680521504000653,
+            -0.4799723999040205,
+            0.011832256640256191
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.4716763814470624,
+            0.14917722692614457
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.3753666153318208,
+            0.07153286875660103
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.4228430145154371,
+            0.09612420472740658
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.21028288593313002,
+            0.5274726108723282
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.3779897069590502,
+            0.05449509011333474
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.32561792435180775,
+            0.0927259256415893
+          ],
+          [
+            "near_start",
+            0.20477815699658705,
+            0.24371896954273004,
+            0.47186418853471757
+          ]
+        ],
+        [
+          "hour_sport:3:Баскетбол",
+          1.0,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.29978467790177216,
+            0.15736747717636554
+          ],
+          [
+            "popularity",
+            1.9459101490553132,
+            0.5814985665426071,
+            -0.6641662102486814
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "hour_affinity",
+            0.06684984733291825,
+            0.02160467844997465,
+            -0.3876764330096184
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.3045929662549127,
+            -0.06257545921423595
+          ]
+        ],
+        [
+          "hour_sport:3:Баскетбол",
+          1.0,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.2682218337837304,
+            0.13754577561818881
+          ],
+          [
+            "popularity",
+            1.9459101490553132,
+            0.5259430094809032,
+            -0.573564574152167
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "weekday_affinity",
+            0.1680521504000653,
+            -0.3200629138736143,
+            0.04206842562682903
+          ],
+          [
+            "weekday_affinity",
+            0.18536771238215494,
+            0.33769351843917533,
+            0.12664731747174496
+          ]
+        ],
+        [
+          "hour_sport:3:Баскетбол",
+          1.0,
+          [
+            "hour_affinity",
+            0.06684984733291825,
+            0.06418649799917975,
+            -0.3545127969660757
+          ],
+          [
+            "sport_history",
+            3.5341015954716033,
+            0.5039204737271249,
+            -0.3513828020565975
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.13299216491272337,
+            0.3593930098498677
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.2494418891065546,
+            -0.12402545216295761
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.22286020563967335,
+            0.39268647171042476
+          ],
+          [
+            "hour_sport:3:Хоккей",
+            1.0,
+            0.19821504156140998,
+            -0.22096040854962534
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "weekday_affinity",
+            0.2024562601788155,
+            -0.20720215229755007,
+            0.11060364271575766
+          ],
+          [
+            "weekday_affinity",
+            0.31780454531710367,
+            0.2298634783380014,
+            -0.119727409528564
+          ]
+        ],
+        [
+          "hour_affinity",
+          0.06684984733291825,
+          [
+            "weekday_sport:6:Баскетбол",
+            1.0,
+            0.08655966414700046,
+            -1.902416274175582
+          ],
+          [
+            "popularity",
+            2.3978952727983707,
+            -0.0843377122948767,
+            -1.054030996672176
+          ]
+        ],
+        [
+          "weekday_sport:5:Баскетбол",
+          1.0,
+          [
+            "hour_affinity",
+            0.06684984733291825,
+            0.061339686335814804,
+            -0.21526060526560684
+          ],
+          [
+            "hour_affinity",
+            0.02361223250894115,
+            -1.2108876163694904,
+            0.7161158873099823
+          ]
+        ],
+        [
+          "session_tournament",
+          0.6480046621276351,
+          [
+            "weekday_sport:1:Баскетбол",
+            1.0,
+            -0.08930552084042298,
+            0.6253248423977286
+          ],
+          [
+            "tournament_history",
+            3.736843095911471,
+            0.21236741100944562,
+            -0.1900476633551749
+          ]
+        ],
+        [
+          "popularity",
+          2.70805020110221,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.09574542948814013,
+            0.1137681239078307
+          ],
+          [
+            "near_start",
+            0.10638297872340426,
+            -0.1071793495574999,
+            -1.5990561724809507
+          ]
+        ],
+        [
+          "weekday_sport:5:Баскетбол",
+          1.0,
+          [
+            "hour_affinity",
+            0.06684984733291825,
+            0.05278501562101023,
+            -0.1887756917925996
+          ],
+          [
+            "near_start",
+            0.10638297872340426,
+            -1.2540044416786056,
+            0.6367119921879457
+          ]
+        ]
+      ]
+    },
+    "trees_without_actions": {
+      "kind": "pairlogit_trees",
+      "features": "context_features",
+      "learning_rate": 0.15,
+      "trees": [
+        [
+          "tournament_history",
+          2.0715166199683868,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.4629981024667932,
+            0.5520361990950227
+          ],
+          [
+            "device_sport:desktop:Баскетбол",
+            1.0,
+            0.17132099152808283,
+            0.9346733668341709
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.3352917511254905,
+            0.5135498428956604
+          ],
+          [
+            "popularity",
+            2.70805020110221,
+            0.24938946848083504,
+            -1.7080461018815913
+          ]
+        ],
+        [
+          "tournament_history",
+          2.0715166199683868,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.3582010994993529,
+            0.4124617607436122
+          ],
+          [
+            "weekday_sport:6:Баскетбол",
+            1.0,
+            0.18176383356448145,
+            -1.8046153936196483
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.2682935931831291,
+            0.400228450722435
+          ],
+          [
+            "device_sport:mobile:Теннис",
+            1.0,
+            0.13617520691626808,
+            0.8240393767665659
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.23872721636159383,
+            0.35060786826855983
+          ],
+          [
+            "popularity",
+            2.70805020110221,
+            0.18284110752944333,
+            -1.5073607801715934
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "near_start",
+            0.20477815699658705,
+            -0.2584501936709646,
+            0.19290518468745482
+          ],
+          [
+            "device_sport:mobile:Теннис",
+            1.0,
+            0.10652332512285331,
+            0.7108645094053266
+          ]
+        ],
+        [
+          "tournament_history",
+          2.7064467003873793,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.19748156933193386,
+            0.31890152554639106
+          ],
+          [
+            "device_sport:desktop:Баскетбол",
+            1.0,
+            0.0957148588634231,
+            0.7217111301393841
+          ]
+        ],
+        [
+          "hour_affinity",
+          0.06684984733291825,
+          [
+            "weekday_sport:6:Баскетбол",
+            1.0,
+            0.09135316626128835,
+            -1.653921131800348
+          ],
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.279311440115084,
+            0.2728274116897816
+          ]
+        ],
+        [
+          "weekday_affinity",
+          0.1680521504000653,
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.2836470136796272,
+            0.12653396223366611
+          ],
+          [
+            "weekday_sport:0:Футбол",
+            1.0,
+            0.11299098170348729,
+            -0.40691269883679554
+          ]
+        ],
+        [
+          "weekday_sport:4:Теннис",
+          1.0,
+          [
+            "weekday_affinity",
+            0.1680521504000653,
+            -0.1353312162919502,
+            0.06516102872664987
+          ],
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.18079046733791734,
+            1.13288198069678
+          ]
+        ],
+        [
+          "hour_affinity",
+          0.046529022407083155,
+          [
+            "weekday_sport:1:Теннис",
+            1.0,
+            0.10283610115979296,
+            -1.7075904697617146
+          ],
+          [
+            "popularity",
+            2.5649493574615367,
+            -0.07994361582963165,
+            -0.9921807388516555
+          ]
+        ],
+        [
+          "hour_sport:3:Баскетбол",
+          1.0,
+          [
+            "hour_affinity",
+            0.06684984733291825,
+            0.045100149828421435,
+            -0.2234084886268543
+          ],
+          [
+            "popularity",
+            1.9459101490553132,
+            0.38331522128826834,
+            -0.9824539908365042
+          ]
+        ],
+        [
+          "weekday_sport:4:Теннис",
+          1.0,
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.38787143812195973,
+            0.007823632245135218
+          ],
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.16380276097624538,
+            0.995032805323326
+          ]
+        ],
+        [
+          "hour_sport:3:Баскетбол",
+          1.0,
+          [
+            "sport_history",
+            2.7775445687397826,
+            -0.15912138288815417,
+            0.067626981091727
+          ],
+          [
+            "popularity",
+            1.9459101490553132,
+            0.34419587623770126,
+            -0.8333198823017693
+          ]
+        ],
+        [
+          "weekday_sport:4:Теннис",
+          1.0,
+          [
+            "popularity",
+            1.6094379124341003,
+            -0.1782328237366337,
+            0.03027056327631821
+          ],
+          [
+            "hour_affinity",
+            0.16332991074708691,
+            0.7328931629963034,
+            -0.6281571867106285
+          ]
+        ],
+        [
+          "hour_sport:3:Баскетбол",
+          1.0,
+          [
+            "hour_affinity",
+            0.06684984733291825,
+            0.03590523043800548,
+            -0.18255499164202155
+          ],
+          [
+            "popularity",
+            1.9459101490553132,
+            0.31300095620103285,
+            -0.7163345595702738
+          ]
+        ],
+        [
+          "near_start",
+          0.20477815699658705,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.16091805371187393,
+            0.08134245005628084
+          ],
+          [
+            "device_sport:desktop:Теннис",
+            1.0,
+            0.17006859553790343,
+            -1.076004097757523
+          ]
+        ],
+        [
+          "weekday_sport:0:Футбол",
+          1.0,
+          [
+            "hour_sport:3:Хоккей",
+            1.0,
+            0.049695961730335934,
+            -0.15579577755888702
+          ],
+          [
+            "device_sport:desktop:Футбол",
+            1.0,
+            -0.7449739163456712,
+            0.03938188764650284
+          ]
+        ],
+        [
+          "weekday_sport:6:Баскетбол",
+          1.0,
+          [
+            "device_sport:desktop:Баскетбол",
+            1.0,
+            -0.017414712256756247,
+            0.28381115725243083
+          ],
+          [
+            "hour_affinity",
+            0.2961660421843271,
+            -1.6062783463462984,
+            0.23485913464785937
+          ]
+        ],
+        [
+          "weekday_affinity",
+          0.2202042068537608,
+          [
+            "hour_sport:3:Хоккей",
+            1.0,
+            0.0056898702260475545,
+            -0.3996094862200733
+          ],
+          [
+            "sport_history",
+            3.5341015954716033,
+            -0.02439511561018674,
+            0.29238341078114627
+          ]
+        ],
+        [
+          "weekday_sport:4:Теннис",
+          1.0,
+          [
+            "popularity",
+            1.6094379124341003,
+            -0.1614815179636331,
+            0.027597643053515482
+          ],
+          [
+            "near_start",
+            0.18518518518518517,
+            -0.17295371591574363,
+            0.8421960367824664
+          ]
+        ],
+        [
+          "popularity",
+          2.70805020110221,
+          [
+            "weekday_sport:0:Футбол",
+            1.0,
+            0.020431562969362122,
+            -0.30996567703729283
+          ],
+          [
+            "weekday_sport:4:Футбол",
+            1.0,
+            -1.404720784415304,
+            0.22955755281340703
+          ]
+        ],
+        [
+          "near_start",
+          0.20477815699658705,
+          [
+            "tournament_history",
+            2.7064467003873793,
+            -0.14111461570019962,
+            0.07044258280829742
+          ],
+          [
+            "weekday_sport:5:Теннис",
+            1.0,
+            0.13650521639377317,
+            -1.468313272068827
+          ]
+        ],
+        [
+          "weekday_sport:4:Теннис",
+          1.0,
+          [
+            "hour_sport:3:Баскетбол",
+            1.0,
+            -0.03359937811631574,
+            0.17804952425459772
+          ],
+          [
+            "hour_affinity",
+            0.16332991074708691,
+            0.600907143838419,
+            -0.5672488190933191
+          ]
+        ]
+      ]
+    }
+  }
+}

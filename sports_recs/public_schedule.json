@@ -1,0 +1,1325 @@
+{
+  "as_of": "2026-03-18T20:00:00+03:00",
+  "period_end": "2026-03-23T20:00:00+03:00",
+  "archived": true,
+  "sources": {
+    "ucl": "https://api.openligadb.de/getmatchdata/ucl/2025",
+    "bl1": "https://api.openligadb.de/getmatchdata/bl1/2025",
+    "epl": "https://api.openligadb.de/getmatchdata/epl/2025",
+    "nhl": "https://api-web.nhle.com/v1/schedule/2026-03-17",
+    "nba-2026-03-17": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260317",
+    "nba-2026-03-18": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260318",
+    "nba-2026-03-19": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260319",
+    "nba-2026-03-20": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260320",
+    "nba-2026-03-21": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260321",
+    "nba-2026-03-22": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260322",
+    "nba-2026-03-23": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20260323"
+  },
+  "warnings": [],
+  "events": [
+    {
+      "event_id": "openliga-81146",
+      "sport": "Футбол",
+      "tournament": "Лига чемпионов",
+      "title": "FC Barcelona — Newcastle United FC",
+      "participants": [
+        "FC Barcelona",
+        "Newcastle United FC"
+      ],
+      "starts_at": "2026-03-18T17:45:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-81147",
+      "sport": "Футбол",
+      "tournament": "Лига чемпионов",
+      "title": "FC Liverpool — Galatasaray Istanbul",
+      "participants": [
+        "FC Liverpool",
+        "Galatasaray Istanbul"
+      ],
+      "starts_at": "2026-03-18T20:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-81148",
+      "sport": "Футбол",
+      "tournament": "Лига чемпионов",
+      "title": "FC Bayern München — Atalanta Bergamo",
+      "participants": [
+        "FC Bayern München",
+        "Atalanta Bergamo"
+      ],
+      "starts_at": "2026-03-18T20:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-81149",
+      "sport": "Футбол",
+      "tournament": "Лига чемпионов",
+      "title": "Tottenham Hotspur — Atletico Madrid",
+      "participants": [
+        "Tottenham Hotspur",
+        "Atletico Madrid"
+      ],
+      "starts_at": "2026-03-18T20:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810854",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Boston Celtics — Golden State Warriors",
+      "participants": [
+        "Boston Celtics",
+        "Golden State Warriors"
+      ],
+      "starts_at": "2026-03-18T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021077",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "New York Rangers — New Jersey Devils",
+      "participants": [
+        "New York Rangers",
+        "New Jersey Devils"
+      ],
+      "starts_at": "2026-03-18T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021078",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Carolina Hurricanes — Pittsburgh Penguins",
+      "participants": [
+        "Carolina Hurricanes",
+        "Pittsburgh Penguins"
+      ],
+      "starts_at": "2026-03-18T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810855",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Brooklyn Nets — Oklahoma City Thunder",
+      "participants": [
+        "Brooklyn Nets",
+        "Oklahoma City Thunder"
+      ],
+      "starts_at": "2026-03-18T23:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810856",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Indiana Pacers — Portland Trail Blazers",
+      "participants": [
+        "Indiana Pacers",
+        "Portland Trail Blazers"
+      ],
+      "starts_at": "2026-03-18T23:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021079",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Washington Capitals — Ottawa Senators",
+      "participants": [
+        "Washington Capitals",
+        "Ottawa Senators"
+      ],
+      "starts_at": "2026-03-18T23:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810857",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Chicago Bulls — Toronto Raptors",
+      "participants": [
+        "Chicago Bulls",
+        "Toronto Raptors"
+      ],
+      "starts_at": "2026-03-19T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810859",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Minnesota Timberwolves — Utah Jazz",
+      "participants": [
+        "Minnesota Timberwolves",
+        "Utah Jazz"
+      ],
+      "starts_at": "2026-03-19T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810860",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "New Orleans Pelicans — LA Clippers",
+      "participants": [
+        "New Orleans Pelicans",
+        "LA Clippers"
+      ],
+      "starts_at": "2026-03-19T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810861",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Dallas Mavericks — Atlanta Hawks",
+      "participants": [
+        "Dallas Mavericks",
+        "Atlanta Hawks"
+      ],
+      "starts_at": "2026-03-19T00:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401858693",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Memphis Grizzlies — Denver Nuggets",
+      "participants": [
+        "Memphis Grizzlies",
+        "Denver Nuggets"
+      ],
+      "starts_at": "2026-03-19T00:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810862",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Houston Rockets — Los Angeles Lakers",
+      "participants": [
+        "Houston Rockets",
+        "Los Angeles Lakers"
+      ],
+      "starts_at": "2026-03-19T01:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021080",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Colorado Avalanche — Dallas Stars",
+      "participants": [
+        "Colorado Avalanche",
+        "Dallas Stars"
+      ],
+      "starts_at": "2026-03-19T01:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021081",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Calgary Flames — St. Louis Blues",
+      "participants": [
+        "Calgary Flames",
+        "St. Louis Blues"
+      ],
+      "starts_at": "2026-03-19T01:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021082",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Anaheim Ducks — Philadelphia Flyers",
+      "participants": [
+        "Anaheim Ducks",
+        "Philadelphia Flyers"
+      ],
+      "starts_at": "2026-03-19T02:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810863",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Charlotte Hornets — Orlando Magic",
+      "participants": [
+        "Charlotte Hornets",
+        "Orlando Magic"
+      ],
+      "starts_at": "2026-03-19T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810864",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Washington Wizards — Detroit Pistons",
+      "participants": [
+        "Washington Wizards",
+        "Detroit Pistons"
+      ],
+      "starts_at": "2026-03-19T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021083",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Boston Bruins — Winnipeg Jets",
+      "participants": [
+        "Boston Bruins",
+        "Winnipeg Jets"
+      ],
+      "starts_at": "2026-03-19T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021084",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Ottawa Senators — New York Islanders",
+      "participants": [
+        "Ottawa Senators",
+        "New York Islanders"
+      ],
+      "starts_at": "2026-03-19T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021085",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Detroit Red Wings — Montréal Canadiens",
+      "participants": [
+        "Detroit Red Wings",
+        "Montréal Canadiens"
+      ],
+      "starts_at": "2026-03-19T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021086",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Columbus Blue Jackets — New York Rangers",
+      "participants": [
+        "Columbus Blue Jackets",
+        "New York Rangers"
+      ],
+      "starts_at": "2026-03-19T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021088",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Minnesota Wild — Chicago Blackhawks",
+      "participants": [
+        "Minnesota Wild",
+        "Chicago Blackhawks"
+      ],
+      "starts_at": "2026-03-19T23:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810865",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Miami Heat — Los Angeles Lakers",
+      "participants": [
+        "Miami Heat",
+        "Los Angeles Lakers"
+      ],
+      "starts_at": "2026-03-20T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810866",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Chicago Bulls — Cleveland Cavaliers",
+      "participants": [
+        "Chicago Bulls",
+        "Cleveland Cavaliers"
+      ],
+      "starts_at": "2026-03-20T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810867",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "New Orleans Pelicans — LA Clippers",
+      "participants": [
+        "New Orleans Pelicans",
+        "LA Clippers"
+      ],
+      "starts_at": "2026-03-20T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810868",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "San Antonio Spurs — Phoenix Suns",
+      "participants": [
+        "San Antonio Spurs",
+        "Phoenix Suns"
+      ],
+      "starts_at": "2026-03-20T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021087",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Nashville Predators — Seattle Kraken",
+      "participants": [
+        "Nashville Predators",
+        "Seattle Kraken"
+      ],
+      "starts_at": "2026-03-20T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810869",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Utah Jazz — Milwaukee Bucks",
+      "participants": [
+        "Utah Jazz",
+        "Milwaukee Bucks"
+      ],
+      "starts_at": "2026-03-20T01:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021089",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Edmonton Oilers — Florida Panthers",
+      "participants": [
+        "Edmonton Oilers",
+        "Florida Panthers"
+      ],
+      "starts_at": "2026-03-20T01:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810870",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Sacramento Kings — Philadelphia 76ers",
+      "participants": [
+        "Sacramento Kings",
+        "Philadelphia 76ers"
+      ],
+      "starts_at": "2026-03-20T02:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021090",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Vancouver Canucks — Tampa Bay Lightning",
+      "participants": [
+        "Vancouver Canucks",
+        "Tampa Bay Lightning"
+      ],
+      "starts_at": "2026-03-20T02:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021091",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Vegas Golden Knights — Utah Mammoth",
+      "participants": [
+        "Vegas Golden Knights",
+        "Utah Mammoth"
+      ],
+      "starts_at": "2026-03-20T02:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021092",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "San Jose Sharks — Buffalo Sabres",
+      "participants": [
+        "San Jose Sharks",
+        "Buffalo Sabres"
+      ],
+      "starts_at": "2026-03-20T02:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021093",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Los Angeles Kings — Philadelphia Flyers",
+      "participants": [
+        "Los Angeles Kings",
+        "Philadelphia Flyers"
+      ],
+      "starts_at": "2026-03-20T02:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-77494",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "RB Leipzig — TSG Hoffenheim",
+      "participants": [
+        "RB Leipzig",
+        "TSG Hoffenheim"
+      ],
+      "starts_at": "2026-03-20T19:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021094",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Toronto Maple Leafs — Carolina Hurricanes",
+      "participants": [
+        "Toronto Maple Leafs",
+        "Carolina Hurricanes"
+      ],
+      "starts_at": "2026-03-20T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021095",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Washington Capitals — New Jersey Devils",
+      "participants": [
+        "Washington Capitals",
+        "New Jersey Devils"
+      ],
+      "starts_at": "2026-03-20T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810871",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Brooklyn Nets — New York Knicks",
+      "participants": [
+        "Brooklyn Nets",
+        "New York Knicks"
+      ],
+      "starts_at": "2026-03-20T23:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810872",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Detroit Pistons — Golden State Warriors",
+      "participants": [
+        "Detroit Pistons",
+        "Golden State Warriors"
+      ],
+      "starts_at": "2026-03-20T23:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810873",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Houston Rockets — Atlanta Hawks",
+      "participants": [
+        "Houston Rockets",
+        "Atlanta Hawks"
+      ],
+      "starts_at": "2026-03-21T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810874",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Memphis Grizzlies — Boston Celtics",
+      "participants": [
+        "Memphis Grizzlies",
+        "Boston Celtics"
+      ],
+      "starts_at": "2026-03-21T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810875",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Minnesota Timberwolves — Portland Trail Blazers",
+      "participants": [
+        "Minnesota Timberwolves",
+        "Portland Trail Blazers"
+      ],
+      "starts_at": "2026-03-21T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021096",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Chicago Blackhawks — Colorado Avalanche",
+      "participants": [
+        "Chicago Blackhawks",
+        "Colorado Avalanche"
+      ],
+      "starts_at": "2026-03-21T00:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810876",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Denver Nuggets — Toronto Raptors",
+      "participants": [
+        "Denver Nuggets",
+        "Toronto Raptors"
+      ],
+      "starts_at": "2026-03-21T01:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021097",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Calgary Flames — Florida Panthers",
+      "participants": [
+        "Calgary Flames",
+        "Florida Panthers"
+      ],
+      "starts_at": "2026-03-21T01:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021098",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Utah Mammoth — Anaheim Ducks",
+      "participants": [
+        "Utah Mammoth",
+        "Anaheim Ducks"
+      ],
+      "starts_at": "2026-03-21T02:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-77491",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "FC Bayern München — 1. FC Union Berlin",
+      "participants": [
+        "FC Bayern München",
+        "1. FC Union Berlin"
+      ],
+      "starts_at": "2026-03-21T14:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-77495",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "VfL Wolfsburg — SV Werder Bremen",
+      "participants": [
+        "VfL Wolfsburg",
+        "SV Werder Bremen"
+      ],
+      "starts_at": "2026-03-21T14:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-77498",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "1. FC Heidenheim 1846 — Bayer 04 Leverkusen",
+      "participants": [
+        "1. FC Heidenheim 1846",
+        "Bayer 04 Leverkusen"
+      ],
+      "starts_at": "2026-03-21T14:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-77499",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "1. FC Köln — Borussia Mönchengladbach",
+      "participants": [
+        "1. FC Köln",
+        "Borussia Mönchengladbach"
+      ],
+      "starts_at": "2026-03-21T14:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021099",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Pittsburgh Penguins — Winnipeg Jets",
+      "participants": [
+        "Pittsburgh Penguins",
+        "Winnipeg Jets"
+      ],
+      "starts_at": "2026-03-21T17:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-77492",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "Borussia Dortmund — Hamburger SV",
+      "participants": [
+        "Borussia Dortmund",
+        "Hamburger SV"
+      ],
+      "starts_at": "2026-03-21T17:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021100",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Nashville Predators — Vegas Golden Knights",
+      "participants": [
+        "Nashville Predators",
+        "Vegas Golden Knights"
+      ],
+      "starts_at": "2026-03-21T18:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021101",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Minnesota Wild — Dallas Stars",
+      "participants": [
+        "Minnesota Wild",
+        "Dallas Stars"
+      ],
+      "starts_at": "2026-03-21T20:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021102",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Los Angeles Kings — Buffalo Sabres",
+      "participants": [
+        "Los Angeles Kings",
+        "Buffalo Sabres"
+      ],
+      "starts_at": "2026-03-21T20:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021103",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "San Jose Sharks — Philadelphia Flyers",
+      "participants": [
+        "San Jose Sharks",
+        "Philadelphia Flyers"
+      ],
+      "starts_at": "2026-03-21T20:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810877",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Washington Wizards — Oklahoma City Thunder",
+      "participants": [
+        "Washington Wizards",
+        "Oklahoma City Thunder"
+      ],
+      "starts_at": "2026-03-21T21:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021104",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Columbus Blue Jackets — Seattle Kraken",
+      "participants": [
+        "Columbus Blue Jackets",
+        "Seattle Kraken"
+      ],
+      "starts_at": "2026-03-21T21:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810878",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Charlotte Hornets — Memphis Grizzlies",
+      "participants": [
+        "Charlotte Hornets",
+        "Memphis Grizzlies"
+      ],
+      "starts_at": "2026-03-21T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810879",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Orlando Magic — Los Angeles Lakers",
+      "participants": [
+        "Orlando Magic",
+        "Los Angeles Lakers"
+      ],
+      "starts_at": "2026-03-21T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810880",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "New Orleans Pelicans — Cleveland Cavaliers",
+      "participants": [
+        "New Orleans Pelicans",
+        "Cleveland Cavaliers"
+      ],
+      "starts_at": "2026-03-21T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021105",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Montréal Canadiens — New York Islanders",
+      "participants": [
+        "Montréal Canadiens",
+        "New York Islanders"
+      ],
+      "starts_at": "2026-03-21T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021106",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Ottawa Senators — Toronto Maple Leafs",
+      "participants": [
+        "Ottawa Senators",
+        "Toronto Maple Leafs"
+      ],
+      "starts_at": "2026-03-21T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021107",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Vancouver Canucks — St. Louis Blues",
+      "participants": [
+        "Vancouver Canucks",
+        "St. Louis Blues"
+      ],
+      "starts_at": "2026-03-21T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810881",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Atlanta Hawks — Golden State Warriors",
+      "participants": [
+        "Atlanta Hawks",
+        "Golden State Warriors"
+      ],
+      "starts_at": "2026-03-22T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810882",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Houston Rockets — Miami Heat",
+      "participants": [
+        "Houston Rockets",
+        "Miami Heat"
+      ],
+      "starts_at": "2026-03-22T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810883",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "San Antonio Spurs — Indiana Pacers",
+      "participants": [
+        "San Antonio Spurs",
+        "Indiana Pacers"
+      ],
+      "starts_at": "2026-03-22T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021108",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Detroit Red Wings — Boston Bruins",
+      "participants": [
+        "Detroit Red Wings",
+        "Boston Bruins"
+      ],
+      "starts_at": "2026-03-22T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810884",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Dallas Mavericks — LA Clippers",
+      "participants": [
+        "Dallas Mavericks",
+        "LA Clippers"
+      ],
+      "starts_at": "2026-03-22T00:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810885",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Utah Jazz — Philadelphia 76ers",
+      "participants": [
+        "Utah Jazz",
+        "Philadelphia 76ers"
+      ],
+      "starts_at": "2026-03-22T01:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810886",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Phoenix Suns — Milwaukee Bucks",
+      "participants": [
+        "Phoenix Suns",
+        "Milwaukee Bucks"
+      ],
+      "starts_at": "2026-03-22T02:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021109",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Edmonton Oilers — Tampa Bay Lightning",
+      "participants": [
+        "Edmonton Oilers",
+        "Tampa Bay Lightning"
+      ],
+      "starts_at": "2026-03-22T02:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-77493",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "1. FSV Mainz 05 — Eintracht Frankfurt",
+      "participants": [
+        "1. FSV Mainz 05",
+        "Eintracht Frankfurt"
+      ],
+      "starts_at": "2026-03-22T14:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021110",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "New York Rangers — Winnipeg Jets",
+      "participants": [
+        "New York Rangers",
+        "Winnipeg Jets"
+      ],
+      "starts_at": "2026-03-22T16:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021111",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Washington Capitals — Colorado Avalanche",
+      "participants": [
+        "Washington Capitals",
+        "Colorado Avalanche"
+      ],
+      "starts_at": "2026-03-22T16:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-77497",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "FC St. Pauli — SC Freiburg",
+      "participants": [
+        "FC St. Pauli",
+        "SC Freiburg"
+      ],
+      "starts_at": "2026-03-22T16:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-77496",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "FC Augsburg — VfB Stuttgart",
+      "participants": [
+        "FC Augsburg",
+        "VfB Stuttgart"
+      ],
+      "starts_at": "2026-03-22T18:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021112",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Pittsburgh Penguins — Carolina Hurricanes",
+      "participants": [
+        "Pittsburgh Penguins",
+        "Carolina Hurricanes"
+      ],
+      "starts_at": "2026-03-22T19:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021113",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Chicago Blackhawks — Nashville Predators",
+      "participants": [
+        "Chicago Blackhawks",
+        "Nashville Predators"
+      ],
+      "starts_at": "2026-03-22T19:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810887",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Denver Nuggets — Portland Trail Blazers",
+      "participants": [
+        "Denver Nuggets",
+        "Portland Trail Blazers"
+      ],
+      "starts_at": "2026-03-22T21:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810888",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Sacramento Kings — Brooklyn Nets",
+      "participants": [
+        "Sacramento Kings",
+        "Brooklyn Nets"
+      ],
+      "starts_at": "2026-03-22T22:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021114",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "New York Islanders — Columbus Blue Jackets",
+      "participants": [
+        "New York Islanders",
+        "Columbus Blue Jackets"
+      ],
+      "starts_at": "2026-03-22T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021115",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Dallas Stars — Vegas Golden Knights",
+      "participants": [
+        "Dallas Stars",
+        "Vegas Golden Knights"
+      ],
+      "starts_at": "2026-03-22T23:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810889",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "New York Knicks — Washington Wizards",
+      "participants": [
+        "New York Knicks",
+        "Washington Wizards"
+      ],
+      "starts_at": "2026-03-22T23:30:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810890",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Boston Celtics — Minnesota Timberwolves",
+      "participants": [
+        "Boston Celtics",
+        "Minnesota Timberwolves"
+      ],
+      "starts_at": "2026-03-23T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021116",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Calgary Flames — Tampa Bay Lightning",
+      "participants": [
+        "Calgary Flames",
+        "Tampa Bay Lightning"
+      ],
+      "starts_at": "2026-03-23T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021117",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Anaheim Ducks — Buffalo Sabres",
+      "participants": [
+        "Anaheim Ducks",
+        "Buffalo Sabres"
+      ],
+      "starts_at": "2026-03-23T00:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401810891",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Phoenix Suns — Toronto Raptors",
+      "participants": [
+        "Phoenix Suns",
+        "Toronto Raptors"
+      ],
+      "starts_at": "2026-03-23T01:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2025021118",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Utah Mammoth — Los Angeles Kings",
+      "participants": [
+        "Utah Mammoth",
+        "Los Angeles Kings"
+      ],
+      "starts_at": "2026-03-23T01:00:00+00:00",
+      "received_at": "2026-03-18T20:00:00+03:00",
+      "status": "scheduled"
+    }
+  ],
+  "event_sources": {
+    "openliga-81146": "https://api.openligadb.de/getmatchdata/ucl/2025",
+    "openliga-81147": "https://api.openligadb.de/getmatchdata/ucl/2025",
+    "openliga-81148": "https://api.openligadb.de/getmatchdata/ucl/2025",
+    "openliga-81149": "https://api.openligadb.de/getmatchdata/ucl/2025",
+    "nba-401810854": "https://www.espn.com/nba/game/_/gameId/401810854",
+    "nhl-2025021077": "https://www.nhl.com/gamecenter/njd-vs-nyr/2026/03/18/2025021077",
+    "nhl-2025021078": "https://www.nhl.com/gamecenter/pit-vs-car/2026/03/18/2025021078",
+    "nba-401810855": "https://www.espn.com/nba/game/_/gameId/401810855",
+    "nba-401810856": "https://www.espn.com/nba/game/_/gameId/401810856",
+    "nhl-2025021079": "https://www.nhl.com/gamecenter/ott-vs-wsh/2026/03/18/2025021079",
+    "nba-401810857": "https://www.espn.com/nba/game/_/gameId/401810857",
+    "nba-401810859": "https://www.espn.com/nba/game/_/gameId/401810859",
+    "nba-401810860": "https://www.espn.com/nba/game/_/gameId/401810860",
+    "nba-401810861": "https://www.espn.com/nba/game/_/gameId/401810861",
+    "nba-401858693": "https://www.espn.com/nba/game/_/gameId/401858693",
+    "nba-401810862": "https://www.espn.com/nba/game/_/gameId/401810862",
+    "nhl-2025021080": "https://www.nhl.com/gamecenter/dal-vs-col/2026/03/18/2025021080",
+    "nhl-2025021081": "https://www.nhl.com/gamecenter/stl-vs-cgy/2026/03/18/2025021081",
+    "nhl-2025021082": "https://www.nhl.com/gamecenter/phi-vs-ana/2026/03/18/2025021082",
+    "nba-401810863": "https://www.espn.com/nba/game/_/gameId/401810863",
+    "nba-401810864": "https://www.espn.com/nba/game/_/gameId/401810864",
+    "nhl-2025021083": "https://www.nhl.com/gamecenter/wpg-vs-bos/2026/03/19/2025021083",
+    "nhl-2025021084": "https://www.nhl.com/gamecenter/nyi-vs-ott/2026/03/19/2025021084",
+    "nhl-2025021085": "https://www.nhl.com/gamecenter/mtl-vs-det/2026/03/19/2025021085",
+    "nhl-2025021086": "https://www.nhl.com/gamecenter/nyr-vs-cbj/2026/03/19/2025021086",
+    "nhl-2025021088": "https://www.nhl.com/gamecenter/chi-vs-min/2026/03/19/2025021088",
+    "nba-401810865": "https://www.espn.com/nba/game/_/gameId/401810865",
+    "nba-401810866": "https://www.espn.com/nba/game/_/gameId/401810866",
+    "nba-401810867": "https://www.espn.com/nba/game/_/gameId/401810867",
+    "nba-401810868": "https://www.espn.com/nba/game/_/gameId/401810868",
+    "nhl-2025021087": "https://www.nhl.com/gamecenter/sea-vs-nsh/2026/03/19/2025021087",
+    "nba-401810869": "https://www.espn.com/nba/game/_/gameId/401810869",
+    "nhl-2025021089": "https://www.nhl.com/gamecenter/fla-vs-edm/2026/03/19/2025021089",
+    "nba-401810870": "https://www.espn.com/nba/game/_/gameId/401810870",
+    "nhl-2025021090": "https://www.nhl.com/gamecenter/tbl-vs-van/2026/03/19/2025021090",
+    "nhl-2025021091": "https://www.nhl.com/gamecenter/uta-vs-vgk/2026/03/19/2025021091",
+    "nhl-2025021092": "https://www.nhl.com/gamecenter/buf-vs-sjs/2026/03/19/2025021092",
+    "nhl-2025021093": "https://www.nhl.com/gamecenter/phi-vs-lak/2026/03/19/2025021093",
+    "openliga-77494": "https://api.openligadb.de/getmatchdata/bl1/2025",
+    "nhl-2025021094": "https://www.nhl.com/gamecenter/car-vs-tor/2026/03/20/2025021094",
+    "nhl-2025021095": "https://www.nhl.com/gamecenter/njd-vs-wsh/2026/03/20/2025021095",
+    "nba-401810871": "https://www.espn.com/nba/game/_/gameId/401810871",
+    "nba-401810872": "https://www.espn.com/nba/game/_/gameId/401810872",
+    "nba-401810873": "https://www.espn.com/nba/game/_/gameId/401810873",
+    "nba-401810874": "https://www.espn.com/nba/game/_/gameId/401810874",
+    "nba-401810875": "https://www.espn.com/nba/game/_/gameId/401810875",
+    "nhl-2025021096": "https://www.nhl.com/gamecenter/col-vs-chi/2026/03/20/2025021096",
+    "nba-401810876": "https://www.espn.com/nba/game/_/gameId/401810876",
+    "nhl-2025021097": "https://www.nhl.com/gamecenter/fla-vs-cgy/2026/03/20/2025021097",
+    "nhl-2025021098": "https://www.nhl.com/gamecenter/ana-vs-uta/2026/03/20/2025021098",
+    "openliga-77491": "https://api.openligadb.de/getmatchdata/bl1/2025",
+    "openliga-77495": "https://api.openligadb.de/getmatchdata/bl1/2025",
+    "openliga-77498": "https://api.openligadb.de/getmatchdata/bl1/2025",
+    "openliga-77499": "https://api.openligadb.de/getmatchdata/bl1/2025",
+    "nhl-2025021099": "https://www.nhl.com/gamecenter/wpg-vs-pit/2026/03/21/2025021099",
+    "openliga-77492": "https://api.openligadb.de/getmatchdata/bl1/2025",
+    "nhl-2025021100": "https://www.nhl.com/gamecenter/vgk-vs-nsh/2026/03/21/2025021100",
+    "nhl-2025021101": "https://www.nhl.com/gamecenter/dal-vs-min/2026/03/21/2025021101",
+    "nhl-2025021102": "https://www.nhl.com/gamecenter/buf-vs-lak/2026/03/21/2025021102",
+    "nhl-2025021103": "https://www.nhl.com/gamecenter/phi-vs-sjs/2026/03/21/2025021103",
+    "nba-401810877": "https://www.espn.com/nba/game/_/gameId/401810877",
+    "nhl-2025021104": "https://www.nhl.com/gamecenter/sea-vs-cbj/2026/03/21/2025021104",
+    "nba-401810878": "https://www.espn.com/nba/game/_/gameId/401810878",
+    "nba-401810879": "https://www.espn.com/nba/game/_/gameId/401810879",
+    "nba-401810880": "https://www.espn.com/nba/game/_/gameId/401810880",
+    "nhl-2025021105": "https://www.nhl.com/gamecenter/nyi-vs-mtl/2026/03/21/2025021105",
+    "nhl-2025021106": "https://www.nhl.com/gamecenter/tor-vs-ott/2026/03/21/2025021106",
+    "nhl-2025021107": "https://www.nhl.com/gamecenter/stl-vs-van/2026/03/21/2025021107",
+    "nba-401810881": "https://www.espn.com/nba/game/_/gameId/401810881",
+    "nba-401810882": "https://www.espn.com/nba/game/_/gameId/401810882",
+    "nba-401810883": "https://www.espn.com/nba/game/_/gameId/401810883",
+    "nhl-2025021108": "https://www.nhl.com/gamecenter/bos-vs-det/2026/03/21/2025021108",
+    "nba-401810884": "https://www.espn.com/nba/game/_/gameId/401810884",
+    "nba-401810885": "https://www.espn.com/nba/game/_/gameId/401810885",
+    "nba-401810886": "https://www.espn.com/nba/game/_/gameId/401810886",
+    "nhl-2025021109": "https://www.nhl.com/gamecenter/tbl-vs-edm/2026/03/21/2025021109",
+    "openliga-77493": "https://api.openligadb.de/getmatchdata/bl1/2025",
+    "nhl-2025021110": "https://www.nhl.com/gamecenter/wpg-vs-nyr/2026/03/22/2025021110",
+    "nhl-2025021111": "https://www.nhl.com/gamecenter/col-vs-wsh/2026/03/22/2025021111",
+    "openliga-77497": "https://api.openligadb.de/getmatchdata/bl1/2025",
+    "openliga-77496": "https://api.openligadb.de/getmatchdata/bl1/2025",
+    "nhl-2025021112": "https://www.nhl.com/gamecenter/car-vs-pit/2026/03/22/2025021112",
+    "nhl-2025021113": "https://www.nhl.com/gamecenter/nsh-vs-chi/2026/03/22/2025021113",
+    "nba-401810887": "https://www.espn.com/nba/game/_/gameId/401810887",
+    "nba-401810888": "https://www.espn.com/nba/game/_/gameId/401810888",
+    "nhl-2025021114": "https://www.nhl.com/gamecenter/cbj-vs-nyi/2026/03/22/2025021114",
+    "nhl-2025021115": "https://www.nhl.com/gamecenter/vgk-vs-dal/2026/03/22/2025021115",
+    "nba-401810889": "https://www.espn.com/nba/game/_/gameId/401810889",
+    "nba-401810890": "https://www.espn.com/nba/game/_/gameId/401810890",
+    "nhl-2025021116": "https://www.nhl.com/gamecenter/tbl-vs-cgy/2026/03/22/2025021116",
+    "nhl-2025021117": "https://www.nhl.com/gamecenter/buf-vs-ana/2026/03/22/2025021117",
+    "nba-401810891": "https://www.espn.com/nba/game/_/gameId/401810891",
+    "nhl-2025021118": "https://www.nhl.com/gamecenter/lak-vs-uta/2026/03/22/2025021118"
+  }
+}

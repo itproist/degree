@@ -88,7 +88,7 @@ def _synthetic_calendar(days):
                 "event_id": f"{day:03}-{slot:02}",
                 "sport": sport,
                 "tournament": tournament,
-                "title": f"Учебное событие {day + 1}.{slot + 1}",
+                "title": f"Синтетическое событие {day + 1}.{slot + 1}",
                 "participants": ("Участник 1", "Участник 2"),
                 "starts_at": date + timedelta(hours=12 + slot // 3),
             }
