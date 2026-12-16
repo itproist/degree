@@ -1,0 +1,2975 @@
+{
+  "bootstrap_samples": 1000,
+  "bootstrap_seed": 42,
+  "data": {
+    "catalog": null,
+    "generator_seed": null,
+    "scenario": null,
+    "version": "xlsx-line-v1",
+    "workbook": "outputs\\01a27ec6-5d32-78d2-9265-3e3d55fe06ed\\sports_history.xlsx"
+  },
+  "k": 10,
+  "periods": {
+    "test": {
+      "context_minus_base": {
+        "confidence_interval_95": [
+          -0.016329543410856736,
+          0.031122179611465926
+        ],
+        "mrr_difference": 0.007563373608149728,
+        "sessions": 79
+      },
+      "coverage": {
+        "eligible_tournament_rate": 1.0,
+        "eligible_tournaments": 8,
+        "loaded_tournaments": 8,
+        "macro_tournament_mrr_at_10": {
+          "base": 0.43463916139455516,
+          "context": 0.4360383047784283,
+          "popularity": 0.3168164848120712,
+          "without_calendar": 0.4330747143299549,
+          "without_device": 0.45233910702217267,
+          "without_session_actions": 0.4313039843296436,
+          "without_time": 0.43726368852243624
+        },
+        "tournament_rate_at_10": {
+          "base": 1.0,
+          "context": 1.0,
+          "popularity": 1.0,
+          "without_calendar": 1.0,
+          "without_device": 1.0,
+          "without_session_actions": 1.0,
+          "without_time": 1.0
+        },
+        "tournaments": [
+          {
+            "eligible": 254,
+            "excluded": {
+              "excluded_unavailable": 6322
+            },
+            "loaded": 6576,
+            "lost_targets": 0,
+            "sport": "Баскетбол",
+            "targets": 14,
+            "top_10": {
+              "base": 194,
+              "context": 206,
+              "popularity": 176,
+              "without_calendar": 206,
+              "without_device": 200,
+              "without_session_actions": 208,
+              "without_time": 203
+            },
+            "tournament": "Кубок Волги"
+          },
+          {
+            "eligible": 244,
+            "excluded": {
+              "excluded_unavailable": 6410
+            },
+            "loaded": 6654,
+            "lost_targets": 0,
+            "sport": "Баскетбол",
+            "targets": 17,
+            "top_10": {
+              "base": 203,
+              "context": 210,
+              "popularity": 219,
+              "without_calendar": 208,
+              "without_device": 206,
+              "without_session_actions": 203,
+              "without_time": 211
+            },
+            "tournament": "Лига Востока"
+          },
+          {
+            "eligible": 244,
+            "excluded": {
+              "excluded_unavailable": 6410
+            },
+            "loaded": 6654,
+            "lost_targets": 0,
+            "sport": "Теннис",
+            "targets": 19,
+            "top_10": {
+              "base": 209,
+              "context": 206,
+              "popularity": 230,
+              "without_calendar": 199,
+              "without_device": 205,
+              "without_session_actions": 204,
+              "without_time": 204
+            },
+            "tournament": "Кубок побережья"
+          },
+          {
+            "eligible": 254,
+            "excluded": {
+              "excluded_unavailable": 6322
+            },
+            "loaded": 6576,
+            "lost_targets": 0,
+            "sport": "Теннис",
+            "targets": 18,
+            "top_10": {
+              "base": 208,
+              "context": 204,
+              "popularity": 239,
+              "without_calendar": 211,
+              "without_device": 205,
+              "without_session_actions": 205,
+              "without_time": 209
+            },
+            "tournament": "Открытый турнир"
+          },
+          {
+            "eligible": 254,
+            "excluded": {
+              "excluded_unavailable": 6322
+            },
+            "loaded": 6576,
+            "lost_targets": 0,
+            "sport": "Футбол",
+            "targets": 16,
+            "top_10": {
+              "base": 236,
+              "context": 232,
+              "popularity": 230,
+              "without_calendar": 231,
+              "without_device": 235,
+              "without_session_actions": 234,
+              "without_time": 233
+            },
+            "tournament": "Кубок столицы"
+          },
+          {
+            "eligible": 244,
+            "excluded": {
+              "excluded_unavailable": 6410
+            },
+            "loaded": 6654,
+            "lost_targets": 0,
+            "sport": "Футбол",
+            "targets": 22,
+            "top_10": {
+              "base": 219,
+              "context": 225,
+              "popularity": 192,
+              "without_calendar": 226,
+              "without_device": 222,
+              "without_session_actions": 225,
+              "without_time": 225
+            },
+            "tournament": "Лига Севера"
+          },
+          {
+            "eligible": 244,
+            "excluded": {
+              "excluded_unavailable": 6410
+            },
+            "loaded": 6654,
+            "lost_targets": 0,
+            "sport": "Хоккей",
+            "targets": 16,
+            "top_10": {
+              "base": 189,
+              "context": 185,
+              "popularity": 152,
+              "without_calendar": 182,
+              "without_device": 190,
+              "without_session_actions": 188,
+              "without_time": 182
+            },
+            "tournament": "Зимний кубок"
+          },
+          {
+            "eligible": 254,
+            "excluded": {
+              "excluded_unavailable": 6322
+            },
+            "loaded": 6576,
+            "lost_targets": 0,
+            "sport": "Хоккей",
+            "targets": 12,
+            "top_10": {
+              "base": 202,
+              "context": 192,
+              "popularity": 222,
+              "without_calendar": 197,
+              "without_device": 197,
+              "without_session_actions": 193,
+              "without_time": 193
+            },
+            "tournament": "Лига Урала"
+          }
+        ],
+        "tournaments_without_targets": 0
+      },
+      "end_exclusive": "2026-10-05T00:00:00+00:00",
+      "full_utc_weeks": 0,
+      "labels": {
+        "incomplete": 0,
+        "lost_target": 0,
+        "no_open": 32,
+        "observed": 134,
+        "unlinked": 0
+      },
+      "line_comparison": {
+        "base_minus_line": {
+          "confidence_interval_95": [
+            0.07133991096438576,
+            0.19606254657228014
+          ],
+          "mrr_difference": 0.13330668088130773,
+          "users": 59
+        },
+        "context_minus_base": {
+          "confidence_interval_95": [
+            -0.016571492295214926,
+            0.035950345994477675
+          ],
+          "mrr_difference": 0.007563373608149728,
+          "users": 59
+        },
+        "context_minus_line": {
+          "confidence_interval_95": [
+            0.0826385772271515,
+            0.20056404406436706
+          ],
+          "mrr_difference": 0.1408700544894575,
+          "users": 59
+        },
+        "excluded_without_prior_open": 0,
+        "metrics": {
+          "base": {
+            "hit_rate_at_10": 0.9328358208955224,
+            "mrr_at_10": 0.43877931769722817,
+            "targets": 134
+          },
+          "context": {
+            "hit_rate_at_10": 0.9552238805970149,
+            "mrr_at_10": 0.44634269130537785,
+            "targets": 134
+          },
+          "line": {
+            "hit_rate_at_10": 0.8283582089552238,
+            "mrr_at_10": 0.3054726368159204,
+            "targets": 134
+          }
+        },
+        "requests": 166
+      },
+      "lost_target_rate": 0.0,
+      "metrics": {
+        "base": {
+          "hit_rate_at_10": 0.9328358208955224,
+          "mrr_at_10": 0.43877931769722817,
+          "targets": 134
+        },
+        "context": {
+          "hit_rate_at_10": 0.9552238805970149,
+          "mrr_at_10": 0.44634269130537785,
+          "targets": 134
+        },
+        "popularity": {
+          "hit_rate_at_10": 0.8656716417910447,
+          "mrr_at_10": 0.3339966832504146,
+          "targets": 134
+        },
+        "without_calendar": {
+          "hit_rate_at_10": 0.9328358208955224,
+          "mrr_at_10": 0.4370972518360578,
+          "targets": 134
+        },
+        "without_device": {
+          "hit_rate_at_10": 0.9552238805970149,
+          "mrr_at_10": 0.45803719497749346,
+          "targets": 134
+        },
+        "without_session_actions": {
+          "hit_rate_at_10": 0.9328358208955224,
+          "mrr_at_10": 0.43857794361525704,
+          "targets": 134
+        },
+        "without_time": {
+          "hit_rate_at_10": 0.9552238805970149,
+          "mrr_at_10": 0.44731994787964935,
+          "targets": 134
+        }
+      },
+      "no_open_rate": 0.1927710843373494,
+      "position_examples": {
+        "improved": [
+          {
+            "base_position": 4,
+            "context_position": 3,
+            "event_id": "E0293",
+            "request_id": "Q1018",
+            "sport": "Футбол",
+            "tournament": "Кубок столицы"
+          },
+          {
+            "base_position": null,
+            "context_position": 6,
+            "event_id": "E0299",
+            "request_id": "Q1020",
+            "sport": "Баскетбол",
+            "tournament": "Лига Востока"
+          },
+          {
+            "base_position": 4,
+            "context_position": 2,
+            "event_id": "E0289",
+            "request_id": "Q1011",
+            "sport": "Футбол",
+            "tournament": "Лига Севера"
+          },
+          {
+            "base_position": 6,
+            "context_position": 5,
+            "event_id": "E0291",
+            "request_id": "Q1013",
+            "sport": "Баскетбол",
+            "tournament": "Лига Востока"
+          },
+          {
+            "base_position": 5,
+            "context_position": 3,
+            "event_id": "E0294",
+            "request_id": "Q1014",
+            "sport": "Хоккей",
+            "tournament": "Лига Урала"
+          }
+        ],
+        "worsened": [
+          {
+            "base_position": 2,
+            "context_position": 3,
+            "event_id": "E0297",
+            "request_id": "Q1025",
+            "sport": "Футбол",
+            "tournament": "Лига Севера"
+          },
+          {
+            "base_position": 3,
+            "context_position": 4,
+            "event_id": "E0291",
+            "request_id": "Q1032",
+            "sport": "Баскетбол",
+            "tournament": "Лига Востока"
+          },
+          {
+            "base_position": 2,
+            "context_position": 3,
+            "event_id": "E0290",
+            "request_id": "Q1033",
+            "sport": "Хоккей",
+            "tournament": "Зимний кубок"
+          },
+          {
+            "base_position": 2,
+            "context_position": 3,
+            "event_id": "E0290",
+            "request_id": "Q1034",
+            "sport": "Хоккей",
+            "tournament": "Зимний кубок"
+          },
+          {
+            "base_position": 1,
+            "context_position": 2,
+            "event_id": "E0311",
+            "request_id": "Q1056",
+            "sport": "Теннис",
+            "tournament": "Открытый турнир"
+          }
+        ]
+      },
+      "requests": 166,
+      "slices": {
+        "device": {
+          "desktop": {
+            "base": {
+              "hit_rate_at_10": 0.96,
+              "mrr_at_10": 0.49304761904761907,
+              "targets": 50
+            },
+            "context": {
+              "hit_rate_at_10": 0.98,
+              "mrr_at_10": 0.49604761904761907,
+              "targets": 50
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.86,
+              "mrr_at_10": 0.32695238095238094,
+              "targets": 50
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.94,
+              "mrr_at_10": 0.4581269841269841,
+              "targets": 50
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.98,
+              "mrr_at_10": 0.49857936507936507,
+              "targets": 50
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.96,
+              "mrr_at_10": 0.4939920634920635,
+              "targets": 50
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.98,
+              "mrr_at_10": 0.49382539682539683,
+              "targets": 50
+            }
+          },
+          "mobile": {
+            "base": {
+              "hit_rate_at_10": 0.9166666666666666,
+              "mrr_at_10": 0.4064767573696145,
+              "targets": 84
+            },
+            "context": {
+              "hit_rate_at_10": 0.9404761904761905,
+              "mrr_at_10": 0.4167564247921391,
+              "targets": 84
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8690476190476191,
+              "mrr_at_10": 0.3381897203325775,
+              "targets": 84
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9285714285714286,
+              "mrr_at_10": 0.42457955404383974,
+              "targets": 84
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9404761904761905,
+              "mrr_at_10": 0.4339049508692366,
+              "targets": 84
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9166666666666666,
+              "mrr_at_10": 0.40559334845049133,
+              "targets": 84
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9404761904761905,
+              "mrr_at_10": 0.4196381330309902,
+              "targets": 84
+            }
+          }
+        },
+        "request": {
+          "first": {
+            "base": {
+              "hit_rate_at_10": 0.9552238805970149,
+              "mrr_at_10": 0.42680052120350626,
+              "targets": 67
+            },
+            "context": {
+              "hit_rate_at_10": 0.9552238805970149,
+              "mrr_at_10": 0.41876924899312956,
+              "targets": 67
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8955223880597015,
+              "mrr_at_10": 0.3464581852641554,
+              "targets": 67
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9253731343283582,
+              "mrr_at_10": 0.406621653636579,
+              "targets": 67
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9552238805970149,
+              "mrr_at_10": 0.4394219379294006,
+              "targets": 67
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9552238805970149,
+              "mrr_at_10": 0.42546789860222695,
+              "targets": 67
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9552238805970149,
+              "mrr_at_10": 0.4119580668088131,
+              "targets": 67
+            }
+          },
+          "repeat": {
+            "base": {
+              "hit_rate_at_10": 0.9104477611940298,
+              "mrr_at_10": 0.45075811419095,
+              "targets": 67
+            },
+            "context": {
+              "hit_rate_at_10": 0.9552238805970149,
+              "mrr_at_10": 0.47391613361762613,
+              "targets": 67
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.835820895522388,
+              "mrr_at_10": 0.3215351812366738,
+              "targets": 67
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9402985074626866,
+              "mrr_at_10": 0.4675728500355366,
+              "targets": 67
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9552238805970149,
+              "mrr_at_10": 0.47665245202558637,
+              "targets": 67
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9104477611940298,
+              "mrr_at_10": 0.45168798862828713,
+              "targets": 67
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9552238805970149,
+              "mrr_at_10": 0.48268182895048567,
+              "targets": 67
+            }
+          }
+        },
+        "status": {
+          "live": {
+            "base": {
+              "hit_rate_at_10": 1,
+              "mrr_at_10": 0.5700204813108039,
+              "targets": 31
+            },
+            "context": {
+              "hit_rate_at_10": 1,
+              "mrr_at_10": 0.5807603686635945,
+              "targets": 31
+            },
+            "popularity": {
+              "hit_rate_at_10": 1,
+              "mrr_at_10": 0.4597542242703533,
+              "targets": 31
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9354838709677419,
+              "mrr_at_10": 0.42095494111623144,
+              "targets": 31
+            },
+            "without_device": {
+              "hit_rate_at_10": 1,
+              "mrr_at_10": 0.5816692268305171,
+              "targets": 31
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 1,
+              "mrr_at_10": 0.5758448540706606,
+              "targets": 31
+            },
+            "without_time": {
+              "hit_rate_at_10": 1,
+              "mrr_at_10": 0.5908090117767537,
+              "targets": 31
+            }
+          },
+          "scheduled": {
+            "base": {
+              "hit_rate_at_10": 0.912621359223301,
+              "mrr_at_10": 0.3992795500077053,
+              "targets": 103
+            },
+            "context": {
+              "hit_rate_at_10": 0.941747572815534,
+              "mrr_at_10": 0.40588688549853597,
+              "targets": 103
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8252427184466019,
+              "mrr_at_10": 0.29614732624441364,
+              "targets": 103
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9320388349514563,
+              "mrr_at_10": 0.44195561719833565,
+              "targets": 103
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.941747572815534,
+              "mrr_at_10": 0.42082755432269997,
+              "targets": 103
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.912621359223301,
+              "mrr_at_10": 0.39726460163353366,
+              "targets": 103
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.941747572815534,
+              "mrr_at_10": 0.40413391893974415,
+              "targets": 103
+            }
+          }
+        },
+        "tournament": [
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.5448412698412698,
+                "targets": 14
+              },
+              "context": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.48174603174603176,
+                "targets": 14
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.7142857142857143,
+                "mrr_at_10": 0.1179421768707483,
+                "targets": 14
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.5210317460317461,
+                "targets": 14
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.5107142857142857,
+                "targets": 14
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.4935374149659864,
+                "targets": 14
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.49722222222222223,
+                "targets": 14
+              }
+            },
+            "sport": "Баскетбол",
+            "tournament": "Кубок Волги"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9411764705882353,
+                "mrr_at_10": 0.5191176470588236,
+                "targets": 17
+              },
+              "context": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.5259803921568628,
+                "targets": 17
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.9411764705882353,
+                "mrr_at_10": 0.4351073762838469,
+                "targets": 17
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9411764705882353,
+                "mrr_at_10": 0.5103641456582633,
+                "targets": 17
+              },
+              "without_device": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.5308823529411765,
+                "targets": 17
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9411764705882353,
+                "mrr_at_10": 0.5191176470588236,
+                "targets": 17
+              },
+              "without_time": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.5279411764705882,
+                "targets": 17
+              }
+            },
+            "sport": "Баскетбол",
+            "tournament": "Лига Востока"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9473684210526315,
+                "mrr_at_10": 0.3950710108604845,
+                "targets": 19
+              },
+              "context": {
+                "hit_rate_at_10": 0.9473684210526315,
+                "mrr_at_10": 0.4229949874686717,
+                "targets": 19
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.8947368421052632,
+                "mrr_at_10": 0.3460526315789474,
+                "targets": 19
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.8947368421052632,
+                "mrr_at_10": 0.27205513784461155,
+                "targets": 19
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9473684210526315,
+                "mrr_at_10": 0.42257727652464494,
+                "targets": 19
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9473684210526315,
+                "mrr_at_10": 0.42080200501253134,
+                "targets": 19
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9473684210526315,
+                "mrr_at_10": 0.3979323308270677,
+                "targets": 19
+              }
+            },
+            "sport": "Теннис",
+            "tournament": "Кубок побережья"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.8888888888888888,
+                "mrr_at_10": 0.4078703703703704,
+                "targets": 18
+              },
+              "context": {
+                "hit_rate_at_10": 0.9444444444444444,
+                "mrr_at_10": 0.4001543209876543,
+                "targets": 18
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.7777777777777778,
+                "mrr_at_10": 0.4002204585537919,
+                "targets": 18
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9444444444444444,
+                "mrr_at_10": 0.46358024691358024,
+                "targets": 18
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9444444444444444,
+                "mrr_at_10": 0.4001543209876543,
+                "targets": 18
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.8888888888888888,
+                "mrr_at_10": 0.4125,
+                "targets": 18
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9444444444444444,
+                "mrr_at_10": 0.4279320987654321,
+                "targets": 18
+              }
+            },
+            "sport": "Теннис",
+            "tournament": "Открытый турнир"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9375,
+                "mrr_at_10": 0.3559027777777778,
+                "targets": 16
+              },
+              "context": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.4059771825396825,
+                "targets": 16
+              },
+              "popularity": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.2208829365079365,
+                "targets": 16
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.41803075396825395,
+                "targets": 16
+              },
+              "without_device": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.43834325396825397,
+                "targets": 16
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9375,
+                "mrr_at_10": 0.3701388888888889,
+                "targets": 16
+              },
+              "without_time": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.40101686507936507,
+                "targets": 16
+              }
+            },
+            "sport": "Футбол",
+            "tournament": "Кубок столицы"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9545454545454546,
+                "mrr_at_10": 0.4698773448773449,
+                "targets": 22
+              },
+              "context": {
+                "hit_rate_at_10": 0.9545454545454546,
+                "mrr_at_10": 0.5378787878787878,
+                "targets": 22
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.9090909090909091,
+                "mrr_at_10": 0.4713203463203463,
+                "targets": 22
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9545454545454546,
+                "mrr_at_10": 0.5340909090909091,
+                "targets": 22
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9545454545454546,
+                "mrr_at_10": 0.5075757575757576,
+                "targets": 22
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9545454545454546,
+                "mrr_at_10": 0.4888167388167388,
+                "targets": 22
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9545454545454546,
+                "mrr_at_10": 0.5416666666666666,
+                "targets": 22
+              }
+            },
+            "sport": "Футбол",
+            "tournament": "Лига Севера"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.5126736111111111,
+                "targets": 16
+              },
+              "context": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.4980654761904762,
+                "targets": 16
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.875,
+                "mrr_at_10": 0.3773313492063492,
+                "targets": 16
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9375,
+                "mrr_at_10": 0.4257688492063492,
+                "targets": 16
+              },
+              "without_device": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.5221230158730159,
+                "targets": 16
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.4980654761904762,
+                "targets": 16
+              },
+              "without_time": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.4888888888888889,
+                "targets": 16
+              }
+            },
+            "sport": "Хоккей",
+            "tournament": "Зимний кубок"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.8333333333333334,
+                "mrr_at_10": 0.27175925925925926,
+                "targets": 12
+              },
+              "context": {
+                "hit_rate_at_10": 0.8333333333333334,
+                "mrr_at_10": 0.21550925925925926,
+                "targets": 12
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.75,
+                "mrr_at_10": 0.16567460317460317,
+                "targets": 12
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.8333333333333334,
+                "mrr_at_10": 0.3196759259259259,
+                "targets": 12
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.8333333333333334,
+                "mrr_at_10": 0.2863425925925926,
+                "targets": 12
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.8333333333333334,
+                "mrr_at_10": 0.2474537037037037,
+                "targets": 12
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.8333333333333334,
+                "mrr_at_10": 0.21550925925925926,
+                "targets": 12
+              }
+            },
+            "sport": "Хоккей",
+            "tournament": "Лига Урала"
+          }
+        ],
+        "visit": {
+          "repeat": {
+            "base": {
+              "hit_rate_at_10": 0.9328358208955224,
+              "mrr_at_10": 0.43877931769722817,
+              "targets": 134
+            },
+            "context": {
+              "hit_rate_at_10": 0.9552238805970149,
+              "mrr_at_10": 0.44634269130537785,
+              "targets": 134
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8656716417910447,
+              "mrr_at_10": 0.3339966832504146,
+              "targets": 134
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9328358208955224,
+              "mrr_at_10": 0.4370972518360578,
+              "targets": 134
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9552238805970149,
+              "mrr_at_10": 0.45803719497749346,
+              "targets": 134
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9328358208955224,
+              "mrr_at_10": 0.43857794361525704,
+              "targets": 134
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9552238805970149,
+              "mrr_at_10": 0.44731994787964935,
+              "targets": 134
+            }
+          }
+        }
+      },
+      "start": "2026-10-01T00:00:00+00:00"
+    },
+    "train": {
+      "coverage": {
+        "eligible_tournament_rate": 1.0,
+        "eligible_tournaments": 8,
+        "loaded_tournaments": 8,
+        "macro_tournament_mrr_at_10": {
+          "base": 0.38188630364862075,
+          "context": 0.4123213756644802,
+          "popularity": 0.34810019607432474,
+          "without_calendar": 0.4015739340900701,
+          "without_device": 0.411030588536774,
+          "without_session_actions": 0.386745337258999,
+          "without_time": 0.40611096423139237
+        },
+        "tournament_rate_at_10": {
+          "base": 1.0,
+          "context": 1.0,
+          "popularity": 1.0,
+          "without_calendar": 1.0,
+          "without_device": 1.0,
+          "without_session_actions": 1.0,
+          "without_time": 1.0
+        },
+        "tournaments": [
+          {
+            "eligible": 1284,
+            "excluded": {
+              "excluded_unavailable": 12020
+            },
+            "loaded": 13304,
+            "lost_targets": 0,
+            "sport": "Баскетбол",
+            "targets": 84,
+            "top_10": {
+              "base": 972,
+              "context": 1074,
+              "popularity": 941,
+              "without_calendar": 1093,
+              "without_device": 1048,
+              "without_session_actions": 1082,
+              "without_time": 1057
+            },
+            "tournament": "Кубок Волги"
+          },
+          {
+            "eligible": 1284,
+            "excluded": {
+              "excluded_unavailable": 12448
+            },
+            "loaded": 13732,
+            "lost_targets": 0,
+            "sport": "Баскетбол",
+            "targets": 105,
+            "top_10": {
+              "base": 1101,
+              "context": 1169,
+              "popularity": 1097,
+              "without_calendar": 1158,
+              "without_device": 1148,
+              "without_session_actions": 1163,
+              "without_time": 1142
+            },
+            "tournament": "Лига Востока"
+          },
+          {
+            "eligible": 1284,
+            "excluded": {
+              "excluded_unavailable": 12448
+            },
+            "loaded": 13732,
+            "lost_targets": 0,
+            "sport": "Теннис",
+            "targets": 83,
+            "top_10": {
+              "base": 1102,
+              "context": 1040,
+              "popularity": 1126,
+              "without_calendar": 1052,
+              "without_device": 1018,
+              "without_session_actions": 1048,
+              "without_time": 1077
+            },
+            "tournament": "Кубок побережья"
+          },
+          {
+            "eligible": 1284,
+            "excluded": {
+              "excluded_unavailable": 12020
+            },
+            "loaded": 13304,
+            "lost_targets": 0,
+            "sport": "Теннис",
+            "targets": 84,
+            "top_10": {
+              "base": 1097,
+              "context": 1085,
+              "popularity": 1105,
+              "without_calendar": 1059,
+              "without_device": 1058,
+              "without_session_actions": 1077,
+              "without_time": 1118
+            },
+            "tournament": "Открытый турнир"
+          },
+          {
+            "eligible": 1284,
+            "excluded": {
+              "excluded_unavailable": 12020
+            },
+            "loaded": 13304,
+            "lost_targets": 0,
+            "sport": "Футбол",
+            "targets": 78,
+            "top_10": {
+              "base": 1090,
+              "context": 1079,
+              "popularity": 1086,
+              "without_calendar": 1100,
+              "without_device": 1082,
+              "without_session_actions": 1082,
+              "without_time": 1084
+            },
+            "tournament": "Кубок столицы"
+          },
+          {
+            "eligible": 1284,
+            "excluded": {
+              "excluded_unavailable": 12448
+            },
+            "loaded": 13732,
+            "lost_targets": 0,
+            "sport": "Футбол",
+            "targets": 105,
+            "top_10": {
+              "base": 1108,
+              "context": 1146,
+              "popularity": 1088,
+              "without_calendar": 1131,
+              "without_device": 1114,
+              "without_session_actions": 1152,
+              "without_time": 1153
+            },
+            "tournament": "Лига Севера"
+          },
+          {
+            "eligible": 1284,
+            "excluded": {
+              "excluded_unavailable": 12448
+            },
+            "loaded": 13732,
+            "lost_targets": 0,
+            "sport": "Хоккей",
+            "targets": 66,
+            "top_10": {
+              "base": 1019,
+              "context": 996,
+              "popularity": 1013,
+              "without_calendar": 989,
+              "without_device": 1031,
+              "without_session_actions": 989,
+              "without_time": 979
+            },
+            "tournament": "Зимний кубок"
+          },
+          {
+            "eligible": 1284,
+            "excluded": {
+              "excluded_unavailable": 12020
+            },
+            "loaded": 13304,
+            "lost_targets": 0,
+            "sport": "Хоккей",
+            "targets": 83,
+            "top_10": {
+              "base": 1071,
+              "context": 971,
+              "popularity": 1104,
+              "without_calendar": 978,
+              "without_device": 1061,
+              "without_session_actions": 967,
+              "without_time": 950
+            },
+            "tournament": "Лига Урала"
+          }
+        ],
+        "tournaments_without_targets": 0
+      },
+      "end_exclusive": "2026-09-27T00:00:00+00:00",
+      "full_utc_weeks": 2,
+      "labels": {
+        "incomplete": 0,
+        "lost_target": 0,
+        "no_open": 168,
+        "observed": 688,
+        "unlinked": 0
+      },
+      "lost_target_rate": 0.0,
+      "metrics": {
+        "base": {
+          "hit_rate_at_10": 0.9316860465116279,
+          "mrr_at_10": 0.3892418789221115,
+          "targets": 688
+        },
+        "context": {
+          "hit_rate_at_10": 0.938953488372093,
+          "mrr_at_10": 0.4212751476559616,
+          "targets": 688
+        },
+        "popularity": {
+          "hit_rate_at_10": 0.8822674418604651,
+          "mrr_at_10": 0.35471460871170174,
+          "targets": 688
+        },
+        "without_calendar": {
+          "hit_rate_at_10": 0.9287790697674418,
+          "mrr_at_10": 0.4098404623477298,
+          "targets": 688
+        },
+        "without_device": {
+          "hit_rate_at_10": 0.940406976744186,
+          "mrr_at_10": 0.41939426448874123,
+          "targets": 688
+        },
+        "without_session_actions": {
+          "hit_rate_at_10": 0.9375,
+          "mrr_at_10": 0.3960542404946475,
+          "targets": 688
+        },
+        "without_time": {
+          "hit_rate_at_10": 0.9331395348837209,
+          "mrr_at_10": 0.41465023994093764,
+          "targets": 688
+        }
+      },
+      "no_open_rate": 0.19626168224299065,
+      "position_examples": {
+        "improved": [
+          {
+            "base_position": 9,
+            "context_position": 3,
+            "event_id": "E0009",
+            "request_id": "Q0022",
+            "sport": "Футбол",
+            "tournament": "Лига Севера"
+          },
+          {
+            "base_position": 8,
+            "context_position": 6,
+            "event_id": "E0008",
+            "request_id": "Q0027",
+            "sport": "Теннис",
+            "tournament": "Открытый турнир"
+          },
+          {
+            "base_position": null,
+            "context_position": 3,
+            "event_id": "E0012",
+            "request_id": "Q0028",
+            "sport": "Теннис",
+            "tournament": "Кубок побережья"
+          },
+          {
+            "base_position": 10,
+            "context_position": 5,
+            "event_id": "E0007",
+            "request_id": "Q0005",
+            "sport": "Баскетбол",
+            "tournament": "Кубок Волги"
+          },
+          {
+            "base_position": 10,
+            "context_position": 2,
+            "event_id": "E0006",
+            "request_id": "Q0014",
+            "sport": "Хоккей",
+            "tournament": "Лига Урала"
+          }
+        ],
+        "worsened": [
+          {
+            "base_position": 5,
+            "context_position": 8,
+            "event_id": "E0001",
+            "request_id": "Q0006",
+            "sport": "Футбол",
+            "tournament": "Лига Севера"
+          },
+          {
+            "base_position": 4,
+            "context_position": 6,
+            "event_id": "E0012",
+            "request_id": "Q0032",
+            "sport": "Теннис",
+            "tournament": "Кубок побережья"
+          },
+          {
+            "base_position": 6,
+            "context_position": 9,
+            "event_id": "E0002",
+            "request_id": "Q0008",
+            "sport": "Хоккей",
+            "tournament": "Зимний кубок"
+          },
+          {
+            "base_position": 2,
+            "context_position": 3,
+            "event_id": "E0002",
+            "request_id": "Q0023",
+            "sport": "Хоккей",
+            "tournament": "Зимний кубок"
+          },
+          {
+            "base_position": 6,
+            "context_position": 7,
+            "event_id": "E0005",
+            "request_id": "Q0039",
+            "sport": "Футбол",
+            "tournament": "Кубок столицы"
+          }
+        ]
+      },
+      "requests": 856,
+      "slices": {
+        "device": {
+          "desktop": {
+            "base": {
+              "hit_rate_at_10": 0.9486166007905138,
+              "mrr_at_10": 0.3629023150762281,
+              "targets": 253
+            },
+            "context": {
+              "hit_rate_at_10": 0.9486166007905138,
+              "mrr_at_10": 0.3987279628583976,
+              "targets": 253
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8656126482213439,
+              "mrr_at_10": 0.32701079114122594,
+              "targets": 253
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9407114624505929,
+              "mrr_at_10": 0.3838179936006023,
+              "targets": 253
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9407114624505929,
+              "mrr_at_10": 0.39427661710270406,
+              "targets": 253
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9486166007905138,
+              "mrr_at_10": 0.3683574879227053,
+              "targets": 253
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9446640316205533,
+              "mrr_at_10": 0.38796348578957274,
+              "targets": 253
+            }
+          },
+          "mobile": {
+            "base": {
+              "hit_rate_at_10": 0.9218390804597701,
+              "mrr_at_10": 0.4045612114577632,
+              "targets": 435
+            },
+            "context": {
+              "hit_rate_at_10": 0.9333333333333333,
+              "mrr_at_10": 0.4343887976646597,
+              "targets": 435
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8919540229885058,
+              "mrr_at_10": 0.37082740375843826,
+              "targets": 435
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9218390804597701,
+              "mrr_at_10": 0.4249753694581281,
+              "targets": 435
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9402298850574713,
+              "mrr_at_10": 0.43400291917533296,
+              "targets": 435
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9310344827586207,
+              "mrr_at_10": 0.4121629264732713,
+              "targets": 435
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9264367816091954,
+              "mrr_at_10": 0.4301715015508119,
+              "targets": 435
+            }
+          }
+        },
+        "request": {
+          "first": {
+            "base": {
+              "hit_rate_at_10": 0.9248554913294798,
+              "mrr_at_10": 0.3748853105789522,
+              "targets": 346
+            },
+            "context": {
+              "hit_rate_at_10": 0.930635838150289,
+              "mrr_at_10": 0.38672125883108543,
+              "targets": 346
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8670520231213873,
+              "mrr_at_10": 0.34992430498210847,
+              "targets": 346
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9132947976878613,
+              "mrr_at_10": 0.3696921735939077,
+              "targets": 346
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9277456647398844,
+              "mrr_at_10": 0.38049821084503166,
+              "targets": 346
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.930635838150289,
+              "mrr_at_10": 0.3871742820442242,
+              "targets": 346
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9219653179190751,
+              "mrr_at_10": 0.3764909624736214,
+              "targets": 346
+            }
+          },
+          "repeat": {
+            "base": {
+              "hit_rate_at_10": 0.9385964912280702,
+              "mrr_at_10": 0.4037663603453077,
+              "targets": 342
+            },
+            "context": {
+              "hit_rate_at_10": 0.9473684210526315,
+              "mrr_at_10": 0.4562331755314211,
+              "targets": 342
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8976608187134503,
+              "mrr_at_10": 0.35956093938550077,
+              "targets": 342
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9444444444444444,
+              "mrr_at_10": 0.4504583217302516,
+              "targets": 342
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9532163742690059,
+              "mrr_at_10": 0.4587452427364708,
+              "targets": 342
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9444444444444444,
+              "mrr_at_10": 0.40503805810823357,
+              "targets": 342
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9444444444444444,
+              "mrr_at_10": 0.45325582474705284,
+              "targets": 342
+            }
+          }
+        },
+        "status": {
+          "live": {
+            "base": {
+              "hit_rate_at_10": 0.9741935483870968,
+              "mrr_at_10": 0.5256067588325652,
+              "targets": 155
+            },
+            "context": {
+              "hit_rate_at_10": 0.9806451612903225,
+              "mrr_at_10": 0.576500256016385,
+              "targets": 155
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.9548387096774194,
+              "mrr_at_10": 0.4720609318996416,
+              "targets": 155
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9548387096774194,
+              "mrr_at_10": 0.47185611879160266,
+              "targets": 155
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9806451612903225,
+              "mrr_at_10": 0.5485304659498208,
+              "targets": 155
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9806451612903225,
+              "mrr_at_10": 0.5590757808499744,
+              "targets": 155
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9806451612903225,
+              "mrr_at_10": 0.5555017921146953,
+              "targets": 155
+            }
+          },
+          "scheduled": {
+            "base": {
+              "hit_rate_at_10": 0.9193245778611632,
+              "mrr_at_10": 0.349586050805563,
+              "targets": 533
+            },
+            "context": {
+              "hit_rate_at_10": 0.926829268292683,
+              "mrr_at_10": 0.37613463772000355,
+              "targets": 533
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8611632270168855,
+              "mrr_at_10": 0.3205895053456029,
+              "targets": 533
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9212007504690432,
+              "mrr_at_10": 0.3918058905863784,
+              "targets": 533
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9287054409005628,
+              "mrr_at_10": 0.3818405848893654,
+              "targets": 533
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.924953095684803,
+              "mrr_at_10": 0.3486464754757438,
+              "targets": 533
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9193245778611632,
+              "mrr_at_10": 0.3736896572262426,
+              "targets": 533
+            }
+          }
+        },
+        "tournament": [
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9166666666666666,
+                "mrr_at_10": 0.42616213151927435,
+                "targets": 84
+              },
+              "context": {
+                "hit_rate_at_10": 0.9404761904761905,
+                "mrr_at_10": 0.4502220332577475,
+                "targets": 84
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.8333333333333334,
+                "mrr_at_10": 0.40982615268329553,
+                "targets": 84
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.46743197278911564,
+                "targets": 84
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9404761904761905,
+                "mrr_at_10": 0.44231386999244143,
+                "targets": 84
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9404761904761905,
+                "mrr_at_10": 0.4378495842781557,
+                "targets": 84
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.4519038170823885,
+                "targets": 84
+              }
+            },
+            "sport": "Баскетбол",
+            "tournament": "Кубок Волги"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9523809523809523,
+                "mrr_at_10": 0.3800869236583522,
+                "targets": 105
+              },
+              "context": {
+                "hit_rate_at_10": 0.9904761904761905,
+                "mrr_at_10": 0.44947089947089947,
+                "targets": 105
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.9523809523809523,
+                "mrr_at_10": 0.34532879818594103,
+                "targets": 105
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9904761904761905,
+                "mrr_at_10": 0.44065759637188207,
+                "targets": 105
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9809523809523809,
+                "mrr_at_10": 0.4369463340891912,
+                "targets": 105
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9714285714285714,
+                "mrr_at_10": 0.4296182917611489,
+                "targets": 105
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9809523809523809,
+                "mrr_at_10": 0.42366213151927434,
+                "targets": 105
+              }
+            },
+            "sport": "Баскетбол",
+            "tournament": "Лига Востока"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9518072289156626,
+                "mrr_at_10": 0.3846433352457449,
+                "targets": 83
+              },
+              "context": {
+                "hit_rate_at_10": 0.9397590361445783,
+                "mrr_at_10": 0.39468827691719255,
+                "targets": 83
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.891566265060241,
+                "mrr_at_10": 0.34322050105182633,
+                "targets": 83
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9397590361445783,
+                "mrr_at_10": 0.41205775482883916,
+                "targets": 83
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.927710843373494,
+                "mrr_at_10": 0.3953863071332951,
+                "targets": 83
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9397590361445783,
+                "mrr_at_10": 0.35248135398737807,
+                "targets": 83
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.963855421686747,
+                "mrr_at_10": 0.40747274813539874,
+                "targets": 83
+              }
+            },
+            "sport": "Теннис",
+            "tournament": "Кубок побережья"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9404761904761905,
+                "mrr_at_10": 0.45590986394557825,
+                "targets": 84
+              },
+              "context": {
+                "hit_rate_at_10": 0.9404761904761905,
+                "mrr_at_10": 0.45433673469387753,
+                "targets": 84
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.8452380952380952,
+                "mrr_at_10": 0.40762944066515494,
+                "targets": 84
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.43524187452758883,
+                "targets": 84
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9404761904761905,
+                "mrr_at_10": 0.4462490551776266,
+                "targets": 84
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9404761904761905,
+                "mrr_at_10": 0.44743953136810277,
+                "targets": 84
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9523809523809523,
+                "mrr_at_10": 0.4780328798185941,
+                "targets": 84
+              }
+            },
+            "sport": "Теннис",
+            "tournament": "Открытый турнир"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9102564102564102,
+                "mrr_at_10": 0.3082163207163207,
+                "targets": 78
+              },
+              "context": {
+                "hit_rate_at_10": 0.8717948717948718,
+                "mrr_at_10": 0.3462301587301587,
+                "targets": 78
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.8589743589743589,
+                "mrr_at_10": 0.2608109483109483,
+                "targets": 78
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.8589743589743589,
+                "mrr_at_10": 0.33894993894993897,
+                "targets": 78
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.8846153846153846,
+                "mrr_at_10": 0.3469220594220594,
+                "targets": 78
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.8974358974358975,
+                "mrr_at_10": 0.30857244607244605,
+                "targets": 78
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.8717948717948718,
+                "mrr_at_10": 0.3339133089133089,
+                "targets": 78
+              }
+            },
+            "sport": "Футбол",
+            "tournament": "Кубок столицы"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9523809523809523,
+                "mrr_at_10": 0.46249811035525323,
+                "targets": 105
+              },
+              "context": {
+                "hit_rate_at_10": 0.9619047619047619,
+                "mrr_at_10": 0.498469387755102,
+                "targets": 105
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.9047619047619048,
+                "mrr_at_10": 0.43284958427815573,
+                "targets": 105
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9333333333333333,
+                "mrr_at_10": 0.4495691609977324,
+                "targets": 105
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9523809523809523,
+                "mrr_at_10": 0.49263416477702193,
+                "targets": 105
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9523809523809523,
+                "mrr_at_10": 0.4790929705215419,
+                "targets": 105
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9619047619047619,
+                "mrr_at_10": 0.48941421012849584,
+                "targets": 105
+              }
+            },
+            "sport": "Футбол",
+            "tournament": "Лига Севера"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.8939393939393939,
+                "mrr_at_10": 0.21482082732082733,
+                "targets": 66
+              },
+              "context": {
+                "hit_rate_at_10": 0.8939393939393939,
+                "mrr_at_10": 0.23365800865800865,
+                "targets": 66
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.8787878787878788,
+                "mrr_at_10": 0.2193061568061568,
+                "targets": 66
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.8787878787878788,
+                "mrr_at_10": 0.2039862914862915,
+                "targets": 66
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9242424242424242,
+                "mrr_at_10": 0.23445767195767195,
+                "targets": 66
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.8939393939393939,
+                "mrr_at_10": 0.21456830206830207,
+                "targets": 66
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.8636363636363636,
+                "mrr_at_10": 0.2191979316979317,
+                "targets": 66
+              }
+            },
+            "sport": "Хоккей",
+            "tournament": "Зимний кубок"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9156626506024096,
+                "mrr_at_10": 0.4227529164276152,
+                "targets": 83
+              },
+              "context": {
+                "hit_rate_at_10": 0.9397590361445783,
+                "mrr_at_10": 0.4714955058328552,
+                "targets": 83
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.8674698795180723,
+                "mrr_at_10": 0.36582998661311916,
+                "targets": 83
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9397590361445783,
+                "mrr_at_10": 0.4646968827691719,
+                "targets": 83
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9518072289156626,
+                "mrr_at_10": 0.4933352457448843,
+                "targets": 83
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9397590361445783,
+                "mrr_at_10": 0.4243402180149168,
+                "targets": 83
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9036144578313253,
+                "mrr_at_10": 0.4452906865557468,
+                "targets": 83
+              }
+            },
+            "sport": "Хоккей",
+            "tournament": "Лига Урала"
+          }
+        ],
+        "visit": {
+          "first": {
+            "base": {
+              "hit_rate_at_10": 0.9489795918367347,
+              "mrr_at_10": 0.35095966958211855,
+              "targets": 98
+            },
+            "context": {
+              "hit_rate_at_10": 0.9693877551020408,
+              "mrr_at_10": 0.4264212827988338,
+              "targets": 98
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.9489795918367347,
+              "mrr_at_10": 0.35390751538710724,
+              "targets": 98
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9387755102040817,
+              "mrr_at_10": 0.4104632329122125,
+              "targets": 98
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9693877551020408,
+              "mrr_at_10": 0.4131478781988986,
+              "targets": 98
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9693877551020408,
+              "mrr_at_10": 0.38281098153547133,
+              "targets": 98
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9591836734693877,
+              "mrr_at_10": 0.4148283122772919,
+              "targets": 98
+            }
+          },
+          "repeat": {
+            "base": {
+              "hit_rate_at_10": 0.9288135593220339,
+              "mrr_at_10": 0.3956006187785849,
+              "targets": 590
+            },
+            "context": {
+              "hit_rate_at_10": 0.9338983050847458,
+              "mrr_at_10": 0.4204203658864676,
+              "targets": 590
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8711864406779661,
+              "mrr_at_10": 0.3548486682808717,
+              "targets": 590
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9271186440677966,
+              "mrr_at_10": 0.4097370191014259,
+              "targets": 590
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9355932203389831,
+              "mrr_at_10": 0.4204317998385795,
+              "targets": 590
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9322033898305084,
+              "mrr_at_10": 0.39825396825396825,
+              "targets": 590
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9288135593220339,
+              "mrr_at_10": 0.41462066182405166,
+              "targets": 590
+            }
+          }
+        }
+      },
+      "start": "2026-09-07T00:00:00+00:00"
+    },
+    "validation": {
+      "coverage": {
+        "eligible_tournament_rate": 1.0,
+        "eligible_tournaments": 8,
+        "loaded_tournaments": 8,
+        "macro_tournament_mrr_at_10": {
+          "base": 0.419868099750584,
+          "context": 0.44561279453020525,
+          "popularity": 0.3060586606437447,
+          "without_calendar": 0.44647289337743645,
+          "without_device": 0.446858988253421,
+          "without_session_actions": 0.4231434084050287,
+          "without_time": 0.43863799993822317
+        },
+        "tournament_rate_at_10": {
+          "base": 1.0,
+          "context": 1.0,
+          "popularity": 1.0,
+          "without_calendar": 1.0,
+          "without_device": 1.0,
+          "without_session_actions": 1.0,
+          "without_time": 1.0
+        },
+        "tournaments": [
+          {
+            "eligible": 226,
+            "excluded": {
+              "excluded_unavailable": 4758
+            },
+            "loaded": 4984,
+            "lost_targets": 0,
+            "sport": "Баскетбол",
+            "targets": 16,
+            "top_10": {
+              "base": 189,
+              "context": 197,
+              "popularity": 199,
+              "without_calendar": 194,
+              "without_device": 192,
+              "without_session_actions": 196,
+              "without_time": 195
+            },
+            "tournament": "Кубок Волги"
+          },
+          {
+            "eligible": 218,
+            "excluded": {
+              "excluded_unavailable": 4836
+            },
+            "loaded": 5054,
+            "lost_targets": 0,
+            "sport": "Баскетбол",
+            "targets": 13,
+            "top_10": {
+              "base": 153,
+              "context": 176,
+              "popularity": 120,
+              "without_calendar": 180,
+              "without_device": 160,
+              "without_session_actions": 175,
+              "without_time": 174
+            },
+            "tournament": "Лига Востока"
+          },
+          {
+            "eligible": 218,
+            "excluded": {
+              "excluded_unavailable": 4836
+            },
+            "loaded": 5054,
+            "lost_targets": 0,
+            "sport": "Теннис",
+            "targets": 16,
+            "top_10": {
+              "base": 189,
+              "context": 182,
+              "popularity": 185,
+              "without_calendar": 185,
+              "without_device": 180,
+              "without_session_actions": 184,
+              "without_time": 183
+            },
+            "tournament": "Кубок побережья"
+          },
+          {
+            "eligible": 226,
+            "excluded": {
+              "excluded_unavailable": 4758
+            },
+            "loaded": 4984,
+            "lost_targets": 0,
+            "sport": "Теннис",
+            "targets": 21,
+            "top_10": {
+              "base": 174,
+              "context": 166,
+              "popularity": 179,
+              "without_calendar": 161,
+              "without_device": 167,
+              "without_session_actions": 166,
+              "without_time": 169
+            },
+            "tournament": "Открытый турнир"
+          },
+          {
+            "eligible": 226,
+            "excluded": {
+              "excluded_unavailable": 4758
+            },
+            "loaded": 4984,
+            "lost_targets": 0,
+            "sport": "Футбол",
+            "targets": 17,
+            "top_10": {
+              "base": 205,
+              "context": 208,
+              "popularity": 224,
+              "without_calendar": 204,
+              "without_device": 209,
+              "without_session_actions": 208,
+              "without_time": 205
+            },
+            "tournament": "Кубок столицы"
+          },
+          {
+            "eligible": 218,
+            "excluded": {
+              "excluded_unavailable": 4836
+            },
+            "loaded": 5054,
+            "lost_targets": 0,
+            "sport": "Футбол",
+            "targets": 15,
+            "top_10": {
+              "base": 188,
+              "context": 188,
+              "popularity": 199,
+              "without_calendar": 199,
+              "without_device": 191,
+              "without_session_actions": 188,
+              "without_time": 190
+            },
+            "tournament": "Лига Севера"
+          },
+          {
+            "eligible": 218,
+            "excluded": {
+              "excluded_unavailable": 4836
+            },
+            "loaded": 5054,
+            "lost_targets": 0,
+            "sport": "Хоккей",
+            "targets": 10,
+            "top_10": {
+              "base": 181,
+              "context": 170,
+              "popularity": 148,
+              "without_calendar": 173,
+              "without_device": 182,
+              "without_session_actions": 170,
+              "without_time": 171
+            },
+            "tournament": "Зимний кубок"
+          },
+          {
+            "eligible": 226,
+            "excluded": {
+              "excluded_unavailable": 4758
+            },
+            "loaded": 4984,
+            "lost_targets": 0,
+            "sport": "Хоккей",
+            "targets": 14,
+            "top_10": {
+              "base": 201,
+              "context": 193,
+              "popularity": 226,
+              "without_calendar": 184,
+              "without_device": 199,
+              "without_session_actions": 193,
+              "without_time": 193
+            },
+            "tournament": "Лига Урала"
+          }
+        ],
+        "tournaments_without_targets": 0
+      },
+      "end_exclusive": "2026-10-01T00:00:00+00:00",
+      "full_utc_weeks": 0,
+      "labels": {
+        "incomplete": 0,
+        "lost_target": 0,
+        "no_open": 26,
+        "observed": 122,
+        "unlinked": 0
+      },
+      "lost_target_rate": 0.0,
+      "metrics": {
+        "base": {
+          "hit_rate_at_10": 0.9016393442622951,
+          "mrr_at_10": 0.43498894093156387,
+          "targets": 122
+        },
+        "context": {
+          "hit_rate_at_10": 0.9098360655737705,
+          "mrr_at_10": 0.45940996617226126,
+          "targets": 122
+        },
+        "popularity": {
+          "hit_rate_at_10": 0.8524590163934426,
+          "mrr_at_10": 0.32624577153265677,
+          "targets": 122
+        },
+        "without_calendar": {
+          "hit_rate_at_10": 0.9098360655737705,
+          "mrr_at_10": 0.45767629456154046,
+          "targets": 122
+        },
+        "without_device": {
+          "hit_rate_at_10": 0.9262295081967213,
+          "mrr_at_10": 0.45954332552693206,
+          "targets": 122
+        },
+        "without_session_actions": {
+          "hit_rate_at_10": 0.9098360655737705,
+          "mrr_at_10": 0.4382025761124122,
+          "targets": 122
+        },
+        "without_time": {
+          "hit_rate_at_10": 0.9016393442622951,
+          "mrr_at_10": 0.45343156388238354,
+          "targets": 122
+        }
+      },
+      "no_open_rate": 0.17567567567567569,
+      "position_examples": {
+        "improved": [
+          {
+            "base_position": 8,
+            "context_position": 7,
+            "event_id": "E0247",
+            "request_id": "Q0884",
+            "sport": "Баскетбол",
+            "tournament": "Лига Востока"
+          },
+          {
+            "base_position": 9,
+            "context_position": 8,
+            "event_id": "E0252",
+            "request_id": "Q0871",
+            "sport": "Теннис",
+            "tournament": "Кубок побережья"
+          },
+          {
+            "base_position": 9,
+            "context_position": 5,
+            "event_id": "E0248",
+            "request_id": "Q0872",
+            "sport": "Теннис",
+            "tournament": "Кубок побережья"
+          },
+          {
+            "base_position": 3,
+            "context_position": 1,
+            "event_id": "E0242",
+            "request_id": "Q0868",
+            "sport": "Хоккей",
+            "tournament": "Лига Урала"
+          },
+          {
+            "base_position": 4,
+            "context_position": 3,
+            "event_id": "E0252",
+            "request_id": "Q0886",
+            "sport": "Теннис",
+            "tournament": "Кубок побережья"
+          }
+        ],
+        "worsened": [
+          {
+            "base_position": 2,
+            "context_position": 4,
+            "event_id": "E0242",
+            "request_id": "Q0864",
+            "sport": "Хоккей",
+            "tournament": "Лига Урала"
+          },
+          {
+            "base_position": 5,
+            "context_position": null,
+            "event_id": "E0250",
+            "request_id": "Q0870",
+            "sport": "Хоккей",
+            "tournament": "Зимний кубок"
+          },
+          {
+            "base_position": 2,
+            "context_position": 4,
+            "event_id": "E0241",
+            "request_id": "Q0866",
+            "sport": "Футбол",
+            "tournament": "Кубок столицы"
+          },
+          {
+            "base_position": 10,
+            "context_position": null,
+            "event_id": "E0246",
+            "request_id": "Q0874",
+            "sport": "Хоккей",
+            "tournament": "Зимний кубок"
+          },
+          {
+            "base_position": 3,
+            "context_position": 4,
+            "event_id": "E0249",
+            "request_id": "Q0881",
+            "sport": "Футбол",
+            "tournament": "Лига Севера"
+          }
+        ]
+      },
+      "requests": 148,
+      "slices": {
+        "device": {
+          "desktop": {
+            "base": {
+              "hit_rate_at_10": 0.8461538461538461,
+              "mrr_at_10": 0.38865995115995117,
+              "targets": 26
+            },
+            "context": {
+              "hit_rate_at_10": 0.8846153846153846,
+              "mrr_at_10": 0.3957112332112332,
+              "targets": 26
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8846153846153846,
+              "mrr_at_10": 0.25757020757020754,
+              "targets": 26
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.8846153846153846,
+              "mrr_at_10": 0.3713980463980464,
+              "targets": 26
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.8846153846153846,
+              "mrr_at_10": 0.3963980463980464,
+              "targets": 26
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.8846153846153846,
+              "mrr_at_10": 0.4128052503052503,
+              "targets": 26
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.8461538461538461,
+              "mrr_at_10": 0.37103174603174605,
+              "targets": 26
+            }
+          },
+          "mobile": {
+            "base": {
+              "hit_rate_at_10": 0.9166666666666666,
+              "mrr_at_10": 0.44753637566137566,
+              "targets": 96
+            },
+            "context": {
+              "hit_rate_at_10": 0.9166666666666666,
+              "mrr_at_10": 0.47666170634920635,
+              "targets": 96
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.84375,
+              "mrr_at_10": 0.34484540343915343,
+              "targets": 96
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9166666666666666,
+              "mrr_at_10": 0.4810433201058201,
+              "targets": 96
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9375,
+              "mrr_at_10": 0.476645171957672,
+              "targets": 96
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9166666666666666,
+              "mrr_at_10": 0.4450810185185185,
+              "targets": 96
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9166666666666666,
+              "mrr_at_10": 0.4757481812169312,
+              "targets": 96
+            }
+          }
+        },
+        "request": {
+          "first": {
+            "base": {
+              "hit_rate_at_10": 0.8412698412698413,
+              "mrr_at_10": 0.4220206601158982,
+              "targets": 63
+            },
+            "context": {
+              "hit_rate_at_10": 0.873015873015873,
+              "mrr_at_10": 0.44312799193751573,
+              "targets": 63
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8571428571428571,
+              "mrr_at_10": 0.3225560594608214,
+              "targets": 63
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.873015873015873,
+              "mrr_at_10": 0.41887125220458554,
+              "targets": 63
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.873015873015873,
+              "mrr_at_10": 0.439172335600907,
+              "targets": 63
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.873015873015873,
+              "mrr_at_10": 0.4446271101033006,
+              "targets": 63
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.8571428571428571,
+              "mrr_at_10": 0.4317271352985639,
+              "targets": 63
+            }
+          },
+          "repeat": {
+            "base": {
+              "hit_rate_at_10": 0.9661016949152542,
+              "mrr_at_10": 0.4488364272262577,
+              "targets": 59
+            },
+            "context": {
+              "hit_rate_at_10": 0.9491525423728814,
+              "mrr_at_10": 0.4767958030669895,
+              "targets": 59
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.847457627118644,
+              "mrr_at_10": 0.3301856335754641,
+              "targets": 59
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9491525423728814,
+              "mrr_at_10": 0.49911218724778045,
+              "targets": 59
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9830508474576272,
+              "mrr_at_10": 0.4812953995157385,
+              "targets": 59
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9491525423728814,
+              "mrr_at_10": 0.4313424804950229,
+              "targets": 59
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9491525423728814,
+              "mrr_at_10": 0.476607479149852,
+              "targets": 59
+            }
+          }
+        },
+        "status": {
+          "live": {
+            "base": {
+              "hit_rate_at_10": 0.95,
+              "mrr_at_10": 0.6767857142857143,
+              "targets": 20
+            },
+            "context": {
+              "hit_rate_at_10": 0.95,
+              "mrr_at_10": 0.6921428571428572,
+              "targets": 20
+            },
+            "popularity": {
+              "hit_rate_at_10": 1,
+              "mrr_at_10": 0.675,
+              "targets": 20
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.95,
+              "mrr_at_10": 0.6146428571428572,
+              "targets": 20
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.95,
+              "mrr_at_10": 0.6921428571428572,
+              "targets": 20
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.95,
+              "mrr_at_10": 0.6921428571428572,
+              "targets": 20
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.95,
+              "mrr_at_10": 0.6921428571428572,
+              "targets": 20
+            }
+          },
+          "scheduled": {
+            "base": {
+              "hit_rate_at_10": 0.8921568627450981,
+              "mrr_at_10": 0.3875778089013383,
+              "targets": 102
+            },
+            "context": {
+              "hit_rate_at_10": 0.9019607843137255,
+              "mrr_at_10": 0.4137760659819483,
+              "targets": 102
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8235294117647058,
+              "mrr_at_10": 0.25786258948023655,
+              "targets": 102
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9019607843137255,
+              "mrr_at_10": 0.42689853719265486,
+              "targets": 102
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9215686274509803,
+              "mrr_at_10": 0.41393557422969185,
+              "targets": 102
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9019607843137255,
+              "mrr_at_10": 0.38841036414565827,
+              "targets": 102
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.8921568627450981,
+              "mrr_at_10": 0.40662542794895734,
+              "targets": 102
+            }
+          }
+        },
+        "tournament": [
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9375,
+                "mrr_at_10": 0.5076884920634921,
+                "targets": 16
+              },
+              "context": {
+                "hit_rate_at_10": 0.9375,
+                "mrr_at_10": 0.5461309523809523,
+                "targets": 16
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.9375,
+                "mrr_at_10": 0.41889880952380953,
+                "targets": 16
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9375,
+                "mrr_at_10": 0.541889880952381,
+                "targets": 16
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9375,
+                "mrr_at_10": 0.5148809523809523,
+                "targets": 16
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9375,
+                "mrr_at_10": 0.5128968253968254,
+                "targets": 16
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9375,
+                "mrr_at_10": 0.5461309523809523,
+                "targets": 16
+              }
+            },
+            "sport": "Баскетбол",
+            "tournament": "Кубок Волги"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.8461538461538461,
+                "mrr_at_10": 0.4091880341880342,
+                "targets": 13
+              },
+              "context": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.4879120879120879,
+                "targets": 13
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.7692307692307693,
+                "mrr_at_10": 0.2886446886446886,
+                "targets": 13
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.4503052503052503,
+                "targets": 13
+              },
+              "without_device": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.48653846153846153,
+                "targets": 13
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.4654761904761905,
+                "targets": 13
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9230769230769231,
+                "mrr_at_10": 0.44175824175824174,
+                "targets": 13
+              }
+            },
+            "sport": "Баскетбол",
+            "tournament": "Лига Востока"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.875,
+                "mrr_at_10": 0.24583333333333332,
+                "targets": 16
+              },
+              "context": {
+                "hit_rate_at_10": 0.875,
+                "mrr_at_10": 0.24816468253968255,
+                "targets": 16
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.8125,
+                "mrr_at_10": 0.2939980158730159,
+                "targets": 16
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.875,
+                "mrr_at_10": 0.24615575396825395,
+                "targets": 16
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.875,
+                "mrr_at_10": 0.24841269841269842,
+                "targets": 16
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.875,
+                "mrr_at_10": 0.22934027777777777,
+                "targets": 16
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.875,
+                "mrr_at_10": 0.25076884920634923,
+                "targets": 16
+              }
+            },
+            "sport": "Теннис",
+            "tournament": "Кубок побережья"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.8571428571428571,
+                "mrr_at_10": 0.6040249433106576,
+                "targets": 21
+              },
+              "context": {
+                "hit_rate_at_10": 0.8571428571428571,
+                "mrr_at_10": 0.6020408163265306,
+                "targets": 21
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.9047619047619048,
+                "mrr_at_10": 0.5210317460317461,
+                "targets": 21
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.8571428571428571,
+                "mrr_at_10": 0.6099773242630385,
+                "targets": 21
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.8571428571428571,
+                "mrr_at_10": 0.6099773242630385,
+                "targets": 21
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.8571428571428571,
+                "mrr_at_10": 0.595427059712774,
+                "targets": 21
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.8571428571428571,
+                "mrr_at_10": 0.6020408163265306,
+                "targets": 21
+              }
+            },
+            "sport": "Теннис",
+            "tournament": "Открытый турнир"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9411764705882353,
+                "mrr_at_10": 0.40936041083099906,
+                "targets": 17
+              },
+              "context": {
+                "hit_rate_at_10": 0.9411764705882353,
+                "mrr_at_10": 0.46150793650793653,
+                "targets": 17
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.9411764705882353,
+                "mrr_at_10": 0.3585434173669468,
+                "targets": 17
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9411764705882353,
+                "mrr_at_10": 0.37978524743230624,
+                "targets": 17
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9411764705882353,
+                "mrr_at_10": 0.4584033613445378,
+                "targets": 17
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9411764705882353,
+                "mrr_at_10": 0.42824463118580763,
+                "targets": 17
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9411764705882353,
+                "mrr_at_10": 0.46190476190476193,
+                "targets": 17
+              }
+            },
+            "sport": "Футбол",
+            "tournament": "Кубок столицы"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.8666666666666667,
+                "mrr_at_10": 0.4835978835978836,
+                "targets": 15
+              },
+              "context": {
+                "hit_rate_at_10": 0.9333333333333333,
+                "mrr_at_10": 0.4837037037037037,
+                "targets": 15
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.7333333333333333,
+                "mrr_at_10": 0.15452380952380954,
+                "targets": 15
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9333333333333333,
+                "mrr_at_10": 0.5503703703703704,
+                "targets": 15
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9333333333333333,
+                "mrr_at_10": 0.49193121693121694,
+                "targets": 15
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.8666666666666667,
+                "mrr_at_10": 0.48185185185185186,
+                "targets": 15
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9333333333333333,
+                "mrr_at_10": 0.482962962962963,
+                "targets": 15
+              }
+            },
+            "sport": "Футбол",
+            "tournament": "Лига Севера"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.24857142857142855,
+                "targets": 10
+              },
+              "context": {
+                "hit_rate_at_10": 0.8,
+                "mrr_at_10": 0.26095238095238094,
+                "targets": 10
+              },
+              "popularity": {
+                "hit_rate_at_10": 0.6,
+                "mrr_at_10": 0.12277777777777778,
+                "targets": 10
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.8,
+                "mrr_at_10": 0.3134523809523809,
+                "targets": 10
+              },
+              "without_device": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.29023809523809524,
+                "targets": 10
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9,
+                "mrr_at_10": 0.22123015873015872,
+                "targets": 10
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.8,
+                "mrr_at_10": 0.26095238095238094,
+                "targets": 10
+              }
+            },
+            "sport": "Хоккей",
+            "tournament": "Зимний кубок"
+          },
+          {
+            "metrics": {
+              "base": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.45068027210884354,
+                "targets": 14
+              },
+              "context": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.4744897959183673,
+                "targets": 14
+              },
+              "popularity": {
+                "hit_rate_at_10": 1,
+                "mrr_at_10": 0.2900510204081633,
+                "targets": 14
+              },
+              "without_calendar": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.4798469387755102,
+                "targets": 14
+              },
+              "without_device": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.4744897959183673,
+                "targets": 14
+              },
+              "without_session_actions": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.45068027210884354,
+                "targets": 14
+              },
+              "without_time": {
+                "hit_rate_at_10": 0.9285714285714286,
+                "mrr_at_10": 0.46258503401360546,
+                "targets": 14
+              }
+            },
+            "sport": "Хоккей",
+            "tournament": "Лига Урала"
+          }
+        ],
+        "visit": {
+          "repeat": {
+            "base": {
+              "hit_rate_at_10": 0.9016393442622951,
+              "mrr_at_10": 0.43498894093156387,
+              "targets": 122
+            },
+            "context": {
+              "hit_rate_at_10": 0.9098360655737705,
+              "mrr_at_10": 0.45940996617226126,
+              "targets": 122
+            },
+            "popularity": {
+              "hit_rate_at_10": 0.8524590163934426,
+              "mrr_at_10": 0.32624577153265677,
+              "targets": 122
+            },
+            "without_calendar": {
+              "hit_rate_at_10": 0.9098360655737705,
+              "mrr_at_10": 0.45767629456154046,
+              "targets": 122
+            },
+            "without_device": {
+              "hit_rate_at_10": 0.9262295081967213,
+              "mrr_at_10": 0.45954332552693206,
+              "targets": 122
+            },
+            "without_session_actions": {
+              "hit_rate_at_10": 0.9098360655737705,
+              "mrr_at_10": 0.4382025761124122,
+              "targets": 122
+            },
+            "without_time": {
+              "hit_rate_at_10": 0.9016393442622951,
+              "mrr_at_10": 0.45343156388238354,
+              "targets": 122
+            }
+          }
+        }
+      },
+      "start": "2026-09-27T00:00:00+00:00"
+    }
+  },
+  "training": {
+    "epochs": 30,
+    "fallback_reason": null,
+    "l2": 0.01,
+    "learning_rate": 0.4,
+    "pairs": 7568,
+    "weights": {
+      "base": {
+        "is_live": 0.28299619960162087,
+        "participant_count": 0.0,
+        "popularity": 0.4351921504345037,
+        "prior_sport": 0.5701413171469487,
+        "prior_tournament": 0.2630638890015837,
+        "starts_soon": 0.1819419825426078
+      },
+      "context": {
+        "evening_near_start": 0.13982739963518354,
+        "evening_sport:Баскетбол": 0.029823492608550425,
+        "evening_sport:Теннис": -0.06560435685026256,
+        "evening_sport:Футбол": 0.011198918200618803,
+        "evening_sport:Хоккей": 0.024581946041093348,
+        "is_live": 0.2539589663927413,
+        "mobile_live": 0.12749907676863906,
+        "mobile_sport:Баскетбол": 0.08401866623292076,
+        "mobile_sport:Теннис": 0.015846493189926206,
+        "mobile_sport:Футбол": 0.000341749204949929,
+        "mobile_sport:Хоккей": -0.10020690862779684,
+        "participant_count": 0.0,
+        "popularity": 0.4009193610835539,
+        "prior_sport": 0.5263939875570974,
+        "prior_tournament": 0.23443360417293754,
+        "session_sport_match": 0.6029081002298354,
+        "session_tournament_match": 0.0,
+        "starts_soon": 0.16031858547875244
+      },
+      "without_calendar": {
+        "evening_sport:Баскетбол": 0.03091585886244155,
+        "evening_sport:Теннис": -0.07195571955333653,
+        "evening_sport:Футбол": 0.013614474062734746,
+        "evening_sport:Хоккей": 0.027425386628160207,
+        "mobile_sport:Баскетбол": 0.0834828794422526,
+        "mobile_sport:Теннис": 0.013841704428761465,
+        "mobile_sport:Футбол": 0.0025882488854250835,
+        "mobile_sport:Хоккей": -0.09991283275643913,
+        "participant_count": 0.0,
+        "popularity": 0.4425706715983544,
+        "prior_sport": 0.5206593277630793,
+        "prior_tournament": 0.23105711859542655,
+        "session_sport_match": 0.6035927434969507,
+        "session_tournament_match": 0.0
+      },
+      "without_device": {
+        "evening_near_start": 0.14346421701820483,
+        "evening_sport:Баскетбол": 0.05493532586310159,
+        "evening_sport:Теннис": -0.06424650154764175,
+        "evening_sport:Футбол": 0.011074201661381776,
+        "evening_sport:Хоккей": -0.0017630259768416697,
+        "is_live": 0.2768421005472689,
+        "participant_count": 0.0,
+        "popularity": 0.40803878194971765,
+        "prior_sport": 0.5282348911580733,
+        "prior_tournament": 0.23575573023746665,
+        "session_sport_match": 0.6033579388684369,
+        "session_tournament_match": 0.0,
+        "starts_soon": 0.16406517155145725
+      },
+      "without_session_actions": {
+        "evening_near_start": 0.14291176370371664,
+        "evening_sport:Баскетбол": 0.026979084632889873,
+        "evening_sport:Теннис": -0.07116478956733269,
+        "evening_sport:Футбол": 0.014338056574936014,
+        "evening_sport:Хоккей": 0.02984764835950684,
+        "is_live": 0.2524660368097432,
+        "mobile_live": 0.12496710634317962,
+        "mobile_sport:Баскетбол": 0.08737068719073901,
+        "mobile_sport:Теннис": 0.01520133505490653,
+        "mobile_sport:Футбол": 0.0007470339970028555,
+        "mobile_sport:Хоккей": -0.10331905624264844,
+        "participant_count": 0.0,
+        "popularity": 0.4265673985499328,
+        "prior_sport": 0.567214138306689,
+        "prior_tournament": 0.26158574258199635,
+        "starts_soon": 0.16477603855229186
+      },
+      "without_time": {
+        "is_live": 0.2606004569656574,
+        "mobile_live": 0.13078204500124888,
+        "mobile_sport:Баскетбол": 0.0965509246255847,
+        "mobile_sport:Теннис": -0.0025925343153435226,
+        "mobile_sport:Футбол": 0.003914624769561402,
+        "mobile_sport:Хоккей": -0.09787301507980264,
+        "participant_count": 0.0,
+        "popularity": 0.40200002125780565,
+        "prior_sport": 0.5262402597969692,
+        "prior_tournament": 0.23398180062631535,
+        "session_sport_match": 0.6039791914898031,
+        "session_tournament_match": 0.0,
+        "starts_soon": 0.1726985288495512
+      }
+    }
+  },
+  "window_seconds": 300.0
+}

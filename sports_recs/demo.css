@@ -68,6 +68,11 @@ button {
 }
 
 .controls button + button { margin-left: 0.4rem; }
+.controls nav { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; }
+.controls nav a, .event a { color: var(--green); text-underline-offset: 0.2em; }
+.controls details { flex-basis: 100%; }
+.controls details a { display: inline-block; margin: 0.4rem 1rem 0 0; }
+.controls summary { cursor: pointer; font-weight: 650; }
 button:hover { background: #e8f2ec; }
 
 button[aria-pressed="true"] {

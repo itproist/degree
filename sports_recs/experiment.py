@@ -49,6 +49,7 @@ class Observation:
     alternatives: tuple[str, ...]
     repeat_request: bool
     repeat_visit: bool
+    has_prior_open: bool = False
 
 
 def _links(logs):
@@ -124,6 +125,9 @@ def _observations(data, periods):
         item.at, item.event_id, item.user_id or "", item.session_id or "",
     ))
     results = defaultdict(list)
+    user_openings = defaultdict(list)
+    for opening in openings:
+        user_openings[opening.user_id].append(opening)
     for logged, period, label, target, alternatives, repeat_visit in labeled:
         ranking = rank(data.versions, replace(logged.ranking, k=TOP_K), openings)
         candidates = {item.card.event_id for item in ranking.candidates}
@@ -133,6 +137,10 @@ def _observations(data, periods):
             logged, ranking, label, target, tuple(event_id for event_id in alternatives
                                                   if event_id in candidates),
             logged.request_id in repeat_requests, repeat_visit,
+            bool(logged.ranking.user_id and any(
+                item.at < logged.ranking.at and item.session_id != logged.ranking.session_id
+                for item in user_openings[logged.ranking.user_id]
+            )),
         ))
     return results
 
@@ -194,14 +202,16 @@ def _metrics(rows, method):
     }
 
 
-def _comparison(scored, seed, bootstrap_samples):
-    by_session = defaultdict(list)
+def _comparison(scored, seed, bootstrap_samples, *, method="context", baseline="base",
+                group="session_id"):
+    clusters = defaultdict(list)
     for row, scores in scored:
-        if scores:
-            by_session[row.logged.ranking.session_id].append(scores["context"] - scores["base"])
-    groups = [(sum(values), len(values)) for values in by_session.values()]
+        if method in scores and baseline in scores:
+            clusters[getattr(row.logged.ranking, group)].append(scores[method] - scores[baseline])
+    groups = [(sum(values), len(values)) for values in clusters.values()]
+    unit = "users" if group == "user_id" else "sessions"
     if not groups:
-        return {"sessions": 0, "mrr_difference": None, "confidence_interval_95": None}
+        return {unit: 0, "mrr_difference": None, "confidence_interval_95": None}
     rng = random.Random(seed)
     differences = []
     for _ in range(bootstrap_samples):
@@ -209,7 +219,7 @@ def _comparison(scored, seed, bootstrap_samples):
         differences.append(sum(value for value, _ in sample) / sum(count for _, count in sample))
     bounds = [_percentile(differences, 0.025), _percentile(differences, 0.975)]
     return {
-        "sessions": len(groups),
+        unit: len(groups),
         "mrr_difference": sum(value for value, _ in groups) / sum(count for _, count in groups),
         "confidence_interval_95": bounds,
     }
@@ -345,17 +355,51 @@ def _full_weeks(start, end):
     return max(0, (end - monday) // week)
 
 
-def run_experiment(data: Dataset, *, seed: int = 42, bootstrap_samples: int = 1000) -> dict:
+def _line_comparison(rows, models, line, seed, bootstrap_samples):
+    eligible = [row for row in rows if row.has_prior_open]
+    scored = []
+    for row in eligible:
+        if row.label != "observed":
+            continue
+        positions = line[row.logged.request_id]
+        candidates = [candidate for candidate in row.ranking.candidates
+                      if candidate.card.event_id in positions]
+        if len(candidates) != len(positions) or row.target not in positions:
+            raise ValueError(f"Порядок линии расходится с каталогом запроса {row.logged.request_id}")
+        order = {"line": tuple(sorted(positions, key=positions.__getitem__)[:TOP_K])}
+        for method in ("base", "context"):
+            features, weights = models[method]
+            order[method] = tuple(item.card.event_id for item in
+                                  score_candidates(candidates, features, weights, TOP_K))
+        scored.append((row, _scores(row.target, order)))
+    return {
+        "requests": len(eligible),
+        "excluded_without_prior_open": len(rows) - len(eligible),
+        "metrics": {method: _metrics(scored, method) for method in ("line", "base", "context")},
+        "context_minus_line": _comparison(scored, seed, bootstrap_samples,
+                                          baseline="line", group="user_id"),
+        "base_minus_line": _comparison(scored, seed, bootstrap_samples,
+                                       method="base", baseline="line", group="user_id"),
+        "context_minus_base": _comparison(scored, seed, bootstrap_samples, group="user_id"),
+    }
+
+
+def run_experiment(data: Dataset, *, seed: int = 42, bootstrap_samples: int = 1000,
+                   line=None, boundaries=None) -> dict:
     """Обучить на первом периоде и вернуть детерминированный отчёт по трём периодам."""
     if bootstrap_samples < 2:
         raise ValueError("Для бутстрэпа нужно не менее двух повторов")
     duration = data.end - data.start
     train_end = data.start + duration * 0.70
     validation_end = data.start + duration * 0.85
+    if boundaries:
+        train_end, validation_end = boundaries
     periods = (("train", data.start, train_end), ("validation", train_end, validation_end),
                ("test", validation_end, data.end))
     observations = _observations(data, periods)
     pairs = _training_pairs(observations["train"])
+    if line is not None and len(pairs) < MIN_PAIRS:
+        raise ValueError(f"Для сравнения обученной подборки нужно не менее {MIN_PAIRS} пар")
     models = {}
     if len(pairs) >= MIN_PAIRS:
         models["base"] = ("base_features", _fit(pairs, "base_features"))
@@ -376,6 +420,10 @@ def run_experiment(data: Dataset, *, seed: int = 42, bootstrap_samples: int = 10
         }
         if name == "test":
             reports[name]["context_minus_base"] = _comparison(scored, seed, bootstrap_samples)
+            if line is not None:
+                reports[name]["line_comparison"] = _line_comparison(
+                    observations[name], models, line, seed, bootstrap_samples,
+                )
     return {
         "k": TOP_K,
         "window_seconds": WINDOW.total_seconds(),
@@ -452,7 +500,7 @@ def main():
     parser.add_argument("--scenario", choices=SCENARIOS, default="context",
                         help="Сценарий синтетического журнала")
     parser.add_argument("--days", type=int, default=70, help="Длительность синтетического журнала")
-    parser.add_argument("--input", type=Path, help="Прочитать сохранённый журнал и календарь JSON")
+    parser.add_argument("--input", type=Path, help="Прочитать журнал и календарь из JSON или XLSX")
     parser.add_argument("--catalog", type=Path, help="Заменить календарь версиями карточек из JSON")
     parser.add_argument("--output", type=Path, help="Записать метрики и срезы в JSON")
     parser.add_argument("--log", type=Path, help="Сохранить версии карточек и журнал в JSON")
@@ -466,13 +514,24 @@ def main():
         destinations = [path.resolve() for path in (args.output, args.log, args.benchmark) if path]
         if len(set(destinations)) != len(destinations):
             raise ValueError("У отчёта, журнала и замеров должны быть разные пути")
-        data = (load_dataset(args.input) if args.input else
-                generate_dataset(seed=args.seed, scenario=args.scenario, days=args.days))
+        if args.input and args.input.resolve() in destinations:
+            raise ValueError("Выходной файл не должен перезаписывать входной журнал")
+        workbook = args.input is not None and args.input.suffix.lower() == ".xlsx"
+        line = boundaries = None
+        if workbook:
+            from .workbook import load_workbook_journal
+
+            data, line, boundaries = load_workbook_journal(args.input)
+        else:
+            data = (load_dataset(args.input) if args.input else
+                    generate_dataset(seed=args.seed, scenario=args.scenario, days=args.days))
         if args.catalog:
             data = replace(data, versions=load_catalog(args.catalog))
-        report = run_experiment(data, seed=args.seed, bootstrap_samples=args.bootstrap_samples)
+        report = run_experiment(data, seed=args.seed, bootstrap_samples=args.bootstrap_samples,
+                                line=line, boundaries=boundaries)
         report["data"] = {
-            "version": DATA_VERSION if not args.input else "json-journal-v1",
+            "version": "xlsx-line-v1" if workbook else "json-journal-v1" if args.input else DATA_VERSION,
+            "workbook": str(args.input) if workbook else None,
             "scenario": args.scenario if not args.input else None,
             "generator_seed": args.seed if not args.input else None,
             "catalog": str(args.catalog) if args.catalog else None,
