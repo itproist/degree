@@ -1,0 +1,5602 @@
+{
+  "source": "synthetic_profiles_on_real_historical_fixtures",
+  "profiles": [
+    {
+      "user_id": "client-01",
+      "name": "Антон",
+      "synthetic_bets_by_sport": {
+        "Футбол": 55,
+        "Хоккей": 36,
+        "Баскетбол": 21
+      },
+      "session": {
+        "sport": "Хоккей",
+        "tournament": "НХЛ",
+        "device": "desktop"
+      }
+    },
+    {
+      "user_id": "client-02",
+      "name": "Марина",
+      "synthetic_bets_by_sport": {
+        "Хоккей": 52,
+        "Баскетбол": 36,
+        "Крикет": 20
+      },
+      "session": {
+        "sport": "Баскетбол",
+        "tournament": "НБА",
+        "device": "mobile"
+      }
+    },
+    {
+      "user_id": "client-03",
+      "name": "Денис",
+      "synthetic_bets_by_sport": {
+        "Баскетбол": 58,
+        "Американский футбол": 38,
+        "Футбол": 22
+      },
+      "session": {
+        "sport": "Американский футбол",
+        "tournament": "НФЛ",
+        "device": "desktop"
+      }
+    },
+    {
+      "user_id": "client-04",
+      "name": "Елена",
+      "synthetic_bets_by_sport": {
+        "Американский футбол": 59,
+        "Волейбол": 38,
+        "Хоккей": 24
+      },
+      "session": {
+        "sport": "Волейбол",
+        "tournament": "NCAA Women",
+        "device": "mobile"
+      }
+    },
+    {
+      "user_id": "client-05",
+      "name": "Илья",
+      "synthetic_bets_by_sport": {
+        "Крикет": 57,
+        "Футбол": 36,
+        "Волейбол": 22
+      },
+      "session": {
+        "sport": "Футбол",
+        "tournament": "Бундеслига",
+        "device": "desktop"
+      }
+    },
+    {
+      "user_id": "client-06",
+      "name": "София",
+      "synthetic_bets_by_sport": {
+        "Волейбол": 55,
+        "Крикет": 39,
+        "Баскетбол": 25
+      },
+      "session": {
+        "sport": "Крикет",
+        "tournament": "Big Bash League",
+        "device": "mobile"
+      }
+    }
+  ],
+  "historical_event_sources": {
+    "bbl16-01": "https://www.cricket.com.au/matches/series/CA:4691/kfc-big-bash-league-2026-27",
+    "bbl16-02": "https://www.cricket.com.au/matches/series/CA:4691/kfc-big-bash-league-2026-27",
+    "bbl16-03": "https://www.cricket.com.au/matches/series/CA:4691/kfc-big-bash-league-2026-27",
+    "nba-401909456": "https://www.espn.com/nba/game/_/gameId/401909456",
+    "nba-401910090": "https://www.espn.com/nba/game/_/gameId/401910090",
+    "nba-401910091": "https://www.espn.com/nba/game/_/gameId/401910091",
+    "nba-401910092": "https://www.espn.com/nba/game/_/gameId/401910092",
+    "nba-401910093": "https://www.espn.com/nba/game/_/gameId/401910093",
+    "nba-401910094": "https://www.espn.com/nba/game/_/gameId/401910094",
+    "nba-401910095": "https://www.espn.com/nba/game/_/gameId/401910095",
+    "nba-401910096": "https://www.espn.com/nba/game/_/gameId/401910096",
+    "nba-401910097": "https://www.espn.com/nba/game/_/gameId/401910097",
+    "nba-401910098": "https://www.espn.com/nba/game/_/gameId/401910098",
+    "nba-401910099": "https://www.espn.com/nba/game/_/gameId/401910099",
+    "nba-401910100": "https://www.espn.com/nba/game/_/gameId/401910100",
+    "nba-401910101": "https://www.espn.com/nba/game/_/gameId/401910101",
+    "nba-401910102": "https://www.espn.com/nba/game/_/gameId/401910102",
+    "nba-401910103": "https://www.espn.com/nba/game/_/gameId/401910103",
+    "nba-401910104": "https://www.espn.com/nba/game/_/gameId/401910104",
+    "nba-401910105": "https://www.espn.com/nba/game/_/gameId/401910105",
+    "nba-401910106": "https://www.espn.com/nba/game/_/gameId/401910106",
+    "nba-401910107": "https://www.espn.com/nba/game/_/gameId/401910107",
+    "nba-401910108": "https://www.espn.com/nba/game/_/gameId/401910108",
+    "nba-401910109": "https://www.espn.com/nba/game/_/gameId/401910109",
+    "nba-401910110": "https://www.espn.com/nba/game/_/gameId/401910110",
+    "nba-401910111": "https://www.espn.com/nba/game/_/gameId/401910111",
+    "nba-401910112": "https://www.espn.com/nba/game/_/gameId/401910112",
+    "nba-401910113": "https://www.espn.com/nba/game/_/gameId/401910113",
+    "nba-401910114": "https://www.espn.com/nba/game/_/gameId/401910114",
+    "nba-401937107": "https://www.espn.com/nba/game/_/gameId/401937107",
+    "nba-401937108": "https://www.espn.com/nba/game/_/gameId/401937108",
+    "nba-401937109": "https://www.espn.com/nba/game/_/gameId/401937109",
+    "nba-401937110": "https://www.espn.com/nba/game/_/gameId/401937110",
+    "nba-401937111": "https://www.espn.com/nba/game/_/gameId/401937111",
+    "nba-401937112": "https://www.espn.com/nba/game/_/gameId/401937112",
+    "nba-401937113": "https://www.espn.com/nba/game/_/gameId/401937113",
+    "nba-401937114": "https://www.espn.com/nba/game/_/gameId/401937114",
+    "nba-401937115": "https://www.espn.com/nba/game/_/gameId/401937115",
+    "nba-401937116": "https://www.espn.com/nba/game/_/gameId/401937116",
+    "nba-401937117": "https://www.espn.com/nba/game/_/gameId/401937117",
+    "nba-401938680": "https://www.espn.com/nba/game/_/gameId/401938680",
+    "nba-401938765": "https://www.espn.com/nba/game/_/gameId/401938765",
+    "ncaa-wvb-neb-psu": "https://bigten.org/news/2026/11/30/NCAAVBT.aspx",
+    "ncaa-wvb-psu-ore": "https://bigten.org/news/2026/11/30/NCAAVBT.aspx",
+    "ncaa-wvb-uk-wis": "https://bigten.org/news/2026/11/30/NCAAVBT.aspx",
+    "nfl-14-gb-buf": "https://www.nfl.com/news/nfl-how-to-watch-week-14-nfl-games-schedule-key-matchups-and-more",
+    "nfl-14-jax-pit": "https://www.nfl.com/news/nfl-how-to-watch-week-14-nfl-games-schedule-key-matchups-and-more",
+    "nfl-14-sea-nyg": "https://www.nfl.com/news/nfl-how-to-watch-week-14-nfl-games-schedule-key-matchups-and-more",
+    "nhl-2026020497": "https://www.nhl.com/gamecenter/tor-vs-dal/2026/12/09/2026020497",
+    "nhl-2026020498": "https://www.nhl.com/gamecenter/sjs-vs-lak/2026/12/09/2026020498",
+    "nhl-2026020499": "https://www.nhl.com/gamecenter/edm-vs-buf/2026/12/10/2026020499",
+    "nhl-2026020500": "https://www.nhl.com/gamecenter/ana-vs-mtl/2026/12/10/2026020500",
+    "nhl-2026020501": "https://www.nhl.com/gamecenter/vgk-vs-ott/2026/12/10/2026020501",
+    "nhl-2026020502": "https://www.nhl.com/gamecenter/bos-vs-tbl/2026/12/10/2026020502",
+    "nhl-2026020503": "https://www.nhl.com/gamecenter/pit-vs-fla/2026/12/10/2026020503",
+    "nhl-2026020504": "https://www.nhl.com/gamecenter/cgy-vs-nyi/2026/12/10/2026020504",
+    "nhl-2026020505": "https://www.nhl.com/gamecenter/min-vs-cbj/2026/12/10/2026020505",
+    "nhl-2026020506": "https://www.nhl.com/gamecenter/chi-vs-wpg/2026/12/10/2026020506",
+    "nhl-2026020507": "https://www.nhl.com/gamecenter/stl-vs-uta/2026/12/10/2026020507",
+    "nhl-2026020508": "https://www.nhl.com/gamecenter/nsh-vs-van/2026/12/10/2026020508",
+    "nhl-2026020509": "https://www.nhl.com/gamecenter/wsh-vs-sea/2026/12/10/2026020509",
+    "nhl-2026020510": "https://www.nhl.com/gamecenter/nyr-vs-det/2026/12/11/2026020510",
+    "nhl-2026020511": "https://www.nhl.com/gamecenter/cgy-vs-phi/2026/12/11/2026020511",
+    "nhl-2026020512": "https://www.nhl.com/gamecenter/nyi-vs-car/2026/12/11/2026020512",
+    "nhl-2026020513": "https://www.nhl.com/gamecenter/lak-vs-sjs/2026/12/11/2026020513",
+    "nhl-2026020514": "https://www.nhl.com/gamecenter/njd-vs-bos/2026/12/12/2026020514",
+    "nhl-2026020515": "https://www.nhl.com/gamecenter/mtl-vs-cbj/2026/12/12/2026020515",
+    "nhl-2026020516": "https://www.nhl.com/gamecenter/pit-vs-tbl/2026/12/12/2026020516",
+    "nhl-2026020517": "https://www.nhl.com/gamecenter/wpg-vs-min/2026/12/12/2026020517",
+    "nhl-2026020518": "https://www.nhl.com/gamecenter/ana-vs-buf/2026/12/12/2026020518",
+    "nhl-2026020519": "https://www.nhl.com/gamecenter/vgk-vs-tor/2026/12/12/2026020519",
+    "nhl-2026020520": "https://www.nhl.com/gamecenter/edm-vs-ott/2026/12/12/2026020520",
+    "nhl-2026020521": "https://www.nhl.com/gamecenter/fla-vs-det/2026/12/12/2026020521",
+    "nhl-2026020522": "https://www.nhl.com/gamecenter/uta-vs-chi/2026/12/12/2026020522",
+    "nhl-2026020523": "https://www.nhl.com/gamecenter/stl-vs-dal/2026/12/12/2026020523",
+    "nhl-2026020524": "https://www.nhl.com/gamecenter/wsh-vs-col/2026/12/12/2026020524",
+    "nhl-2026020525": "https://www.nhl.com/gamecenter/van-vs-lak/2026/12/12/2026020525",
+    "nhl-2026020526": "https://www.nhl.com/gamecenter/nsh-vs-sea/2026/12/12/2026020526",
+    "nhl-2026020527": "https://www.nhl.com/gamecenter/bos-vs-car/2026/12/13/2026020527",
+    "nhl-2026020528": "https://www.nhl.com/gamecenter/cbj-vs-nyr/2026/12/13/2026020528",
+    "nhl-2026020529": "https://www.nhl.com/gamecenter/ana-vs-tor/2026/12/13/2026020529",
+    "nhl-2026020530": "https://www.nhl.com/gamecenter/tbl-vs-stl/2026/12/13/2026020530",
+    "nhl-2026020531": "https://www.nhl.com/gamecenter/buf-vs-ott/2026/12/14/2026020531",
+    "nhl-2026020532": "https://www.nhl.com/gamecenter/fla-vs-phi/2026/12/14/2026020532",
+    "nhl-2026020533": "https://www.nhl.com/gamecenter/edm-vs-mtl/2026/12/14/2026020533",
+    "nhl-2026020534": "https://www.nhl.com/gamecenter/uta-vs-col/2026/12/14/2026020534",
+    "nhl-2026020535": "https://www.nhl.com/gamecenter/van-vs-sjs/2026/12/14/2026020535",
+    "openliga-83264": "https://api.openligadb.de/getmatchdata/bl1/2026",
+    "openliga-83265": "https://api.openligadb.de/getmatchdata/bl1/2026",
+    "openliga-83266": "https://api.openligadb.de/getmatchdata/bl1/2026",
+    "openliga-83267": "https://api.openligadb.de/getmatchdata/bl1/2026",
+    "openliga-83268": "https://api.openligadb.de/getmatchdata/bl1/2026",
+    "openliga-83269": "https://api.openligadb.de/getmatchdata/bl1/2026",
+    "openliga-83270": "https://api.openligadb.de/getmatchdata/bl1/2026",
+    "openliga-83271": "https://api.openligadb.de/getmatchdata/bl1/2026",
+    "openliga-83272": "https://api.openligadb.de/getmatchdata/bl1/2026"
+  },
+  "start": "2026-12-02T23:07:50.695142+03:00",
+  "validation_start": "2026-12-08T23:07:50.695142+03:00",
+  "test_start": "2026-12-16T23:07:50.695142+03:00",
+  "end": "2026-12-21T23:07:50.695142+03:00",
+  "versions": [
+    {
+      "event_id": "openliga-83269",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "Hamburger SV — FC Schalke 04",
+      "participants": [
+        "Hamburger SV",
+        "FC Schalke 04"
+      ],
+      "starts_at": "2026-12-11T19:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-83264",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "Borussia Dortmund — FC Augsburg",
+      "participants": [
+        "Borussia Dortmund",
+        "FC Augsburg"
+      ],
+      "starts_at": "2026-12-12T14:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-83265",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "VfB Stuttgart — 1. FC Union Berlin",
+      "participants": [
+        "VfB Stuttgart",
+        "1. FC Union Berlin"
+      ],
+      "starts_at": "2026-12-12T14:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-83270",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "1. FC Köln — RB Leipzig",
+      "participants": [
+        "1. FC Köln",
+        "RB Leipzig"
+      ],
+      "starts_at": "2026-12-12T14:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-83272",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "SC Paderborn 07 — SV 07 Elversberg",
+      "participants": [
+        "SC Paderborn 07",
+        "SV 07 Elversberg"
+      ],
+      "starts_at": "2026-12-12T14:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-83268",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "Borussia Mönchengladbach — Eintracht Frankfurt",
+      "participants": [
+        "Borussia Mönchengladbach",
+        "Eintracht Frankfurt"
+      ],
+      "starts_at": "2026-12-12T17:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-83267",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "1. FSV Mainz 05 — SC Freiburg",
+      "participants": [
+        "1. FSV Mainz 05",
+        "SC Freiburg"
+      ],
+      "starts_at": "2026-12-13T14:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-83266",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "TSG Hoffenheim — FC Bayern München",
+      "participants": [
+        "TSG Hoffenheim",
+        "FC Bayern München"
+      ],
+      "starts_at": "2026-12-13T16:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "openliga-83271",
+      "sport": "Футбол",
+      "tournament": "Бундеслига",
+      "title": "SV Werder Bremen — Bayer 04 Leverkusen",
+      "participants": [
+        "SV Werder Bremen",
+        "Bayer 04 Leverkusen"
+      ],
+      "starts_at": "2026-12-13T18:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020497",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Dallas Stars — Toronto Maple Leafs",
+      "participants": [
+        "Dallas Stars",
+        "Toronto Maple Leafs"
+      ],
+      "starts_at": "2026-12-10T00:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020498",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Los Angeles Kings — San Jose Sharks",
+      "participants": [
+        "Los Angeles Kings",
+        "San Jose Sharks"
+      ],
+      "starts_at": "2026-12-10T02:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020499",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Buffalo Sabres — Edmonton Oilers",
+      "participants": [
+        "Buffalo Sabres",
+        "Edmonton Oilers"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020500",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Montréal Canadiens — Anaheim Ducks",
+      "participants": [
+        "Montréal Canadiens",
+        "Anaheim Ducks"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020501",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Ottawa Senators — Vegas Golden Knights",
+      "participants": [
+        "Ottawa Senators",
+        "Vegas Golden Knights"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020502",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Tampa Bay Lightning — Boston Bruins",
+      "participants": [
+        "Tampa Bay Lightning",
+        "Boston Bruins"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020503",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Florida Panthers — Pittsburgh Penguins",
+      "participants": [
+        "Florida Panthers",
+        "Pittsburgh Penguins"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020504",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "New York Islanders — Calgary Flames",
+      "participants": [
+        "New York Islanders",
+        "Calgary Flames"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020505",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Columbus Blue Jackets — Minnesota Wild",
+      "participants": [
+        "Columbus Blue Jackets",
+        "Minnesota Wild"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020506",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Winnipeg Jets — Chicago Blackhawks",
+      "participants": [
+        "Winnipeg Jets",
+        "Chicago Blackhawks"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020507",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Utah Mammoth — St. Louis Blues",
+      "participants": [
+        "Utah Mammoth",
+        "St. Louis Blues"
+      ],
+      "starts_at": "2026-12-11T02:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020508",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Vancouver Canucks — Nashville Predators",
+      "participants": [
+        "Vancouver Canucks",
+        "Nashville Predators"
+      ],
+      "starts_at": "2026-12-11T02:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020509",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Seattle Kraken — Washington Capitals",
+      "participants": [
+        "Seattle Kraken",
+        "Washington Capitals"
+      ],
+      "starts_at": "2026-12-11T02:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020510",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Detroit Red Wings — New York Rangers",
+      "participants": [
+        "Detroit Red Wings",
+        "New York Rangers"
+      ],
+      "starts_at": "2026-12-12T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020511",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Philadelphia Flyers — Calgary Flames",
+      "participants": [
+        "Philadelphia Flyers",
+        "Calgary Flames"
+      ],
+      "starts_at": "2026-12-12T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020512",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Carolina Hurricanes — New York Islanders",
+      "participants": [
+        "Carolina Hurricanes",
+        "New York Islanders"
+      ],
+      "starts_at": "2026-12-12T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020513",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "San Jose Sharks — Los Angeles Kings",
+      "participants": [
+        "San Jose Sharks",
+        "Los Angeles Kings"
+      ],
+      "starts_at": "2026-12-12T03:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020514",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Boston Bruins — New Jersey Devils",
+      "participants": [
+        "Boston Bruins",
+        "New Jersey Devils"
+      ],
+      "starts_at": "2026-12-12T18:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020515",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Columbus Blue Jackets — Montréal Canadiens",
+      "participants": [
+        "Columbus Blue Jackets",
+        "Montréal Canadiens"
+      ],
+      "starts_at": "2026-12-12T18:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020516",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Tampa Bay Lightning — Pittsburgh Penguins",
+      "participants": [
+        "Tampa Bay Lightning",
+        "Pittsburgh Penguins"
+      ],
+      "starts_at": "2026-12-12T20:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020517",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Minnesota Wild — Winnipeg Jets",
+      "participants": [
+        "Minnesota Wild",
+        "Winnipeg Jets"
+      ],
+      "starts_at": "2026-12-12T20:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020518",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Buffalo Sabres — Anaheim Ducks",
+      "participants": [
+        "Buffalo Sabres",
+        "Anaheim Ducks"
+      ],
+      "starts_at": "2026-12-13T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020519",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Toronto Maple Leafs — Vegas Golden Knights",
+      "participants": [
+        "Toronto Maple Leafs",
+        "Vegas Golden Knights"
+      ],
+      "starts_at": "2026-12-13T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020520",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Ottawa Senators — Edmonton Oilers",
+      "participants": [
+        "Ottawa Senators",
+        "Edmonton Oilers"
+      ],
+      "starts_at": "2026-12-13T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020521",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Detroit Red Wings — Florida Panthers",
+      "participants": [
+        "Detroit Red Wings",
+        "Florida Panthers"
+      ],
+      "starts_at": "2026-12-13T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020522",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Chicago Blackhawks — Utah Mammoth",
+      "participants": [
+        "Chicago Blackhawks",
+        "Utah Mammoth"
+      ],
+      "starts_at": "2026-12-13T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020523",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Dallas Stars — St. Louis Blues",
+      "participants": [
+        "Dallas Stars",
+        "St. Louis Blues"
+      ],
+      "starts_at": "2026-12-13T01:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020524",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Colorado Avalanche — Washington Capitals",
+      "participants": [
+        "Colorado Avalanche",
+        "Washington Capitals"
+      ],
+      "starts_at": "2026-12-13T02:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020525",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Los Angeles Kings — Vancouver Canucks",
+      "participants": [
+        "Los Angeles Kings",
+        "Vancouver Canucks"
+      ],
+      "starts_at": "2026-12-13T03:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020526",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Seattle Kraken — Nashville Predators",
+      "participants": [
+        "Seattle Kraken",
+        "Nashville Predators"
+      ],
+      "starts_at": "2026-12-13T03:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020527",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Carolina Hurricanes — Boston Bruins",
+      "participants": [
+        "Carolina Hurricanes",
+        "Boston Bruins"
+      ],
+      "starts_at": "2026-12-13T18:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020528",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "New York Rangers — Columbus Blue Jackets",
+      "participants": [
+        "New York Rangers",
+        "Columbus Blue Jackets"
+      ],
+      "starts_at": "2026-12-13T23:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020529",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Toronto Maple Leafs — Anaheim Ducks",
+      "participants": [
+        "Toronto Maple Leafs",
+        "Anaheim Ducks"
+      ],
+      "starts_at": "2026-12-14T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020530",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "St. Louis Blues — Tampa Bay Lightning",
+      "participants": [
+        "St. Louis Blues",
+        "Tampa Bay Lightning"
+      ],
+      "starts_at": "2026-12-14T01:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020531",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Ottawa Senators — Buffalo Sabres",
+      "participants": [
+        "Ottawa Senators",
+        "Buffalo Sabres"
+      ],
+      "starts_at": "2026-12-14T19:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020532",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Philadelphia Flyers — Florida Panthers",
+      "participants": [
+        "Philadelphia Flyers",
+        "Florida Panthers"
+      ],
+      "starts_at": "2026-12-15T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401937107",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Charlotte Hornets — New York Knicks",
+      "participants": [
+        "Charlotte Hornets",
+        "New York Knicks"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401937108",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Orlando Magic — Chicago Bulls",
+      "participants": [
+        "Orlando Magic",
+        "Chicago Bulls"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401937109",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Washington Wizards — Indiana Pacers",
+      "participants": [
+        "Washington Wizards",
+        "Indiana Pacers"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401938680",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Philadelphia 76ers — Detroit Pistons",
+      "participants": [
+        "Philadelphia 76ers",
+        "Detroit Pistons"
+      ],
+      "starts_at": "2026-12-11T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401937110",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Brooklyn Nets — New Orleans Pelicans",
+      "participants": [
+        "Brooklyn Nets",
+        "New Orleans Pelicans"
+      ],
+      "starts_at": "2026-12-11T00:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401937111",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Miami Heat — Cleveland Cavaliers",
+      "participants": [
+        "Miami Heat",
+        "Cleveland Cavaliers"
+      ],
+      "starts_at": "2026-12-11T00:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401937112",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Milwaukee Bucks — Toronto Raptors",
+      "participants": [
+        "Milwaukee Bucks",
+        "Toronto Raptors"
+      ],
+      "starts_at": "2026-12-11T01:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401938765",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Dallas Mavericks — Portland Trail Blazers",
+      "participants": [
+        "Dallas Mavericks",
+        "Portland Trail Blazers"
+      ],
+      "starts_at": "2026-12-11T01:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401937113",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Phoenix Suns — Oklahoma City Thunder",
+      "participants": [
+        "Phoenix Suns",
+        "Oklahoma City Thunder"
+      ],
+      "starts_at": "2026-12-11T02:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401937114",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Golden State Warriors — Denver Nuggets",
+      "participants": [
+        "Golden State Warriors",
+        "Denver Nuggets"
+      ],
+      "starts_at": "2026-12-11T03:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401937115",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Los Angeles Lakers — Utah Jazz",
+      "participants": [
+        "Los Angeles Lakers",
+        "Utah Jazz"
+      ],
+      "starts_at": "2026-12-11T03:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401937116",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Sacramento Kings — Minnesota Timberwolves",
+      "participants": [
+        "Sacramento Kings",
+        "Minnesota Timberwolves"
+      ],
+      "starts_at": "2026-12-11T03:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401937117",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "LA Clippers — Houston Rockets",
+      "participants": [
+        "LA Clippers",
+        "Houston Rockets"
+      ],
+      "starts_at": "2026-12-11T03:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401909456",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Boston Celtics — San Antonio Spurs",
+      "participants": [
+        "Boston Celtics",
+        "San Antonio Spurs"
+      ],
+      "starts_at": "2026-12-12T01:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910090",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Memphis Grizzlies — Milwaukee Bucks",
+      "participants": [
+        "Memphis Grizzlies",
+        "Milwaukee Bucks"
+      ],
+      "starts_at": "2026-12-12T22:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910091",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Washington Wizards — Charlotte Hornets",
+      "participants": [
+        "Washington Wizards",
+        "Charlotte Hornets"
+      ],
+      "starts_at": "2026-12-13T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910092",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Philadelphia 76ers — Orlando Magic",
+      "participants": [
+        "Philadelphia 76ers",
+        "Orlando Magic"
+      ],
+      "starts_at": "2026-12-13T00:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910093",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Cleveland Cavaliers — Golden State Warriors",
+      "participants": [
+        "Cleveland Cavaliers",
+        "Golden State Warriors"
+      ],
+      "starts_at": "2026-12-13T01:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910094",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Miami Heat — New York Knicks",
+      "participants": [
+        "Miami Heat",
+        "New York Knicks"
+      ],
+      "starts_at": "2026-12-13T01:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910095",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Phoenix Suns — Minnesota Timberwolves",
+      "participants": [
+        "Phoenix Suns",
+        "Minnesota Timberwolves"
+      ],
+      "starts_at": "2026-12-13T02:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910096",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Utah Jazz — Denver Nuggets",
+      "participants": [
+        "Utah Jazz",
+        "Denver Nuggets"
+      ],
+      "starts_at": "2026-12-13T02:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020533",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Montréal Canadiens — Edmonton Oilers",
+      "participants": [
+        "Montréal Canadiens",
+        "Edmonton Oilers"
+      ],
+      "starts_at": "2026-12-15T00:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020534",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "Colorado Avalanche — Utah Mammoth",
+      "participants": [
+        "Colorado Avalanche",
+        "Utah Mammoth"
+      ],
+      "starts_at": "2026-12-15T02:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nhl-2026020535",
+      "sport": "Хоккей",
+      "tournament": "НХЛ",
+      "title": "San Jose Sharks — Vancouver Canucks",
+      "participants": [
+        "San Jose Sharks",
+        "Vancouver Canucks"
+      ],
+      "starts_at": "2026-12-15T03:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910097",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Portland Trail Blazers — Atlanta Hawks",
+      "participants": [
+        "Portland Trail Blazers",
+        "Atlanta Hawks"
+      ],
+      "starts_at": "2026-12-13T03:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910098",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Brooklyn Nets — Boston Celtics",
+      "participants": [
+        "Brooklyn Nets",
+        "Boston Celtics"
+      ],
+      "starts_at": "2026-12-13T20:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910099",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Oklahoma City Thunder — Toronto Raptors",
+      "participants": [
+        "Oklahoma City Thunder",
+        "Toronto Raptors"
+      ],
+      "starts_at": "2026-12-13T20:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910100",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Indiana Pacers — Detroit Pistons",
+      "participants": [
+        "Indiana Pacers",
+        "Detroit Pistons"
+      ],
+      "starts_at": "2026-12-13T22:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910101",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Chicago Bulls — Houston Rockets",
+      "participants": [
+        "Chicago Bulls",
+        "Houston Rockets"
+      ],
+      "starts_at": "2026-12-13T23:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910102",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "San Antonio Spurs — LA Clippers",
+      "participants": [
+        "San Antonio Spurs",
+        "LA Clippers"
+      ],
+      "starts_at": "2026-12-14T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910103",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Sacramento Kings — New Orleans Pelicans",
+      "participants": [
+        "Sacramento Kings",
+        "New Orleans Pelicans"
+      ],
+      "starts_at": "2026-12-14T02:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910104",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Charlotte Hornets — Toronto Raptors",
+      "participants": [
+        "Charlotte Hornets",
+        "Toronto Raptors"
+      ],
+      "starts_at": "2026-12-15T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910105",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Detroit Pistons — Brooklyn Nets",
+      "participants": [
+        "Detroit Pistons",
+        "Brooklyn Nets"
+      ],
+      "starts_at": "2026-12-15T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910106",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Orlando Magic — Philadelphia 76ers",
+      "participants": [
+        "Orlando Magic",
+        "Philadelphia 76ers"
+      ],
+      "starts_at": "2026-12-15T00:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910107",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Boston Celtics — Washington Wizards",
+      "participants": [
+        "Boston Celtics",
+        "Washington Wizards"
+      ],
+      "starts_at": "2026-12-15T00:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910108",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Chicago Bulls — Miami Heat",
+      "participants": [
+        "Chicago Bulls",
+        "Miami Heat"
+      ],
+      "starts_at": "2026-12-15T01:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910109",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Dallas Mavericks — Milwaukee Bucks",
+      "participants": [
+        "Dallas Mavericks",
+        "Milwaukee Bucks"
+      ],
+      "starts_at": "2026-12-15T01:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910110",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Memphis Grizzlies — Golden State Warriors",
+      "participants": [
+        "Memphis Grizzlies",
+        "Golden State Warriors"
+      ],
+      "starts_at": "2026-12-15T01:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910111",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Houston Rockets — New York Knicks",
+      "participants": [
+        "Houston Rockets",
+        "New York Knicks"
+      ],
+      "starts_at": "2026-12-15T01:30:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "bbl16-01",
+      "sport": "Крикет",
+      "tournament": "Big Bash League",
+      "title": "Melbourne Renegades — Perth Scorchers",
+      "participants": [
+        "Melbourne Renegades",
+        "Perth Scorchers"
+      ],
+      "starts_at": "2026-12-12T20:10:00+11:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "bbl16-02",
+      "sport": "Крикет",
+      "tournament": "Big Bash League",
+      "title": "Brisbane Heat — Sydney Sixers",
+      "participants": [
+        "Brisbane Heat",
+        "Sydney Sixers"
+      ],
+      "starts_at": "2026-12-15T19:15:00+11:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "bbl16-03",
+      "sport": "Крикет",
+      "tournament": "Big Bash League",
+      "title": "Sydney Thunder — Adelaide Strikers",
+      "participants": [
+        "Sydney Thunder",
+        "Adelaide Strikers"
+      ],
+      "starts_at": "2026-12-16T19:15:00+11:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910112",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Phoenix Suns — Atlanta Hawks",
+      "participants": [
+        "Phoenix Suns",
+        "Atlanta Hawks"
+      ],
+      "starts_at": "2026-12-15T02:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910113",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Utah Jazz — Minnesota Timberwolves",
+      "participants": [
+        "Utah Jazz",
+        "Minnesota Timberwolves"
+      ],
+      "starts_at": "2026-12-15T02:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nba-401910114",
+      "sport": "Баскетбол",
+      "tournament": "НБА",
+      "title": "Los Angeles Lakers — New Orleans Pelicans",
+      "participants": [
+        "Los Angeles Lakers",
+        "New Orleans Pelicans"
+      ],
+      "starts_at": "2026-12-15T03:00:00+00:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nfl-14-sea-nyg",
+      "sport": "Американский футбол",
+      "tournament": "НФЛ",
+      "title": "Seattle Seahawks — New York Giants",
+      "participants": [
+        "Seattle Seahawks",
+        "New York Giants"
+      ],
+      "starts_at": "2026-12-13T16:25:00-05:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nfl-14-gb-buf",
+      "sport": "Американский футбол",
+      "tournament": "НФЛ",
+      "title": "Green Bay Packers — Buffalo Bills",
+      "participants": [
+        "Green Bay Packers",
+        "Buffalo Bills"
+      ],
+      "starts_at": "2026-12-13T20:20:00-05:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "nfl-14-jax-pit",
+      "sport": "Американский футбол",
+      "tournament": "НФЛ",
+      "title": "Jacksonville Jaguars — Pittsburgh Steelers",
+      "participants": [
+        "Jacksonville Jaguars",
+        "Pittsburgh Steelers"
+      ],
+      "starts_at": "2026-12-14T20:15:00-05:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "ncaa-wvb-psu-ore",
+      "sport": "Волейбол",
+      "tournament": "NCAA Women",
+      "title": "Penn State — Oregon",
+      "participants": [
+        "Penn State",
+        "Oregon"
+      ],
+      "starts_at": "2026-12-11T18:30:00-05:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "ncaa-wvb-uk-wis",
+      "sport": "Волейбол",
+      "tournament": "NCAA Women",
+      "title": "Kentucky — Wisconsin",
+      "participants": [
+        "Kentucky",
+        "Wisconsin"
+      ],
+      "starts_at": "2026-12-13T13:00:00-05:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    },
+    {
+      "event_id": "ncaa-wvb-neb-psu",
+      "sport": "Волейбол",
+      "tournament": "NCAA Women",
+      "title": "Nebraska — Penn State",
+      "participants": [
+        "Nebraska",
+        "Penn State"
+      ],
+      "starts_at": "2026-12-13T15:30:00-05:00",
+      "received_at": "2026-12-10T00:00:00+03:00",
+      "status": "scheduled"
+    }
+  ],
+  "requests": [],
+  "bets": [
+    {
+      "bet_id": "synthetic-client-02-0152",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020497",
+      "at": "2026-12-10T02:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0056",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020497",
+      "at": "2026-12-10T03:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0113",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020497",
+      "at": "2026-12-10T03:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0436",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020497",
+      "at": "2026-12-10T03:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0153",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020498",
+      "at": "2026-12-10T04:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0057",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020498",
+      "at": "2026-12-10T05:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0114",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020498",
+      "at": "2026-12-10T05:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0437",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020498",
+      "at": "2026-12-10T05:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0155",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020500",
+      "at": "2026-12-11T02:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0263",
+      "user_id": "client-03",
+      "event_id": "nba-401938680",
+      "at": "2026-12-11T02:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0154",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020499",
+      "at": "2026-12-11T02:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0262",
+      "user_id": "client-03",
+      "event_id": "nba-401937109",
+      "at": "2026-12-11T02:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0261",
+      "user_id": "client-03",
+      "event_id": "nba-401937108",
+      "at": "2026-12-11T02:02:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0260",
+      "user_id": "client-03",
+      "event_id": "nba-401937107",
+      "at": "2026-12-11T02:03:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0065",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020506",
+      "at": "2026-12-11T02:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0122",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020506",
+      "at": "2026-12-11T02:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0445",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020506",
+      "at": "2026-12-11T02:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0064",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020505",
+      "at": "2026-12-11T02:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0121",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020505",
+      "at": "2026-12-11T02:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0444",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020505",
+      "at": "2026-12-11T02:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0063",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020504",
+      "at": "2026-12-11T02:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0120",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020504",
+      "at": "2026-12-11T02:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0443",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020504",
+      "at": "2026-12-11T02:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0062",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020503",
+      "at": "2026-12-11T02:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0119",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020503",
+      "at": "2026-12-11T02:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0442",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020503",
+      "at": "2026-12-11T02:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0061",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020502",
+      "at": "2026-12-11T02:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0118",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020502",
+      "at": "2026-12-11T02:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0161",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020506",
+      "at": "2026-12-11T02:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0441",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020502",
+      "at": "2026-12-11T02:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0060",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020501",
+      "at": "2026-12-11T02:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0117",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020501",
+      "at": "2026-12-11T02:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0160",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020505",
+      "at": "2026-12-11T02:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0440",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020501",
+      "at": "2026-12-11T02:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0059",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020500",
+      "at": "2026-12-11T02:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0095",
+      "user_id": "client-01",
+      "event_id": "nba-401938680",
+      "at": "2026-12-11T02:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0116",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020500",
+      "at": "2026-12-11T02:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0159",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020504",
+      "at": "2026-12-11T02:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0168",
+      "user_id": "client-02",
+      "event_id": "nba-401938680",
+      "at": "2026-12-11T02:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0224",
+      "user_id": "client-03",
+      "event_id": "nba-401938680",
+      "at": "2026-12-11T02:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0439",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020500",
+      "at": "2026-12-11T02:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0672",
+      "user_id": "client-06",
+      "event_id": "nba-401938680",
+      "at": "2026-12-11T02:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0058",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020499",
+      "at": "2026-12-11T02:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0094",
+      "user_id": "client-01",
+      "event_id": "nba-401937109",
+      "at": "2026-12-11T02:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0115",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020499",
+      "at": "2026-12-11T02:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0158",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020503",
+      "at": "2026-12-11T02:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0167",
+      "user_id": "client-02",
+      "event_id": "nba-401937109",
+      "at": "2026-12-11T02:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0223",
+      "user_id": "client-03",
+      "event_id": "nba-401937109",
+      "at": "2026-12-11T02:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0438",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020499",
+      "at": "2026-12-11T02:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0671",
+      "user_id": "client-06",
+      "event_id": "nba-401937109",
+      "at": "2026-12-11T02:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0093",
+      "user_id": "client-01",
+      "event_id": "nba-401937108",
+      "at": "2026-12-11T02:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0157",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020502",
+      "at": "2026-12-11T02:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0166",
+      "user_id": "client-02",
+      "event_id": "nba-401937108",
+      "at": "2026-12-11T02:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0222",
+      "user_id": "client-03",
+      "event_id": "nba-401937108",
+      "at": "2026-12-11T02:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0670",
+      "user_id": "client-06",
+      "event_id": "nba-401937108",
+      "at": "2026-12-11T02:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0092",
+      "user_id": "client-01",
+      "event_id": "nba-401937107",
+      "at": "2026-12-11T02:42:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0156",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020501",
+      "at": "2026-12-11T02:42:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0165",
+      "user_id": "client-02",
+      "event_id": "nba-401937107",
+      "at": "2026-12-11T02:42:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0221",
+      "user_id": "client-03",
+      "event_id": "nba-401937107",
+      "at": "2026-12-11T02:42:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0669",
+      "user_id": "client-06",
+      "event_id": "nba-401937107",
+      "at": "2026-12-11T02:42:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0097",
+      "user_id": "client-01",
+      "event_id": "nba-401937111",
+      "at": "2026-12-11T03:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0170",
+      "user_id": "client-02",
+      "event_id": "nba-401937111",
+      "at": "2026-12-11T03:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0226",
+      "user_id": "client-03",
+      "event_id": "nba-401937111",
+      "at": "2026-12-11T03:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0674",
+      "user_id": "client-06",
+      "event_id": "nba-401937111",
+      "at": "2026-12-11T03:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0096",
+      "user_id": "client-01",
+      "event_id": "nba-401937110",
+      "at": "2026-12-11T03:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0169",
+      "user_id": "client-02",
+      "event_id": "nba-401937110",
+      "at": "2026-12-11T03:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0225",
+      "user_id": "client-03",
+      "event_id": "nba-401937110",
+      "at": "2026-12-11T03:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0673",
+      "user_id": "client-06",
+      "event_id": "nba-401937110",
+      "at": "2026-12-11T03:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0265",
+      "user_id": "client-03",
+      "event_id": "nba-401937111",
+      "at": "2026-12-11T03:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0264",
+      "user_id": "client-03",
+      "event_id": "nba-401937110",
+      "at": "2026-12-11T03:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0099",
+      "user_id": "client-01",
+      "event_id": "nba-401938765",
+      "at": "2026-12-11T03:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0172",
+      "user_id": "client-02",
+      "event_id": "nba-401938765",
+      "at": "2026-12-11T03:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0228",
+      "user_id": "client-03",
+      "event_id": "nba-401938765",
+      "at": "2026-12-11T03:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0676",
+      "user_id": "client-06",
+      "event_id": "nba-401938765",
+      "at": "2026-12-11T03:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0098",
+      "user_id": "client-01",
+      "event_id": "nba-401937112",
+      "at": "2026-12-11T03:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0171",
+      "user_id": "client-02",
+      "event_id": "nba-401937112",
+      "at": "2026-12-11T03:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0227",
+      "user_id": "client-03",
+      "event_id": "nba-401937112",
+      "at": "2026-12-11T03:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0675",
+      "user_id": "client-06",
+      "event_id": "nba-401937112",
+      "at": "2026-12-11T03:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0267",
+      "user_id": "client-03",
+      "event_id": "nba-401938765",
+      "at": "2026-12-11T03:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0266",
+      "user_id": "client-03",
+      "event_id": "nba-401937112",
+      "at": "2026-12-11T03:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0067",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020508",
+      "at": "2026-12-11T04:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0124",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020508",
+      "at": "2026-12-11T04:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0447",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020508",
+      "at": "2026-12-11T04:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0066",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020507",
+      "at": "2026-12-11T04:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0123",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020507",
+      "at": "2026-12-11T04:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0446",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020507",
+      "at": "2026-12-11T04:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0100",
+      "user_id": "client-01",
+      "event_id": "nba-401937113",
+      "at": "2026-12-11T04:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0173",
+      "user_id": "client-02",
+      "event_id": "nba-401937113",
+      "at": "2026-12-11T04:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0229",
+      "user_id": "client-03",
+      "event_id": "nba-401937113",
+      "at": "2026-12-11T04:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0677",
+      "user_id": "client-06",
+      "event_id": "nba-401937113",
+      "at": "2026-12-11T04:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0163",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020508",
+      "at": "2026-12-11T04:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0162",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020507",
+      "at": "2026-12-11T04:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0268",
+      "user_id": "client-03",
+      "event_id": "nba-401937113",
+      "at": "2026-12-11T04:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0068",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020509",
+      "at": "2026-12-11T05:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0125",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020509",
+      "at": "2026-12-11T05:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0448",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020509",
+      "at": "2026-12-11T05:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0164",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020509",
+      "at": "2026-12-11T05:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0103",
+      "user_id": "client-01",
+      "event_id": "nba-401937116",
+      "at": "2026-12-11T05:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0176",
+      "user_id": "client-02",
+      "event_id": "nba-401937116",
+      "at": "2026-12-11T05:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0232",
+      "user_id": "client-03",
+      "event_id": "nba-401937116",
+      "at": "2026-12-11T05:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0680",
+      "user_id": "client-06",
+      "event_id": "nba-401937116",
+      "at": "2026-12-11T05:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0102",
+      "user_id": "client-01",
+      "event_id": "nba-401937115",
+      "at": "2026-12-11T05:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0175",
+      "user_id": "client-02",
+      "event_id": "nba-401937115",
+      "at": "2026-12-11T05:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0231",
+      "user_id": "client-03",
+      "event_id": "nba-401937115",
+      "at": "2026-12-11T05:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0679",
+      "user_id": "client-06",
+      "event_id": "nba-401937115",
+      "at": "2026-12-11T05:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0101",
+      "user_id": "client-01",
+      "event_id": "nba-401937114",
+      "at": "2026-12-11T05:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0174",
+      "user_id": "client-02",
+      "event_id": "nba-401937114",
+      "at": "2026-12-11T05:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0230",
+      "user_id": "client-03",
+      "event_id": "nba-401937114",
+      "at": "2026-12-11T05:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0678",
+      "user_id": "client-06",
+      "event_id": "nba-401937114",
+      "at": "2026-12-11T05:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0271",
+      "user_id": "client-03",
+      "event_id": "nba-401937116",
+      "at": "2026-12-11T05:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0270",
+      "user_id": "client-03",
+      "event_id": "nba-401937115",
+      "at": "2026-12-11T05:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0269",
+      "user_id": "client-03",
+      "event_id": "nba-401937114",
+      "at": "2026-12-11T05:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0104",
+      "user_id": "client-01",
+      "event_id": "nba-401937117",
+      "at": "2026-12-11T06:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0177",
+      "user_id": "client-02",
+      "event_id": "nba-401937117",
+      "at": "2026-12-11T06:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0233",
+      "user_id": "client-03",
+      "event_id": "nba-401937117",
+      "at": "2026-12-11T06:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0681",
+      "user_id": "client-06",
+      "event_id": "nba-401937117",
+      "at": "2026-12-11T06:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0272",
+      "user_id": "client-03",
+      "event_id": "nba-401937117",
+      "at": "2026-12-11T06:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0037",
+      "user_id": "client-01",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T21:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0028",
+      "user_id": "client-01",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T21:45:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0544",
+      "user_id": "client-05",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T21:45:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0019",
+      "user_id": "client-01",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T21:54:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0335",
+      "user_id": "client-03",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T21:54:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0535",
+      "user_id": "client-05",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T21:54:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0055",
+      "user_id": "client-01",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T22:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0010",
+      "user_id": "client-01",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T22:03:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0326",
+      "user_id": "client-03",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T22:03:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0526",
+      "user_id": "client-05",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T22:03:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0046",
+      "user_id": "client-01",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T22:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0001",
+      "user_id": "client-01",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T22:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0317",
+      "user_id": "client-03",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T22:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0517",
+      "user_id": "client-05",
+      "event_id": "openliga-83269",
+      "at": "2026-12-11T22:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0617",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:30:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0614",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0434",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0611",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0431",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0608",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0428",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:42:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0605",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:42:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0425",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:45:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0602",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:45:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0422",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:48:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0599",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:48:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0419",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:51:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0574",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:51:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0596",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:51:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0416",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:54:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0571",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:54:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0593",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:54:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0413",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:57:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0568",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:57:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0590",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T01:57:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0410",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0565",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0587",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0629",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0407",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:03:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0562",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:03:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0584",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:03:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0626",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0404",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:06:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0559",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:06:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0581",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:06:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0623",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0401",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:09:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0556",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:09:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0578",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:09:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0620",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0398",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0553",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0575",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-psu-ore",
+      "at": "2026-12-12T02:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0071",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020512",
+      "at": "2026-12-12T02:27:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0128",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020512",
+      "at": "2026-12-12T02:27:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0451",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020512",
+      "at": "2026-12-12T02:27:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0070",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020511",
+      "at": "2026-12-12T02:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0127",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020511",
+      "at": "2026-12-12T02:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0450",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020511",
+      "at": "2026-12-12T02:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0069",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020510",
+      "at": "2026-12-12T02:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0126",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020510",
+      "at": "2026-12-12T02:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0449",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020510",
+      "at": "2026-12-12T02:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0105",
+      "user_id": "client-01",
+      "event_id": "nba-401909456",
+      "at": "2026-12-12T03:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0178",
+      "user_id": "client-02",
+      "event_id": "nba-401909456",
+      "at": "2026-12-12T03:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0234",
+      "user_id": "client-03",
+      "event_id": "nba-401909456",
+      "at": "2026-12-12T03:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0682",
+      "user_id": "client-06",
+      "event_id": "nba-401909456",
+      "at": "2026-12-12T03:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0273",
+      "user_id": "client-03",
+      "event_id": "nba-401909456",
+      "at": "2026-12-12T03:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0072",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020513",
+      "at": "2026-12-12T05:26:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0129",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020513",
+      "at": "2026-12-12T05:26:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0452",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020513",
+      "at": "2026-12-12T05:26:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0502",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0499",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:13:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0496",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:16:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0666",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:16:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0493",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:19:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0663",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:19:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0490",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:22:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0660",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:22:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0487",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0657",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0484",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0654",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0481",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0651",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0219",
+      "user_id": "client-02",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0478",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0648",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0216",
+      "user_id": "client-02",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0475",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0645",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0213",
+      "user_id": "client-02",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0472",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0642",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0514",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0210",
+      "user_id": "client-02",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0469",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0639",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0511",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:44:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0207",
+      "user_id": "client-02",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0466",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0636",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0508",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:47:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0204",
+      "user_id": "client-02",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0463",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0633",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0505",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:50:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0201",
+      "user_id": "client-02",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0460",
+      "user_id": "client-05",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0630",
+      "user_id": "client-06",
+      "event_id": "bbl16-01",
+      "at": "2026-12-12T11:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0041",
+      "user_id": "client-01",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T16:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0040",
+      "user_id": "client-01",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T16:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0039",
+      "user_id": "client-01",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T16:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0038",
+      "user_id": "client-01",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T16:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0032",
+      "user_id": "client-01",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T16:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0548",
+      "user_id": "client-05",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T16:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0031",
+      "user_id": "client-01",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T16:42:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0547",
+      "user_id": "client-05",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T16:42:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0030",
+      "user_id": "client-01",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T16:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0546",
+      "user_id": "client-05",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T16:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0029",
+      "user_id": "client-01",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T16:44:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0545",
+      "user_id": "client-05",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T16:44:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0023",
+      "user_id": "client-01",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T16:50:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0539",
+      "user_id": "client-05",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T16:50:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0022",
+      "user_id": "client-01",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T16:51:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0338",
+      "user_id": "client-03",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T16:51:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0538",
+      "user_id": "client-05",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T16:51:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0021",
+      "user_id": "client-01",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T16:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0337",
+      "user_id": "client-03",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T16:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0537",
+      "user_id": "client-05",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T16:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0020",
+      "user_id": "client-01",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T16:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0336",
+      "user_id": "client-03",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T16:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0536",
+      "user_id": "client-05",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T16:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0014",
+      "user_id": "client-01",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T16:59:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0330",
+      "user_id": "client-03",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T16:59:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0530",
+      "user_id": "client-05",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T16:59:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0013",
+      "user_id": "client-01",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T17:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0329",
+      "user_id": "client-03",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T17:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0529",
+      "user_id": "client-05",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T17:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0012",
+      "user_id": "client-01",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T17:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0328",
+      "user_id": "client-03",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T17:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0528",
+      "user_id": "client-05",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T17:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0011",
+      "user_id": "client-01",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T17:02:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0327",
+      "user_id": "client-03",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T17:02:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0527",
+      "user_id": "client-05",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T17:02:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0050",
+      "user_id": "client-01",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T17:06:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0049",
+      "user_id": "client-01",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T17:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0005",
+      "user_id": "client-01",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T17:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0048",
+      "user_id": "client-01",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T17:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0321",
+      "user_id": "client-03",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T17:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0521",
+      "user_id": "client-05",
+      "event_id": "openliga-83272",
+      "at": "2026-12-12T17:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0004",
+      "user_id": "client-01",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T17:09:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0047",
+      "user_id": "client-01",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T17:09:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0320",
+      "user_id": "client-03",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T17:09:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0520",
+      "user_id": "client-05",
+      "event_id": "openliga-83270",
+      "at": "2026-12-12T17:09:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0003",
+      "user_id": "client-01",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T17:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0319",
+      "user_id": "client-03",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T17:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0519",
+      "user_id": "client-05",
+      "event_id": "openliga-83265",
+      "at": "2026-12-12T17:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0002",
+      "user_id": "client-01",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T17:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0318",
+      "user_id": "client-03",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T17:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0518",
+      "user_id": "client-05",
+      "event_id": "openliga-83264",
+      "at": "2026-12-12T17:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0042",
+      "user_id": "client-01",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T19:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0033",
+      "user_id": "client-01",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T19:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0549",
+      "user_id": "client-05",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T19:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0024",
+      "user_id": "client-01",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T19:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0540",
+      "user_id": "client-05",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T19:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0015",
+      "user_id": "client-01",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T19:58:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0331",
+      "user_id": "client-03",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T19:58:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0531",
+      "user_id": "client-05",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T19:58:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0051",
+      "user_id": "client-01",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T20:05:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0006",
+      "user_id": "client-01",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T20:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0322",
+      "user_id": "client-03",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T20:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0522",
+      "user_id": "client-05",
+      "event_id": "openliga-83268",
+      "at": "2026-12-12T20:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0074",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020515",
+      "at": "2026-12-12T20:24:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0131",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020515",
+      "at": "2026-12-12T20:24:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0454",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020515",
+      "at": "2026-12-12T20:24:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0073",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020514",
+      "at": "2026-12-12T20:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0130",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020514",
+      "at": "2026-12-12T20:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0453",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020514",
+      "at": "2026-12-12T20:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0076",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020517",
+      "at": "2026-12-12T22:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0133",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020517",
+      "at": "2026-12-12T22:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0456",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020517",
+      "at": "2026-12-12T22:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0075",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020516",
+      "at": "2026-12-12T22:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0132",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020516",
+      "at": "2026-12-12T22:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0455",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020516",
+      "at": "2026-12-12T22:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0106",
+      "user_id": "client-01",
+      "event_id": "nba-401910090",
+      "at": "2026-12-13T00:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0179",
+      "user_id": "client-02",
+      "event_id": "nba-401910090",
+      "at": "2026-12-13T00:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0235",
+      "user_id": "client-03",
+      "event_id": "nba-401910090",
+      "at": "2026-12-13T00:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0683",
+      "user_id": "client-06",
+      "event_id": "nba-401910090",
+      "at": "2026-12-13T00:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0274",
+      "user_id": "client-03",
+      "event_id": "nba-401910090",
+      "at": "2026-12-13T00:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0081",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020522",
+      "at": "2026-12-13T02:17:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0138",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020522",
+      "at": "2026-12-13T02:17:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0080",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020521",
+      "at": "2026-12-13T02:18:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0137",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020521",
+      "at": "2026-12-13T02:18:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0079",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020520",
+      "at": "2026-12-13T02:19:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0136",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020520",
+      "at": "2026-12-13T02:19:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0459",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020520",
+      "at": "2026-12-13T02:19:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0078",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020519",
+      "at": "2026-12-13T02:20:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0135",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020519",
+      "at": "2026-12-13T02:20:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0458",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020519",
+      "at": "2026-12-13T02:20:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0077",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020518",
+      "at": "2026-12-13T02:21:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0134",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020518",
+      "at": "2026-12-13T02:21:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0457",
+      "user_id": "client-04",
+      "event_id": "nhl-2026020518",
+      "at": "2026-12-13T02:21:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0107",
+      "user_id": "client-01",
+      "event_id": "nba-401910091",
+      "at": "2026-12-13T02:27:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0180",
+      "user_id": "client-02",
+      "event_id": "nba-401910091",
+      "at": "2026-12-13T02:27:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0236",
+      "user_id": "client-03",
+      "event_id": "nba-401910091",
+      "at": "2026-12-13T02:27:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0684",
+      "user_id": "client-06",
+      "event_id": "nba-401910091",
+      "at": "2026-12-13T02:27:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0275",
+      "user_id": "client-03",
+      "event_id": "nba-401910091",
+      "at": "2026-12-13T02:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0108",
+      "user_id": "client-01",
+      "event_id": "nba-401910092",
+      "at": "2026-12-13T02:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0181",
+      "user_id": "client-02",
+      "event_id": "nba-401910092",
+      "at": "2026-12-13T02:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0237",
+      "user_id": "client-03",
+      "event_id": "nba-401910092",
+      "at": "2026-12-13T02:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0685",
+      "user_id": "client-06",
+      "event_id": "nba-401910092",
+      "at": "2026-12-13T02:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0276",
+      "user_id": "client-03",
+      "event_id": "nba-401910092",
+      "at": "2026-12-13T03:00:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0082",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020523",
+      "at": "2026-12-13T03:16:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0139",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020523",
+      "at": "2026-12-13T03:16:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0109",
+      "user_id": "client-01",
+      "event_id": "nba-401910093",
+      "at": "2026-12-13T03:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0182",
+      "user_id": "client-02",
+      "event_id": "nba-401910093",
+      "at": "2026-12-13T03:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0238",
+      "user_id": "client-03",
+      "event_id": "nba-401910093",
+      "at": "2026-12-13T03:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0686",
+      "user_id": "client-06",
+      "event_id": "nba-401910093",
+      "at": "2026-12-13T03:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0277",
+      "user_id": "client-03",
+      "event_id": "nba-401910093",
+      "at": "2026-12-13T03:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0110",
+      "user_id": "client-01",
+      "event_id": "nba-401910094",
+      "at": "2026-12-13T03:54:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0183",
+      "user_id": "client-02",
+      "event_id": "nba-401910094",
+      "at": "2026-12-13T03:54:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0239",
+      "user_id": "client-03",
+      "event_id": "nba-401910094",
+      "at": "2026-12-13T03:54:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0687",
+      "user_id": "client-06",
+      "event_id": "nba-401910094",
+      "at": "2026-12-13T03:54:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0278",
+      "user_id": "client-03",
+      "event_id": "nba-401910094",
+      "at": "2026-12-13T03:58:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0083",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020524",
+      "at": "2026-12-13T04:15:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0140",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020524",
+      "at": "2026-12-13T04:15:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0111",
+      "user_id": "client-01",
+      "event_id": "nba-401910095",
+      "at": "2026-12-13T04:23:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0184",
+      "user_id": "client-02",
+      "event_id": "nba-401910095",
+      "at": "2026-12-13T04:23:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0240",
+      "user_id": "client-03",
+      "event_id": "nba-401910095",
+      "at": "2026-12-13T04:23:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0688",
+      "user_id": "client-06",
+      "event_id": "nba-401910095",
+      "at": "2026-12-13T04:23:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0112",
+      "user_id": "client-01",
+      "event_id": "nba-401910096",
+      "at": "2026-12-13T04:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0185",
+      "user_id": "client-02",
+      "event_id": "nba-401910096",
+      "at": "2026-12-13T04:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0241",
+      "user_id": "client-03",
+      "event_id": "nba-401910096",
+      "at": "2026-12-13T04:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0689",
+      "user_id": "client-06",
+      "event_id": "nba-401910096",
+      "at": "2026-12-13T04:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0085",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020526",
+      "at": "2026-12-13T05:13:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0142",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020526",
+      "at": "2026-12-13T05:13:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0084",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020525",
+      "at": "2026-12-13T05:14:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0141",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020525",
+      "at": "2026-12-13T05:14:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0186",
+      "user_id": "client-02",
+      "event_id": "nba-401910097",
+      "at": "2026-12-13T05:21:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0242",
+      "user_id": "client-03",
+      "event_id": "nba-401910097",
+      "at": "2026-12-13T05:21:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0690",
+      "user_id": "client-06",
+      "event_id": "nba-401910097",
+      "at": "2026-12-13T05:21:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0043",
+      "user_id": "client-01",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T16:30:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0034",
+      "user_id": "client-01",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T16:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0550",
+      "user_id": "client-05",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T16:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0025",
+      "user_id": "client-01",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T16:48:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0541",
+      "user_id": "client-05",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T16:48:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0016",
+      "user_id": "client-01",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T16:57:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0332",
+      "user_id": "client-03",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T16:57:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0532",
+      "user_id": "client-05",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T16:57:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0052",
+      "user_id": "client-01",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T17:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0007",
+      "user_id": "client-01",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T17:06:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0323",
+      "user_id": "client-03",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T17:06:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0523",
+      "user_id": "client-05",
+      "event_id": "openliga-83267",
+      "at": "2026-12-13T17:06:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0035",
+      "user_id": "client-01",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T18:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0551",
+      "user_id": "client-05",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T18:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0026",
+      "user_id": "client-01",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T18:47:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0542",
+      "user_id": "client-05",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T18:47:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0017",
+      "user_id": "client-01",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T18:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0333",
+      "user_id": "client-03",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T18:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0533",
+      "user_id": "client-05",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T18:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0053",
+      "user_id": "client-01",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T19:03:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0008",
+      "user_id": "client-01",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T19:05:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0324",
+      "user_id": "client-03",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T19:05:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0524",
+      "user_id": "client-05",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T19:05:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0044",
+      "user_id": "client-01",
+      "event_id": "openliga-83266",
+      "at": "2026-12-13T19:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0615",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:02:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0435",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:05:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0612",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:05:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0432",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0609",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0429",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0606",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0086",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020527",
+      "at": "2026-12-13T20:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0143",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020527",
+      "at": "2026-12-13T20:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0426",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:14:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0603",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:14:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0423",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:17:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0600",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:17:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0420",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:20:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0597",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:20:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0417",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:23:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0572",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:23:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0594",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:23:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0414",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:26:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0569",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:26:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0591",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:26:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0411",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0566",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0588",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0408",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0563",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0585",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0627",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:33:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0405",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0560",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0582",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0624",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0036",
+      "user_id": "client-01",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T20:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0552",
+      "user_id": "client-05",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T20:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0402",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0557",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0579",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0621",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:39:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0399",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0554",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0576",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0618",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-uk-wis",
+      "at": "2026-12-13T20:42:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0027",
+      "user_id": "client-01",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T20:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0543",
+      "user_id": "client-05",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T20:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0018",
+      "user_id": "client-01",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T20:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0334",
+      "user_id": "client-03",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T20:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0534",
+      "user_id": "client-05",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T20:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0054",
+      "user_id": "client-01",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T21:02:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0009",
+      "user_id": "client-01",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T21:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0325",
+      "user_id": "client-03",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T21:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0525",
+      "user_id": "client-05",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T21:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0045",
+      "user_id": "client-01",
+      "event_id": "openliga-83271",
+      "at": "2026-12-13T21:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0187",
+      "user_id": "client-02",
+      "event_id": "nba-401910098",
+      "at": "2026-12-13T22:20:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0243",
+      "user_id": "client-03",
+      "event_id": "nba-401910098",
+      "at": "2026-12-13T22:20:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0691",
+      "user_id": "client-06",
+      "event_id": "nba-401910098",
+      "at": "2026-12-13T22:20:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0616",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0613",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0433",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0610",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0430",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0607",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0427",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0604",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0424",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0601",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0188",
+      "user_id": "client-02",
+      "event_id": "nba-401910099",
+      "at": "2026-12-13T22:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0244",
+      "user_id": "client-03",
+      "event_id": "nba-401910099",
+      "at": "2026-12-13T22:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0421",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0598",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0692",
+      "user_id": "client-06",
+      "event_id": "nba-401910099",
+      "at": "2026-12-13T22:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0418",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0573",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0595",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0415",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0570",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0592",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0412",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:58:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0567",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:58:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0589",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T22:58:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0409",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0564",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0586",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0628",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:02:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0406",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0561",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0583",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0625",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:05:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0403",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0558",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0580",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0622",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0400",
+      "user_id": "client-04",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0555",
+      "user_id": "client-05",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0577",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0619",
+      "user_id": "client-06",
+      "event_id": "ncaa-wvb-neb-psu",
+      "at": "2026-12-13T23:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0381",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0378",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0315",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0375",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0312",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0372",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0309",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0369",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0306",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0366",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0303",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0363",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0300",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0360",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0297",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0357",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0294",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0354",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0396",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0291",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0351",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0393",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0288",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:58:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0348",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:58:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0390",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-13T23:59:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0285",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-14T00:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0345",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-14T00:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0387",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-14T00:02:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0282",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-14T00:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0342",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-14T00:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0384",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-14T00:05:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0279",
+      "user_id": "client-03",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-14T00:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0339",
+      "user_id": "client-04",
+      "event_id": "nfl-14-sea-nyg",
+      "at": "2026-12-14T00:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0189",
+      "user_id": "client-02",
+      "event_id": "nba-401910100",
+      "at": "2026-12-14T00:18:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0245",
+      "user_id": "client-03",
+      "event_id": "nba-401910100",
+      "at": "2026-12-14T00:18:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0693",
+      "user_id": "client-06",
+      "event_id": "nba-401910100",
+      "at": "2026-12-14T00:18:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0087",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020528",
+      "at": "2026-12-14T01:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0144",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020528",
+      "at": "2026-12-14T01:11:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0190",
+      "user_id": "client-02",
+      "event_id": "nba-401910101",
+      "at": "2026-12-14T01:17:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0246",
+      "user_id": "client-03",
+      "event_id": "nba-401910101",
+      "at": "2026-12-14T01:17:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0088",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020529",
+      "at": "2026-12-14T02:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0145",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020529",
+      "at": "2026-12-14T02:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0191",
+      "user_id": "client-02",
+      "event_id": "nba-401910102",
+      "at": "2026-12-14T02:16:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0247",
+      "user_id": "client-03",
+      "event_id": "nba-401910102",
+      "at": "2026-12-14T02:16:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0089",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020530",
+      "at": "2026-12-14T03:09:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0146",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020530",
+      "at": "2026-12-14T03:09:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0379",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:22:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0316",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0376",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0313",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0373",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0310",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0370",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0307",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0367",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0304",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0364",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0301",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0361",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0298",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0358",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0295",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0355",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0397",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:47:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0292",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0352",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0394",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:50:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0289",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0349",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0391",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0286",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0346",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0388",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0283",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:58:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0343",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:58:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0385",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T03:59:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0280",
+      "user_id": "client-03",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T04:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0340",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T04:01:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0382",
+      "user_id": "client-04",
+      "event_id": "nfl-14-gb-buf",
+      "at": "2026-12-14T04:02:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0192",
+      "user_id": "client-02",
+      "event_id": "nba-401910103",
+      "at": "2026-12-14T04:15:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0248",
+      "user_id": "client-03",
+      "event_id": "nba-401910103",
+      "at": "2026-12-14T04:15:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0090",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020531",
+      "at": "2026-12-14T21:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0147",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020531",
+      "at": "2026-12-14T21:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-01-0091",
+      "user_id": "client-01",
+      "event_id": "nhl-2026020532",
+      "at": "2026-12-15T02:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0148",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020532",
+      "at": "2026-12-15T02:07:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0195",
+      "user_id": "client-02",
+      "event_id": "nba-401910106",
+      "at": "2026-12-15T02:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0251",
+      "user_id": "client-03",
+      "event_id": "nba-401910106",
+      "at": "2026-12-15T02:12:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0194",
+      "user_id": "client-02",
+      "event_id": "nba-401910105",
+      "at": "2026-12-15T02:13:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0250",
+      "user_id": "client-03",
+      "event_id": "nba-401910105",
+      "at": "2026-12-15T02:13:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0193",
+      "user_id": "client-02",
+      "event_id": "nba-401910104",
+      "at": "2026-12-15T02:14:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0249",
+      "user_id": "client-03",
+      "event_id": "nba-401910104",
+      "at": "2026-12-15T02:14:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0149",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020533",
+      "at": "2026-12-15T02:36:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0196",
+      "user_id": "client-02",
+      "event_id": "nba-401910107",
+      "at": "2026-12-15T02:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0252",
+      "user_id": "client-03",
+      "event_id": "nba-401910107",
+      "at": "2026-12-15T02:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0199",
+      "user_id": "client-02",
+      "event_id": "nba-401910110",
+      "at": "2026-12-15T03:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0255",
+      "user_id": "client-03",
+      "event_id": "nba-401910110",
+      "at": "2026-12-15T03:08:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0198",
+      "user_id": "client-02",
+      "event_id": "nba-401910109",
+      "at": "2026-12-15T03:09:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0254",
+      "user_id": "client-03",
+      "event_id": "nba-401910109",
+      "at": "2026-12-15T03:09:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0197",
+      "user_id": "client-02",
+      "event_id": "nba-401910108",
+      "at": "2026-12-15T03:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0253",
+      "user_id": "client-03",
+      "event_id": "nba-401910108",
+      "at": "2026-12-15T03:10:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0380",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:16:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0377",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:19:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0314",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:22:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0374",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:22:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0311",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0371",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0308",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0368",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0305",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0365",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0302",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0362",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0200",
+      "user_id": "client-02",
+      "event_id": "nba-401910111",
+      "at": "2026-12-15T03:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0256",
+      "user_id": "client-03",
+      "event_id": "nba-401910111",
+      "at": "2026-12-15T03:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0299",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0359",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0296",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0356",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0293",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0353",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0395",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:44:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0290",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0350",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0392",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:47:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0287",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0347",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0389",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:50:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0284",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0344",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0386",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0281",
+      "user_id": "client-03",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0341",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-04-0383",
+      "user_id": "client-04",
+      "event_id": "nfl-14-jax-pit",
+      "at": "2026-12-15T03:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0150",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020534",
+      "at": "2026-12-15T04:05:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0258",
+      "user_id": "client-03",
+      "event_id": "nba-401910113",
+      "at": "2026-12-15T04:05:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0257",
+      "user_id": "client-03",
+      "event_id": "nba-401910112",
+      "at": "2026-12-15T04:06:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0151",
+      "user_id": "client-02",
+      "event_id": "nhl-2026020535",
+      "at": "2026-12-15T05:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-03-0259",
+      "user_id": "client-03",
+      "event_id": "nba-401910114",
+      "at": "2026-12-15T05:04:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0500",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:17:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0497",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:20:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0667",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:20:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0494",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:23:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0664",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:23:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0491",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:26:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0661",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:26:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0488",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0658",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:29:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0485",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0655",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:32:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0482",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0652",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:35:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0220",
+      "user_id": "client-02",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0479",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0649",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:38:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0217",
+      "user_id": "client-02",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0476",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0646",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:41:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0214",
+      "user_id": "client-02",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:44:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0473",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:44:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0643",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:44:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0515",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:45:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0211",
+      "user_id": "client-02",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:47:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0470",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:47:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0640",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:47:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0512",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:48:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0208",
+      "user_id": "client-02",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:50:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0467",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:50:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0637",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:50:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0509",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:51:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0205",
+      "user_id": "client-02",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0464",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0634",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0506",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:54:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0202",
+      "user_id": "client-02",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0461",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0631",
+      "user_id": "client-06",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:56:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0503",
+      "user_id": "client-05",
+      "event_id": "bbl16-02",
+      "at": "2026-12-15T10:57:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0501",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:16:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0498",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:19:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0668",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:19:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0495",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:22:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0665",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:22:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0492",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0662",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:25:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0489",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0659",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:28:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0486",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0656",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:31:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0483",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0653",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:34:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0480",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0650",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:37:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0218",
+      "user_id": "client-02",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0477",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0647",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:40:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0215",
+      "user_id": "client-02",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0474",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0644",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:43:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0516",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:44:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0212",
+      "user_id": "client-02",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0471",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0641",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:46:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0513",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:47:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0209",
+      "user_id": "client-02",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0468",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0638",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:49:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0510",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:50:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0206",
+      "user_id": "client-02",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0465",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0635",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:52:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0507",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:53:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-02-0203",
+      "user_id": "client-02",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0462",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-06-0632",
+      "user_id": "client-06",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:55:00+03:00"
+    },
+    {
+      "bet_id": "synthetic-client-05-0504",
+      "user_id": "client-05",
+      "event_id": "bbl16-03",
+      "at": "2026-12-16T10:56:00+03:00"
+    }
+  ]
+}

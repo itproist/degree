@@ -1,0 +1,444 @@
+{
+  "request_id": "R-20-2-3",
+  "source": "смоделированные условия на исходном журнале Excel",
+  "new_version": {
+    "event_id": "nhl-2025021097",
+    "sport": "Хоккей",
+    "tournament": "НХЛ",
+    "title": "Calgary Flames — Florida Panthers",
+    "starts_at": "2026-03-21T01:00:00+00:00",
+    "received_at": "2026-03-20T17:10:00+00:00",
+    "status": "scheduled",
+    "available": false
+  },
+  "checks": [
+    {
+      "check": "Матч уже начался",
+      "event_id": "nba-401810873",
+      "title": "Houston Rockets — Atlanta Hawks",
+      "timeline": null,
+      "points": [
+        {
+          "label": "За секунду до старта",
+          "at": "2026-03-20T23:59:59+00:00",
+          "user_id": "C-003",
+          "expected": true,
+          "in_candidates": true,
+          "rank": 3,
+          "candidate_count": 42,
+          "version_received_at": "2026-03-18T00:00:00+00:00",
+          "starts_at": "2026-03-21T00:00:00+00:00",
+          "status": "scheduled",
+          "available_in_version": true,
+          "reason": "Доступен",
+          "top": [
+            {
+              "event_id": "nhl-2025021097",
+              "title": "Calgary Flames — Florida Panthers"
+            },
+            {
+              "event_id": "nba-401810889",
+              "title": "New York Knicks — Washington Wizards"
+            },
+            {
+              "event_id": "nba-401810873",
+              "title": "Houston Rockets — Atlanta Hawks"
+            },
+            {
+              "event_id": "nba-401810875",
+              "title": "Minnesota Timberwolves — Portland Trail Blazers"
+            },
+            {
+              "event_id": "nba-401810876",
+              "title": "Denver Nuggets — Toronto Raptors"
+            }
+          ],
+          "new_in_top": [],
+          "passed": true
+        },
+        {
+          "label": "Ровно в момент старта",
+          "at": "2026-03-21T00:00:00+00:00",
+          "user_id": "C-003",
+          "expected": false,
+          "in_candidates": false,
+          "rank": null,
+          "candidate_count": 39,
+          "version_received_at": "2026-03-18T00:00:00+00:00",
+          "starts_at": "2026-03-21T00:00:00+00:00",
+          "status": "scheduled",
+          "available_in_version": true,
+          "reason": "Матч уже начался",
+          "top": [
+            {
+              "event_id": "nhl-2025021097",
+              "title": "Calgary Flames — Florida Panthers"
+            },
+            {
+              "event_id": "nba-401810889",
+              "title": "New York Knicks — Washington Wizards"
+            },
+            {
+              "event_id": "nba-401810876",
+              "title": "Denver Nuggets — Toronto Raptors"
+            },
+            {
+              "event_id": "openliga-77491",
+              "title": "FC Bayern München — 1. FC Union Berlin"
+            },
+            {
+              "event_id": "openliga-77495",
+              "title": "VfL Wolfsburg — SV Werder Bremen"
+            }
+          ],
+          "new_in_top": [
+            "FC Bayern München — 1. FC Union Berlin",
+            "VfL Wolfsburg — SV Werder Bremen"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Через секунду",
+          "at": "2026-03-21T00:00:01+00:00",
+          "user_id": "C-003",
+          "expected": false,
+          "in_candidates": false,
+          "rank": null,
+          "candidate_count": 39,
+          "version_received_at": "2026-03-18T00:00:00+00:00",
+          "starts_at": "2026-03-21T00:00:00+00:00",
+          "status": "scheduled",
+          "available_in_version": true,
+          "reason": "Матч уже начался",
+          "top": [
+            {
+              "event_id": "nhl-2025021097",
+              "title": "Calgary Flames — Florida Panthers"
+            },
+            {
+              "event_id": "nba-401810889",
+              "title": "New York Knicks — Washington Wizards"
+            },
+            {
+              "event_id": "nba-401810876",
+              "title": "Denver Nuggets — Toronto Raptors"
+            },
+            {
+              "event_id": "openliga-77491",
+              "title": "FC Bayern München — 1. FC Union Berlin"
+            },
+            {
+              "event_id": "openliga-77495",
+              "title": "VfL Wolfsburg — SV Werder Bremen"
+            }
+          ],
+          "new_in_top": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "check": "Обновление запоздало",
+      "event_id": "nhl-2025021097",
+      "title": "Calgary Flames — Florida Panthers",
+      "timeline": {
+        "effective_at": "2026-03-20T17:00:00+00:00",
+        "received_at": "2026-03-20T17:10:00+00:00",
+        "feed_delay_seconds": 600
+      },
+      "points": [
+        {
+          "label": "Перед изменением у источника",
+          "at": "2026-03-20T16:59:59+00:00",
+          "user_id": "C-003",
+          "expected": true,
+          "in_candidates": true,
+          "rank": 1,
+          "candidate_count": 47,
+          "version_received_at": "2026-03-18T01:00:00+00:00",
+          "starts_at": "2026-03-21T01:00:00+00:00",
+          "status": "scheduled",
+          "available_in_version": true,
+          "reason": "Доступен",
+          "top": [
+            {
+              "event_id": "nhl-2025021097",
+              "title": "Calgary Flames — Florida Panthers"
+            },
+            {
+              "event_id": "nba-401810889",
+              "title": "New York Knicks — Washington Wizards"
+            },
+            {
+              "event_id": "openliga-77494",
+              "title": "RB Leipzig — TSG Hoffenheim"
+            },
+            {
+              "event_id": "nhl-2025021095",
+              "title": "Washington Capitals — New Jersey Devils"
+            },
+            {
+              "event_id": "nba-401810871",
+              "title": "Brooklyn Nets — New York Knicks"
+            }
+          ],
+          "available_at_source": true,
+          "outdated_against_source": false,
+          "new_in_top": [],
+          "passed": true
+        },
+        {
+          "label": "Источник снял матч, версия ещё в пути",
+          "at": "2026-03-20T17:09:59+00:00",
+          "user_id": "C-003",
+          "expected": true,
+          "in_candidates": true,
+          "rank": 1,
+          "candidate_count": 47,
+          "version_received_at": "2026-03-18T01:00:00+00:00",
+          "starts_at": "2026-03-21T01:00:00+00:00",
+          "status": "scheduled",
+          "available_in_version": true,
+          "reason": "Доступен",
+          "top": [
+            {
+              "event_id": "nhl-2025021097",
+              "title": "Calgary Flames — Florida Panthers"
+            },
+            {
+              "event_id": "nba-401810889",
+              "title": "New York Knicks — Washington Wizards"
+            },
+            {
+              "event_id": "openliga-77494",
+              "title": "RB Leipzig — TSG Hoffenheim"
+            },
+            {
+              "event_id": "nhl-2025021095",
+              "title": "Washington Capitals — New Jersey Devils"
+            },
+            {
+              "event_id": "nba-401810871",
+              "title": "Brooklyn Nets — New York Knicks"
+            }
+          ],
+          "available_at_source": false,
+          "outdated_against_source": true,
+          "new_in_top": [],
+          "passed": true
+        },
+        {
+          "label": "Ровно при получении версии",
+          "at": "2026-03-20T17:10:00+00:00",
+          "user_id": "C-003",
+          "expected": false,
+          "in_candidates": false,
+          "rank": null,
+          "candidate_count": 46,
+          "version_received_at": "2026-03-20T17:10:00+00:00",
+          "starts_at": "2026-03-21T01:00:00+00:00",
+          "status": "scheduled",
+          "available_in_version": false,
+          "reason": "Снят с линии",
+          "top": [
+            {
+              "event_id": "nba-401810889",
+              "title": "New York Knicks — Washington Wizards"
+            },
+            {
+              "event_id": "openliga-77494",
+              "title": "RB Leipzig — TSG Hoffenheim"
+            },
+            {
+              "event_id": "nhl-2025021095",
+              "title": "Washington Capitals — New Jersey Devils"
+            },
+            {
+              "event_id": "nba-401810871",
+              "title": "Brooklyn Nets — New York Knicks"
+            },
+            {
+              "event_id": "nba-401810872",
+              "title": "Detroit Pistons — Golden State Warriors"
+            }
+          ],
+          "available_at_source": false,
+          "outdated_against_source": false,
+          "new_in_top": [
+            "Detroit Pistons — Golden State Warriors"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Через секунду после получения",
+          "at": "2026-03-20T17:10:01+00:00",
+          "user_id": "C-003",
+          "expected": false,
+          "in_candidates": false,
+          "rank": null,
+          "candidate_count": 46,
+          "version_received_at": "2026-03-20T17:10:00+00:00",
+          "starts_at": "2026-03-21T01:00:00+00:00",
+          "status": "scheduled",
+          "available_in_version": false,
+          "reason": "Снят с линии",
+          "top": [
+            {
+              "event_id": "nba-401810889",
+              "title": "New York Knicks — Washington Wizards"
+            },
+            {
+              "event_id": "openliga-77494",
+              "title": "RB Leipzig — TSG Hoffenheim"
+            },
+            {
+              "event_id": "nhl-2025021095",
+              "title": "Washington Capitals — New Jersey Devils"
+            },
+            {
+              "event_id": "nba-401810871",
+              "title": "Brooklyn Nets — New York Knicks"
+            },
+            {
+              "event_id": "nba-401810872",
+              "title": "Detroit Pistons — Golden State Warriors"
+            }
+          ],
+          "available_at_source": false,
+          "outdated_against_source": false,
+          "new_in_top": [],
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "check": "Доступность разная для клиентов",
+      "event_id": "nba-401810873",
+      "title": "Houston Rockets — Atlanta Hawks",
+      "timeline": null,
+      "points": [
+        {
+          "label": "Тот же профиль без ограничения",
+          "at": "2026-03-20T16:40:00+00:00",
+          "user_id": "C-003",
+          "expected": true,
+          "in_candidates": true,
+          "rank": 1,
+          "candidate_count": 47,
+          "version_received_at": "2026-03-18T00:00:00+00:00",
+          "starts_at": "2026-03-21T00:00:00+00:00",
+          "status": "scheduled",
+          "available_in_version": true,
+          "reason": "Доступен",
+          "top": [
+            {
+              "event_id": "nba-401810873",
+              "title": "Houston Rockets — Atlanta Hawks"
+            },
+            {
+              "event_id": "openliga-77491",
+              "title": "FC Bayern München — 1. FC Union Berlin"
+            },
+            {
+              "event_id": "openliga-77494",
+              "title": "RB Leipzig — TSG Hoffenheim"
+            },
+            {
+              "event_id": "nhl-2025021097",
+              "title": "Calgary Flames — Florida Panthers"
+            },
+            {
+              "event_id": "openliga-77495",
+              "title": "VfL Wolfsburg — SV Werder Bremen"
+            }
+          ],
+          "new_in_top": [],
+          "passed": true
+        },
+        {
+          "label": "Профиль с ограничением",
+          "at": "2026-03-20T16:40:00+00:00",
+          "user_id": "C-003",
+          "expected": false,
+          "in_candidates": false,
+          "rank": null,
+          "candidate_count": 46,
+          "version_received_at": "2026-03-18T00:00:00+00:00",
+          "starts_at": "2026-03-21T00:00:00+00:00",
+          "status": "scheduled",
+          "available_in_version": true,
+          "reason": "Смоделированное ограничение для клиента",
+          "top": [
+            {
+              "event_id": "openliga-77491",
+              "title": "FC Bayern München — 1. FC Union Berlin"
+            },
+            {
+              "event_id": "openliga-77494",
+              "title": "RB Leipzig — TSG Hoffenheim"
+            },
+            {
+              "event_id": "nhl-2025021097",
+              "title": "Calgary Flames — Florida Panthers"
+            },
+            {
+              "event_id": "openliga-77495",
+              "title": "VfL Wolfsburg — SV Werder Bremen"
+            },
+            {
+              "event_id": "openliga-77492",
+              "title": "Borussia Dortmund — Hamburger SV"
+            }
+          ],
+          "new_in_top": [
+            "Borussia Dortmund — Hamburger SV"
+          ],
+          "passed": true
+        },
+        {
+          "label": "Контрольный профиль",
+          "at": "2026-03-20T16:40:00+00:00",
+          "user_id": "C-001",
+          "expected": true,
+          "in_candidates": true,
+          "rank": 1,
+          "candidate_count": 47,
+          "version_received_at": "2026-03-18T00:00:00+00:00",
+          "starts_at": "2026-03-21T00:00:00+00:00",
+          "status": "scheduled",
+          "available_in_version": true,
+          "reason": "Доступен",
+          "top": [
+            {
+              "event_id": "nba-401810873",
+              "title": "Houston Rockets — Atlanta Hawks"
+            },
+            {
+              "event_id": "openliga-77491",
+              "title": "FC Bayern München — 1. FC Union Berlin"
+            },
+            {
+              "event_id": "openliga-77494",
+              "title": "RB Leipzig — TSG Hoffenheim"
+            },
+            {
+              "event_id": "nhl-2025021097",
+              "title": "Calgary Flames — Florida Panthers"
+            },
+            {
+              "event_id": "openliga-77495",
+              "title": "VfL Wolfsburg — SV Werder Bremen"
+            }
+          ],
+          "new_in_top": [
+            "Houston Rockets — Atlanta Hawks"
+          ],
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

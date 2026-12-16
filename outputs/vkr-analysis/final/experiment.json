@@ -1,0 +1,4501 @@
+{
+  "context": {
+    "validation_grid": [
+      {
+        "scale": 4.0,
+        "queries": 23,
+        "hit_rate_at_5": 0.391304347826087,
+        "mrr_at_5": 0.17173913043478262
+      },
+      {
+        "scale": 2.0,
+        "queries": 23,
+        "hit_rate_at_5": 0.34782608695652173,
+        "mrr_at_5": 0.1282608695652174
+      },
+      {
+        "scale": 1.0,
+        "queries": 23,
+        "hit_rate_at_5": 0.34782608695652173,
+        "mrr_at_5": 0.1282608695652174
+      },
+      {
+        "scale": 0.25,
+        "queries": 23,
+        "hit_rate_at_5": 0.34782608695652173,
+        "mrr_at_5": 0.1956521739130435
+      }
+    ],
+    "scale": 4.0,
+    "metrics": {
+      "history": {
+        "queries": 15,
+        "hit_rate_at_5": 0.26666666666666666,
+        "mrr_at_5": 0.07333333333333333
+      },
+      "fixed": {
+        "queries": 15,
+        "hit_rate_at_5": 0.4666666666666667,
+        "mrr_at_5": 0.19
+      },
+      "adaptive": {
+        "queries": 15,
+        "hit_rate_at_5": 0.26666666666666666,
+        "mrr_at_5": 0.07333333333333333
+      }
+    },
+    "adaptive_vs_fixed": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": -0.2,
+      "mrr_difference": -0.11666666666666667,
+      "hit_rate_ci95": [
+        -0.4,
+        0.0
+      ],
+      "mrr_ci95": [
+        -0.3,
+        0.0
+      ]
+    },
+    "adaptive_vs_history": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": 0.0,
+      "mrr_difference": 0.0,
+      "hit_rate_ci95": [
+        0.0,
+        0.0
+      ],
+      "mrr_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "by_signal": {
+      "absent": {
+        "history": {
+          "queries": 1,
+          "hit_rate_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "fixed": {
+          "queries": 1,
+          "hit_rate_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "adaptive": {
+          "queries": 1,
+          "hit_rate_at_5": 0.0,
+          "mrr_at_5": 0.0
+        }
+      },
+      "present": {
+        "history": {
+          "queries": 14,
+          "hit_rate_at_5": 0.2857142857142857,
+          "mrr_at_5": 0.07857142857142857
+        },
+        "fixed": {
+          "queries": 14,
+          "hit_rate_at_5": 0.5,
+          "mrr_at_5": 0.20357142857142857
+        },
+        "adaptive": {
+          "queries": 14,
+          "hit_rate_at_5": 0.2857142857142857,
+          "mrr_at_5": 0.07857142857142857
+        }
+      }
+    },
+    "example": {
+      "request": "R-22-2-2",
+      "target": "nba-401810887",
+      "evidence": 0.8312378961427878,
+      "cards": [
+        {
+          "event": "nba-401810887",
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "history_rank": 5,
+          "fixed_rank": 1,
+          "adaptive_rank": 5,
+          "long": 0.2220355226026427,
+          "short": 1.0,
+          "calendar": 0.005572755417956656
+        },
+        {
+          "event": "nba-401810888",
+          "title": "Sacramento Kings — Brooklyn Nets",
+          "history_rank": 6,
+          "fixed_rank": 2,
+          "adaptive_rank": 6,
+          "long": 0.2220355226026427,
+          "short": 1.0,
+          "calendar": 0.004699738903394255
+        },
+        {
+          "event": "nba-401810889",
+          "title": "New York Knicks — Washington Wizards",
+          "history_rank": 7,
+          "fixed_rank": 3,
+          "adaptive_rank": 7,
+          "long": 0.2220355226026427,
+          "short": 1.0,
+          "calendar": 0.0038054968287526423
+        },
+        {
+          "event": "nba-401810890",
+          "title": "Boston Celtics — Minnesota Timberwolves",
+          "history_rank": 8,
+          "fixed_rank": 4,
+          "adaptive_rank": 8,
+          "long": 0.2220355226026427,
+          "short": 1.0,
+          "calendar": 0.0035785288270377734
+        },
+        {
+          "event": "nba-401810891",
+          "title": "Phoenix Suns — Toronto Raptors",
+          "history_rank": 9,
+          "fixed_rank": 5,
+          "adaptive_rank": 9,
+          "long": 0.2220355226026427,
+          "short": 1.0,
+          "calendar": 0.003197158081705151
+        },
+        {
+          "event": "openliga-77496",
+          "title": "FC Augsburg — VfB Stuttgart",
+          "history_rank": 1,
+          "fixed_rank": 6,
+          "adaptive_rank": 1,
+          "long": 0.40959068537733356,
+          "short": 0.0,
+          "calendar": 0.010404624277456647
+        },
+        {
+          "event": "nhl-2025021113",
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "history_rank": 2,
+          "fixed_rank": 7,
+          "adaptive_rank": 2,
+          "long": 0.3683737920200237,
+          "short": 0.0,
+          "calendar": 0.008866995073891626
+        },
+        {
+          "event": "nhl-2025021114",
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "history_rank": 3,
+          "fixed_rank": 8,
+          "adaptive_rank": 3,
+          "long": 0.3683737920200237,
+          "short": 0.0,
+          "calendar": 0.0040632054176072225
+        },
+        {
+          "event": "nhl-2025021116",
+          "title": "Calgary Flames — Tampa Bay Lightning",
+          "history_rank": 4,
+          "fixed_rank": 9,
+          "adaptive_rank": 4,
+          "long": 0.3683737920200237,
+          "short": 0.0,
+          "calendar": 0.0035785288270377734
+        }
+      ]
+    }
+  },
+  "weekly": [
+    {
+      "scenario": "no-context",
+      "windows": 9,
+      "hit": {
+        "history": 0.30550925745990604,
+        "fixed": 0.23983745346313035,
+        "adaptive": 0.2952393508899259
+      },
+      "mrr": {
+        "history": 0.13667930253231858,
+        "fixed": 0.10928542655377277,
+        "adaptive": 0.13794816715671696
+      },
+      "adaptive_vs_fixed": 0.05540189742679558,
+      "delta_min": 0.020202020202020204,
+      "delta_max": 0.10784313725490197,
+      "positive": 9,
+      "negative": 0
+    },
+    {
+      "scenario": "weak-context",
+      "windows": 9,
+      "hit": {
+        "history": 0.2754563001558809,
+        "fixed": 0.3369194386824262,
+        "adaptive": 0.313281700758974
+      },
+      "mrr": {
+        "history": 0.1212727205104919,
+        "fixed": 0.15542894282699346,
+        "adaptive": 0.14398400392645186
+      },
+      "adaptive_vs_fixed": -0.02363773792345221,
+      "delta_min": -0.09090909090909091,
+      "delta_max": 0.0,
+      "positive": 0,
+      "negative": 4
+    },
+    {
+      "scenario": "context",
+      "windows": 9,
+      "hit": {
+        "history": 0.2667995788081426,
+        "fixed": 0.44178369610110135,
+        "adaptive": 0.44178369610110135
+      },
+      "mrr": {
+        "history": 0.12187482576698554,
+        "fixed": 0.21066286499108977,
+        "adaptive": 0.21066286499108977
+      },
+      "adaptive_vs_fixed": 0.0,
+      "delta_min": 0.0,
+      "delta_max": 0.0,
+      "positive": 0,
+      "negative": 0
+    }
+  ],
+  "windows": [
+    {
+      "seed": 7,
+      "scenario": "no-context",
+      "week": 1,
+      "start": "2026-10-04T00:00:00+00:00",
+      "end": "2026-10-11T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.36065573770491804,
+          "mrr_at_5": 0.14726775956284152
+        },
+        {
+          "scale": 2.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.36065573770491804,
+          "mrr_at_5": 0.14726775956284152
+        },
+        {
+          "scale": 1.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.38524590163934425,
+          "mrr_at_5": 0.16598360655737704
+        },
+        {
+          "scale": 0.25,
+          "queries": 122,
+          "hit_rate_at_5": 0.2786885245901639,
+          "mrr_at_5": 0.11898907103825136
+        }
+      ],
+      "scale": 1.0,
+      "metrics": {
+        "history": {
+          "queries": 98,
+          "hit_rate_at_5": 0.25510204081632654,
+          "mrr_at_5": 0.09693877551020408
+        },
+        "fixed": {
+          "queries": 98,
+          "hit_rate_at_5": 0.21428571428571427,
+          "mrr_at_5": 0.08418367346938775
+        },
+        "adaptive": {
+          "queries": 98,
+          "hit_rate_at_5": 0.24489795918367346,
+          "mrr_at_5": 0.09387755102040816
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": 0.030612244897959183,
+        "mrr_difference": 0.009693877551020408,
+        "hit_rate_ci95": [
+          -0.010526315789473684,
+          0.06862745098039216
+        ],
+        "mrr_ci95": [
+          -0.0026048519736842106,
+          0.021153846153846155
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": -0.01020408163265306,
+        "mrr_difference": -0.003061224489795918,
+        "hit_rate_ci95": [
+          -0.04081632653061224,
+          0.021288159111933394
+        ],
+        "mrr_ci95": [
+          -0.019801980198019802,
+          0.014896276595744681
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 18,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.13148148148148148
+          },
+          "fixed": {
+            "queries": 18,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.13148148148148148
+          },
+          "adaptive": {
+            "queries": 18,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.13148148148148148
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 80,
+            "hit_rate_at_5": 0.2375,
+            "mrr_at_5": 0.08916666666666667
+          },
+          "fixed": {
+            "queries": 80,
+            "hit_rate_at_5": 0.1875,
+            "mrr_at_5": 0.07354166666666667
+          },
+          "adaptive": {
+            "queries": 80,
+            "hit_rate_at_5": 0.225,
+            "mrr_at_5": 0.08541666666666667
+          }
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "scenario": "no-context",
+      "week": 2,
+      "start": "2026-10-11T00:00:00+00:00",
+      "end": "2026-10-18T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 123,
+          "hit_rate_at_5": 0.2682926829268293,
+          "mrr_at_5": 0.10555555555555556
+        },
+        {
+          "scale": 2.0,
+          "queries": 123,
+          "hit_rate_at_5": 0.2682926829268293,
+          "mrr_at_5": 0.10555555555555556
+        },
+        {
+          "scale": 1.0,
+          "queries": 123,
+          "hit_rate_at_5": 0.2764227642276423,
+          "mrr_at_5": 0.1075880758807588
+        },
+        {
+          "scale": 0.25,
+          "queries": 123,
+          "hit_rate_at_5": 0.25203252032520324,
+          "mrr_at_5": 0.0951219512195122
+        }
+      ],
+      "scale": 1.0,
+      "metrics": {
+        "history": {
+          "queries": 101,
+          "hit_rate_at_5": 0.31683168316831684,
+          "mrr_at_5": 0.1617161716171617
+        },
+        "fixed": {
+          "queries": 101,
+          "hit_rate_at_5": 0.27722772277227725,
+          "mrr_at_5": 0.11122112211221122
+        },
+        "adaptive": {
+          "queries": 101,
+          "hit_rate_at_5": 0.3069306930693069,
+          "mrr_at_5": 0.15841584158415842
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0297029702970297,
+        "mrr_difference": 0.04719471947194719,
+        "hit_rate_ci95": [
+          -0.02,
+          0.07142857142857142
+        ],
+        "mrr_ci95": [
+          0.0016471761972115585,
+          0.09905976384264399
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": -0.009900990099009901,
+        "mrr_difference": -0.003300330033003301,
+        "hit_rate_ci95": [
+          -0.07216494845360824,
+          0.05050505050505051
+        ],
+        "mrr_ci95": [
+          -0.023471878650450077,
+          0.016330050505050507
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 18,
+            "hit_rate_at_5": 0.4444444444444444,
+            "mrr_at_5": 0.2537037037037037
+          },
+          "fixed": {
+            "queries": 18,
+            "hit_rate_at_5": 0.4444444444444444,
+            "mrr_at_5": 0.2537037037037037
+          },
+          "adaptive": {
+            "queries": 18,
+            "hit_rate_at_5": 0.4444444444444444,
+            "mrr_at_5": 0.2537037037037037
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 83,
+            "hit_rate_at_5": 0.2891566265060241,
+            "mrr_at_5": 0.14176706827309238
+          },
+          "fixed": {
+            "queries": 83,
+            "hit_rate_at_5": 0.24096385542168675,
+            "mrr_at_5": 0.08032128514056225
+          },
+          "adaptive": {
+            "queries": 83,
+            "hit_rate_at_5": 0.27710843373493976,
+            "mrr_at_5": 0.13775100401606424
+          }
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "scenario": "no-context",
+      "week": 3,
+      "start": "2026-10-18T00:00:00+00:00",
+      "end": "2026-10-25T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 124,
+          "hit_rate_at_5": 0.3387096774193548,
+          "mrr_at_5": 0.16115591397849463
+        },
+        {
+          "scale": 2.0,
+          "queries": 124,
+          "hit_rate_at_5": 0.3387096774193548,
+          "mrr_at_5": 0.16115591397849463
+        },
+        {
+          "scale": 1.0,
+          "queries": 124,
+          "hit_rate_at_5": 0.3629032258064516,
+          "mrr_at_5": 0.1743279569892473
+        },
+        {
+          "scale": 0.25,
+          "queries": 124,
+          "hit_rate_at_5": 0.28225806451612906,
+          "mrr_at_5": 0.11814516129032258
+        }
+      ],
+      "scale": 1.0,
+      "metrics": {
+        "history": {
+          "queries": 99,
+          "hit_rate_at_5": 0.31313131313131315,
+          "mrr_at_5": 0.11616161616161616
+        },
+        "fixed": {
+          "queries": 99,
+          "hit_rate_at_5": 0.24242424242424243,
+          "mrr_at_5": 0.082996632996633
+        },
+        "adaptive": {
+          "queries": 99,
+          "hit_rate_at_5": 0.26262626262626265,
+          "mrr_at_5": 0.09983164983164983
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": 0.020202020202020204,
+        "mrr_difference": 0.016835016835016835,
+        "hit_rate_ci95": [
+          0.0,
+          0.0476304945054945
+        ],
+        "mrr_ci95": [
+          0.0014173669467787118,
+          0.03711340206185568
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": -0.050505050505050504,
+        "mrr_difference": -0.01632996632996633,
+        "hit_rate_ci95": [
+          -0.09711117456691415,
+          -0.009375
+        ],
+        "mrr_ci95": [
+          -0.028597067162856638,
+          -0.0025359574000878354
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.0975
+          },
+          "fixed": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.0975
+          },
+          "adaptive": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.0975
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 79,
+            "hit_rate_at_5": 0.31645569620253167,
+            "mrr_at_5": 0.1208860759493671
+          },
+          "fixed": {
+            "queries": 79,
+            "hit_rate_at_5": 0.22784810126582278,
+            "mrr_at_5": 0.07932489451476793
+          },
+          "adaptive": {
+            "queries": 79,
+            "hit_rate_at_5": 0.25316455696202533,
+            "mrr_at_5": 0.10042194092827005
+          }
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "scenario": "weak-context",
+      "week": 1,
+      "start": "2026-10-04T00:00:00+00:00",
+      "end": "2026-10-11T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.32786885245901637,
+          "mrr_at_5": 0.13688524590163934
+        },
+        {
+          "scale": 2.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.32786885245901637,
+          "mrr_at_5": 0.13688524590163934
+        },
+        {
+          "scale": 1.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.3442622950819672,
+          "mrr_at_5": 0.15806010928961747
+        },
+        {
+          "scale": 0.25,
+          "queries": 122,
+          "hit_rate_at_5": 0.3114754098360656,
+          "mrr_at_5": 0.14781420765027323
+        }
+      ],
+      "scale": 1.0,
+      "metrics": {
+        "history": {
+          "queries": 98,
+          "hit_rate_at_5": 0.23469387755102042,
+          "mrr_at_5": 0.09659863945578231
+        },
+        "fixed": {
+          "queries": 98,
+          "hit_rate_at_5": 0.29591836734693877,
+          "mrr_at_5": 0.13435374149659865
+        },
+        "adaptive": {
+          "queries": 98,
+          "hit_rate_at_5": 0.25510204081632654,
+          "mrr_at_5": 0.1130952380952381
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": -0.04081632653061224,
+        "mrr_difference": -0.02125850340136054,
+        "hit_rate_ci95": [
+          -0.10002525252525254,
+          0.010529115341545353
+        ],
+        "mrr_ci95": [
+          -0.05807560137457044,
+          0.013087042349094724
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": 0.02040816326530612,
+        "mrr_difference": 0.01649659863945578,
+        "hit_rate_ci95": [
+          -0.04211646136618141,
+          0.09278350515463918
+        ],
+        "mrr_ci95": [
+          -0.008241899852724596,
+          0.043857284924487594
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 18,
+            "hit_rate_at_5": 0.2222222222222222,
+            "mrr_at_5": 0.07407407407407407
+          },
+          "fixed": {
+            "queries": 18,
+            "hit_rate_at_5": 0.2222222222222222,
+            "mrr_at_5": 0.07407407407407407
+          },
+          "adaptive": {
+            "queries": 18,
+            "hit_rate_at_5": 0.2222222222222222,
+            "mrr_at_5": 0.07407407407407407
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 80,
+            "hit_rate_at_5": 0.2375,
+            "mrr_at_5": 0.10166666666666667
+          },
+          "fixed": {
+            "queries": 80,
+            "hit_rate_at_5": 0.3125,
+            "mrr_at_5": 0.14791666666666667
+          },
+          "adaptive": {
+            "queries": 80,
+            "hit_rate_at_5": 0.2625,
+            "mrr_at_5": 0.121875
+          }
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "scenario": "weak-context",
+      "week": 2,
+      "start": "2026-10-11T00:00:00+00:00",
+      "end": "2026-10-18T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 123,
+          "hit_rate_at_5": 0.2601626016260163,
+          "mrr_at_5": 0.11097560975609756
+        },
+        {
+          "scale": 2.0,
+          "queries": 123,
+          "hit_rate_at_5": 0.2601626016260163,
+          "mrr_at_5": 0.11097560975609756
+        },
+        {
+          "scale": 1.0,
+          "queries": 123,
+          "hit_rate_at_5": 0.3008130081300813,
+          "mrr_at_5": 0.12967479674796747
+        },
+        {
+          "scale": 0.25,
+          "queries": 123,
+          "hit_rate_at_5": 0.34146341463414637,
+          "mrr_at_5": 0.14688346883468834
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 101,
+          "hit_rate_at_5": 0.3465346534653465,
+          "mrr_at_5": 0.16534653465346535
+        },
+        "fixed": {
+          "queries": 101,
+          "hit_rate_at_5": 0.37623762376237624,
+          "mrr_at_5": 0.13927392739273928
+        },
+        "adaptive": {
+          "queries": 101,
+          "hit_rate_at_5": 0.37623762376237624,
+          "mrr_at_5": 0.13927392739273928
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0297029702970297,
+        "mrr_difference": -0.026072607260726074,
+        "hit_rate_ci95": [
+          -0.04807692307692308,
+          0.11000000000000001
+        ],
+        "mrr_ci95": [
+          -0.06393304053012791,
+          0.008847648514851486
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 18,
+            "hit_rate_at_5": 0.4444444444444444,
+            "mrr_at_5": 0.2537037037037037
+          },
+          "fixed": {
+            "queries": 18,
+            "hit_rate_at_5": 0.4444444444444444,
+            "mrr_at_5": 0.2537037037037037
+          },
+          "adaptive": {
+            "queries": 18,
+            "hit_rate_at_5": 0.4444444444444444,
+            "mrr_at_5": 0.2537037037037037
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 83,
+            "hit_rate_at_5": 0.3253012048192771,
+            "mrr_at_5": 0.1461847389558233
+          },
+          "fixed": {
+            "queries": 83,
+            "hit_rate_at_5": 0.3614457831325301,
+            "mrr_at_5": 0.1144578313253012
+          },
+          "adaptive": {
+            "queries": 83,
+            "hit_rate_at_5": 0.3614457831325301,
+            "mrr_at_5": 0.1144578313253012
+          }
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "scenario": "weak-context",
+      "week": 3,
+      "start": "2026-10-18T00:00:00+00:00",
+      "end": "2026-10-25T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 124,
+          "hit_rate_at_5": 0.3629032258064516,
+          "mrr_at_5": 0.17043010752688173
+        },
+        {
+          "scale": 2.0,
+          "queries": 124,
+          "hit_rate_at_5": 0.3629032258064516,
+          "mrr_at_5": 0.17043010752688173
+        },
+        {
+          "scale": 1.0,
+          "queries": 124,
+          "hit_rate_at_5": 0.41935483870967744,
+          "mrr_at_5": 0.19368279569892474
+        },
+        {
+          "scale": 0.25,
+          "queries": 124,
+          "hit_rate_at_5": 0.3951612903225806,
+          "mrr_at_5": 0.15833333333333333
+        }
+      ],
+      "scale": 1.0,
+      "metrics": {
+        "history": {
+          "queries": 99,
+          "hit_rate_at_5": 0.32323232323232326,
+          "mrr_at_5": 0.10942760942760943
+        },
+        "fixed": {
+          "queries": 99,
+          "hit_rate_at_5": 0.37373737373737376,
+          "mrr_at_5": 0.11734006734006734
+        },
+        "adaptive": {
+          "queries": 99,
+          "hit_rate_at_5": 0.2828282828282828,
+          "mrr_at_5": 0.09562289562289562
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": -0.09090909090909091,
+        "mrr_difference": -0.021717171717171715,
+        "hit_rate_ci95": [
+          -0.15536256067961163,
+          -0.03332417582417583
+        ],
+        "mrr_ci95": [
+          -0.05211331119059785,
+          0.00878459034183397
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": -0.04040404040404041,
+        "mrr_difference": -0.013804713804713806,
+        "hit_rate_ci95": [
+          -0.08653846153846154,
+          0.01064115762983299
+        ],
+        "mrr_ci95": [
+          -0.02756944444444444,
+          0.001050347222222222
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.0975
+          },
+          "fixed": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.0975
+          },
+          "adaptive": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.0975
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 79,
+            "hit_rate_at_5": 0.3291139240506329,
+            "mrr_at_5": 0.11244725738396624
+          },
+          "fixed": {
+            "queries": 79,
+            "hit_rate_at_5": 0.3924050632911392,
+            "mrr_at_5": 0.12236286919831224
+          },
+          "adaptive": {
+            "queries": 79,
+            "hit_rate_at_5": 0.27848101265822783,
+            "mrr_at_5": 0.09514767932489451
+          }
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "scenario": "context",
+      "week": 1,
+      "start": "2026-10-04T00:00:00+00:00",
+      "end": "2026-10-11T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.23770491803278687,
+          "mrr_at_5": 0.09494535519125682
+        },
+        {
+          "scale": 2.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.23770491803278687,
+          "mrr_at_5": 0.09494535519125682
+        },
+        {
+          "scale": 1.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.2786885245901639,
+          "mrr_at_5": 0.13183060109289618
+        },
+        {
+          "scale": 0.25,
+          "queries": 122,
+          "hit_rate_at_5": 0.45081967213114754,
+          "mrr_at_5": 0.20683060109289617
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 98,
+          "hit_rate_at_5": 0.23469387755102042,
+          "mrr_at_5": 0.11581632653061225
+        },
+        "fixed": {
+          "queries": 98,
+          "hit_rate_at_5": 0.3673469387755102,
+          "mrr_at_5": 0.21275510204081632
+        },
+        "adaptive": {
+          "queries": 98,
+          "hit_rate_at_5": 0.3673469387755102,
+          "mrr_at_5": 0.21275510204081632
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": 0.1326530612244898,
+        "mrr_difference": 0.09693877551020408,
+        "hit_rate_ci95": [
+          0.021270996640537512,
+          0.24212739793408758
+        ],
+        "mrr_ci95": [
+          0.049655991109315005,
+          0.15
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 18,
+            "hit_rate_at_5": 0.16666666666666666,
+            "mrr_at_5": 0.07407407407407407
+          },
+          "fixed": {
+            "queries": 18,
+            "hit_rate_at_5": 0.16666666666666666,
+            "mrr_at_5": 0.07407407407407407
+          },
+          "adaptive": {
+            "queries": 18,
+            "hit_rate_at_5": 0.16666666666666666,
+            "mrr_at_5": 0.07407407407407407
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 80,
+            "hit_rate_at_5": 0.25,
+            "mrr_at_5": 0.12520833333333334
+          },
+          "fixed": {
+            "queries": 80,
+            "hit_rate_at_5": 0.4125,
+            "mrr_at_5": 0.24395833333333333
+          },
+          "adaptive": {
+            "queries": 80,
+            "hit_rate_at_5": 0.4125,
+            "mrr_at_5": 0.24395833333333333
+          }
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "scenario": "context",
+      "week": 2,
+      "start": "2026-10-11T00:00:00+00:00",
+      "end": "2026-10-18T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 123,
+          "hit_rate_at_5": 0.2601626016260163,
+          "mrr_at_5": 0.12628726287262873
+        },
+        {
+          "scale": 2.0,
+          "queries": 123,
+          "hit_rate_at_5": 0.2601626016260163,
+          "mrr_at_5": 0.12628726287262873
+        },
+        {
+          "scale": 1.0,
+          "queries": 123,
+          "hit_rate_at_5": 0.3008130081300813,
+          "mrr_at_5": 0.1429539295392954
+        },
+        {
+          "scale": 0.25,
+          "queries": 123,
+          "hit_rate_at_5": 0.42276422764227645,
+          "mrr_at_5": 0.2222222222222222
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 101,
+          "hit_rate_at_5": 0.27722772277227725,
+          "mrr_at_5": 0.14372937293729374
+        },
+        "fixed": {
+          "queries": 101,
+          "hit_rate_at_5": 0.42574257425742573,
+          "mrr_at_5": 0.183003300330033
+        },
+        "adaptive": {
+          "queries": 101,
+          "hit_rate_at_5": 0.42574257425742573,
+          "mrr_at_5": 0.183003300330033
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.1485148514851485,
+        "mrr_difference": 0.03927392739273927,
+        "hit_rate_ci95": [
+          0.04836102492243019,
+          0.2500631313131313
+        ],
+        "mrr_ci95": [
+          -0.03097643097643097,
+          0.131657905586477
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 18,
+            "hit_rate_at_5": 0.4444444444444444,
+            "mrr_at_5": 0.2490740740740741
+          },
+          "fixed": {
+            "queries": 18,
+            "hit_rate_at_5": 0.4444444444444444,
+            "mrr_at_5": 0.2490740740740741
+          },
+          "adaptive": {
+            "queries": 18,
+            "hit_rate_at_5": 0.4444444444444444,
+            "mrr_at_5": 0.2490740740740741
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 83,
+            "hit_rate_at_5": 0.24096385542168675,
+            "mrr_at_5": 0.12088353413654618
+          },
+          "fixed": {
+            "queries": 83,
+            "hit_rate_at_5": 0.42168674698795183,
+            "mrr_at_5": 0.1686746987951807
+          },
+          "adaptive": {
+            "queries": 83,
+            "hit_rate_at_5": 0.42168674698795183,
+            "mrr_at_5": 0.1686746987951807
+          }
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "scenario": "context",
+      "week": 3,
+      "start": "2026-10-18T00:00:00+00:00",
+      "end": "2026-10-25T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 124,
+          "hit_rate_at_5": 0.3225806451612903,
+          "mrr_at_5": 0.15336021505376343
+        },
+        {
+          "scale": 2.0,
+          "queries": 124,
+          "hit_rate_at_5": 0.3225806451612903,
+          "mrr_at_5": 0.15336021505376343
+        },
+        {
+          "scale": 1.0,
+          "queries": 124,
+          "hit_rate_at_5": 0.4032258064516129,
+          "mrr_at_5": 0.1842741935483871
+        },
+        {
+          "scale": 0.25,
+          "queries": 124,
+          "hit_rate_at_5": 0.46774193548387094,
+          "mrr_at_5": 0.2043010752688172
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 99,
+          "hit_rate_at_5": 0.30303030303030304,
+          "mrr_at_5": 0.10488215488215488
+        },
+        "fixed": {
+          "queries": 99,
+          "hit_rate_at_5": 0.5050505050505051,
+          "mrr_at_5": 0.16632996632996633
+        },
+        "adaptive": {
+          "queries": 99,
+          "hit_rate_at_5": 0.5050505050505051,
+          "mrr_at_5": 0.16632996632996633
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": 0.20202020202020202,
+        "mrr_difference": 0.061447811447811446,
+        "hit_rate_ci95": [
+          0.09900990099009901,
+          0.32323975044563286
+        ],
+        "mrr_ci95": [
+          0.008246437017674881,
+          0.12434640522875814
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.0975
+          },
+          "fixed": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.0975
+          },
+          "adaptive": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.0975
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 79,
+            "hit_rate_at_5": 0.3037974683544304,
+            "mrr_at_5": 0.10675105485232067
+          },
+          "fixed": {
+            "queries": 79,
+            "hit_rate_at_5": 0.5569620253164557,
+            "mrr_at_5": 0.18375527426160337
+          },
+          "adaptive": {
+            "queries": 79,
+            "hit_rate_at_5": 0.5569620253164557,
+            "mrr_at_5": 0.18375527426160337
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "scenario": "no-context",
+      "week": 1,
+      "start": "2026-10-04T00:00:00+00:00",
+      "end": "2026-10-11T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.3360655737704918,
+          "mrr_at_5": 0.15737704918032785
+        },
+        {
+          "scale": 2.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.3360655737704918,
+          "mrr_at_5": 0.15737704918032785
+        },
+        {
+          "scale": 1.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.3442622950819672,
+          "mrr_at_5": 0.16939890710382513
+        },
+        {
+          "scale": 0.25,
+          "queries": 122,
+          "hit_rate_at_5": 0.2540983606557377,
+          "mrr_at_5": 0.0930327868852459
+        }
+      ],
+      "scale": 1.0,
+      "metrics": {
+        "history": {
+          "queries": 101,
+          "hit_rate_at_5": 0.32673267326732675,
+          "mrr_at_5": 0.16204620462046204
+        },
+        "fixed": {
+          "queries": 101,
+          "hit_rate_at_5": 0.25742574257425743,
+          "mrr_at_5": 0.1301980198019802
+        },
+        "adaptive": {
+          "queries": 101,
+          "hit_rate_at_5": 0.3465346534653465,
+          "mrr_at_5": 0.17475247524752474
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0891089108910891,
+        "mrr_difference": 0.04455445544554455,
+        "hit_rate_ci95": [
+          0.04040404040404041,
+          0.13592233009708737
+        ],
+        "mrr_ci95": [
+          0.027498526936026935,
+          0.06411407766990292
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.019801980198019802,
+        "mrr_difference": 0.012706270627062704,
+        "hit_rate_ci95": [
+          -0.057720588235294114,
+          0.10002525252525254
+        ],
+        "mrr_ci95": [
+          -0.01733854817520587,
+          0.046642171717171714
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 17,
+            "hit_rate_at_5": 0.23529411764705882,
+            "mrr_at_5": 0.13725490196078433
+          },
+          "fixed": {
+            "queries": 17,
+            "hit_rate_at_5": 0.23529411764705882,
+            "mrr_at_5": 0.13725490196078433
+          },
+          "adaptive": {
+            "queries": 17,
+            "hit_rate_at_5": 0.23529411764705882,
+            "mrr_at_5": 0.13725490196078433
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 84,
+            "hit_rate_at_5": 0.34523809523809523,
+            "mrr_at_5": 0.16706349206349205
+          },
+          "fixed": {
+            "queries": 84,
+            "hit_rate_at_5": 0.2619047619047619,
+            "mrr_at_5": 0.12876984126984126
+          },
+          "adaptive": {
+            "queries": 84,
+            "hit_rate_at_5": 0.36904761904761907,
+            "mrr_at_5": 0.18234126984126983
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "scenario": "no-context",
+      "week": 2,
+      "start": "2026-10-11T00:00:00+00:00",
+      "end": "2026-10-18T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.368,
+          "mrr_at_5": 0.17306666666666667
+        },
+        {
+          "scale": 2.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.368,
+          "mrr_at_5": 0.17306666666666667
+        },
+        {
+          "scale": 1.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.36,
+          "mrr_at_5": 0.1704
+        },
+        {
+          "scale": 0.25,
+          "queries": 125,
+          "hit_rate_at_5": 0.256,
+          "mrr_at_5": 0.12346666666666667
+        }
+      ],
+      "scale": 4.0,
+      "metrics": {
+        "history": {
+          "queries": 102,
+          "hit_rate_at_5": 0.3431372549019608,
+          "mrr_at_5": 0.17990196078431372
+        },
+        "fixed": {
+          "queries": 102,
+          "hit_rate_at_5": 0.2647058823529412,
+          "mrr_at_5": 0.16519607843137254
+        },
+        "adaptive": {
+          "queries": 102,
+          "hit_rate_at_5": 0.37254901960784315,
+          "mrr_at_5": 0.209640522875817
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 102,
+        "hit_rate_difference": 0.10784313725490197,
+        "mrr_difference": 0.044444444444444446,
+        "hit_rate_ci95": [
+          0.05049242424242424,
+          0.1747697928135322
+        ],
+        "mrr_ci95": [
+          0.023449537037037036,
+          0.06631622807017543
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 102,
+        "hit_rate_difference": 0.029411764705882353,
+        "mrr_difference": 0.029738562091503266,
+        "hit_rate_ci95": [
+          0.0,
+          0.06862745098039216
+        ],
+        "mrr_ci95": [
+          0.007894736842105263,
+          0.05063492063492063
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 19,
+            "hit_rate_at_5": 0.21052631578947367,
+            "mrr_at_5": 0.10964912280701754
+          },
+          "fixed": {
+            "queries": 19,
+            "hit_rate_at_5": 0.21052631578947367,
+            "mrr_at_5": 0.10964912280701754
+          },
+          "adaptive": {
+            "queries": 19,
+            "hit_rate_at_5": 0.21052631578947367,
+            "mrr_at_5": 0.10964912280701754
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 83,
+            "hit_rate_at_5": 0.37349397590361444,
+            "mrr_at_5": 0.19598393574297188
+          },
+          "fixed": {
+            "queries": 83,
+            "hit_rate_at_5": 0.27710843373493976,
+            "mrr_at_5": 0.17791164658634537
+          },
+          "adaptive": {
+            "queries": 83,
+            "hit_rate_at_5": 0.40963855421686746,
+            "mrr_at_5": 0.2325301204819277
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "scenario": "no-context",
+      "week": 3,
+      "start": "2026-10-18T00:00:00+00:00",
+      "end": "2026-10-25T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 129,
+          "hit_rate_at_5": 0.37209302325581395,
+          "mrr_at_5": 0.2024547803617571
+        },
+        {
+          "scale": 2.0,
+          "queries": 129,
+          "hit_rate_at_5": 0.37209302325581395,
+          "mrr_at_5": 0.2024547803617571
+        },
+        {
+          "scale": 1.0,
+          "queries": 129,
+          "hit_rate_at_5": 0.37209302325581395,
+          "mrr_at_5": 0.2024547803617571
+        },
+        {
+          "scale": 0.25,
+          "queries": 129,
+          "hit_rate_at_5": 0.2558139534883721,
+          "mrr_at_5": 0.15671834625322997
+        }
+      ],
+      "scale": 4.0,
+      "metrics": {
+        "history": {
+          "queries": 97,
+          "hit_rate_at_5": 0.28865979381443296,
+          "mrr_at_5": 0.11116838487972508
+        },
+        "fixed": {
+          "queries": 97,
+          "hit_rate_at_5": 0.24742268041237114,
+          "mrr_at_5": 0.10893470790378007
+        },
+        "adaptive": {
+          "queries": 97,
+          "hit_rate_at_5": 0.26804123711340205,
+          "mrr_at_5": 0.10996563573883161
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 97,
+        "hit_rate_difference": 0.020618556701030927,
+        "mrr_difference": 0.0010309278350515451,
+        "hit_rate_ci95": [
+          -0.045022147796024196,
+          0.10416666666666667
+        ],
+        "mrr_ci95": [
+          -0.022112211221122113,
+          0.028658854166666657
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 97,
+        "hit_rate_difference": -0.020618556701030927,
+        "mrr_difference": -0.0012027491408934704,
+        "hit_rate_ci95": [
+          -0.05154639175257732,
+          0.0
+        ],
+        "mrr_ci95": [
+          -0.012248053860719544,
+          0.011062511075668972
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.15166666666666667
+          },
+          "fixed": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.15166666666666667
+          },
+          "adaptive": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.15166666666666667
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 77,
+            "hit_rate_at_5": 0.2857142857142857,
+            "mrr_at_5": 0.10064935064935064
+          },
+          "fixed": {
+            "queries": 77,
+            "hit_rate_at_5": 0.23376623376623376,
+            "mrr_at_5": 0.09783549783549783
+          },
+          "adaptive": {
+            "queries": 77,
+            "hit_rate_at_5": 0.2597402597402597,
+            "mrr_at_5": 0.09913419913419913
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "scenario": "weak-context",
+      "week": 1,
+      "start": "2026-10-04T00:00:00+00:00",
+      "end": "2026-10-11T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.319672131147541,
+          "mrr_at_5": 0.14262295081967213
+        },
+        {
+          "scale": 2.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.319672131147541,
+          "mrr_at_5": 0.14262295081967213
+        },
+        {
+          "scale": 1.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.3360655737704918,
+          "mrr_at_5": 0.15806010928961747
+        },
+        {
+          "scale": 0.25,
+          "queries": 122,
+          "hit_rate_at_5": 0.3442622950819672,
+          "mrr_at_5": 0.13183060109289618
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 101,
+          "hit_rate_at_5": 0.27722772277227725,
+          "mrr_at_5": 0.14059405940594058
+        },
+        "fixed": {
+          "queries": 101,
+          "hit_rate_at_5": 0.36633663366336633,
+          "mrr_at_5": 0.16617161716171616
+        },
+        "adaptive": {
+          "queries": 101,
+          "hit_rate_at_5": 0.36633663366336633,
+          "mrr_at_5": 0.16617161716171616
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0891089108910891,
+        "mrr_difference": 0.025577557755775575,
+        "hit_rate_ci95": [
+          -0.010101010101010102,
+          0.16162337662337664
+        ],
+        "mrr_ci95": [
+          -0.017864509665252243,
+          0.06917719072164948
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 17,
+            "hit_rate_at_5": 0.29411764705882354,
+            "mrr_at_5": 0.1568627450980392
+          },
+          "fixed": {
+            "queries": 17,
+            "hit_rate_at_5": 0.29411764705882354,
+            "mrr_at_5": 0.1568627450980392
+          },
+          "adaptive": {
+            "queries": 17,
+            "hit_rate_at_5": 0.29411764705882354,
+            "mrr_at_5": 0.1568627450980392
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 84,
+            "hit_rate_at_5": 0.27380952380952384,
+            "mrr_at_5": 0.1373015873015873
+          },
+          "fixed": {
+            "queries": 84,
+            "hit_rate_at_5": 0.38095238095238093,
+            "mrr_at_5": 0.16805555555555554
+          },
+          "adaptive": {
+            "queries": 84,
+            "hit_rate_at_5": 0.38095238095238093,
+            "mrr_at_5": 0.16805555555555554
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "scenario": "weak-context",
+      "week": 2,
+      "start": "2026-10-11T00:00:00+00:00",
+      "end": "2026-10-18T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.288,
+          "mrr_at_5": 0.14493333333333333
+        },
+        {
+          "scale": 2.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.288,
+          "mrr_at_5": 0.14493333333333333
+        },
+        {
+          "scale": 1.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.32,
+          "mrr_at_5": 0.16026666666666667
+        },
+        {
+          "scale": 0.25,
+          "queries": 125,
+          "hit_rate_at_5": 0.368,
+          "mrr_at_5": 0.16519999999999999
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 102,
+          "hit_rate_at_5": 0.29411764705882354,
+          "mrr_at_5": 0.14787581699346405
+        },
+        "fixed": {
+          "queries": 102,
+          "hit_rate_at_5": 0.3627450980392157,
+          "mrr_at_5": 0.209640522875817
+        },
+        "adaptive": {
+          "queries": 102,
+          "hit_rate_at_5": 0.3627450980392157,
+          "mrr_at_5": 0.209640522875817
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 102,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 102,
+        "hit_rate_difference": 0.06862745098039216,
+        "mrr_difference": 0.06176470588235294,
+        "hit_rate_ci95": [
+          -0.009806348281887011,
+          0.1568627450980392
+        ],
+        "mrr_ci95": [
+          0.003956766917293232,
+          0.11618612421383648
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 19,
+            "hit_rate_at_5": 0.21052631578947367,
+            "mrr_at_5": 0.10964912280701754
+          },
+          "fixed": {
+            "queries": 19,
+            "hit_rate_at_5": 0.21052631578947367,
+            "mrr_at_5": 0.10964912280701754
+          },
+          "adaptive": {
+            "queries": 19,
+            "hit_rate_at_5": 0.21052631578947367,
+            "mrr_at_5": 0.10964912280701754
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 83,
+            "hit_rate_at_5": 0.3132530120481928,
+            "mrr_at_5": 0.1566265060240964
+          },
+          "fixed": {
+            "queries": 83,
+            "hit_rate_at_5": 0.39759036144578314,
+            "mrr_at_5": 0.2325301204819277
+          },
+          "adaptive": {
+            "queries": 83,
+            "hit_rate_at_5": 0.39759036144578314,
+            "mrr_at_5": 0.2325301204819277
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "scenario": "weak-context",
+      "week": 3,
+      "start": "2026-10-18T00:00:00+00:00",
+      "end": "2026-10-25T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 129,
+          "hit_rate_at_5": 0.3333333333333333,
+          "mrr_at_5": 0.17984496124031008
+        },
+        {
+          "scale": 2.0,
+          "queries": 129,
+          "hit_rate_at_5": 0.3333333333333333,
+          "mrr_at_5": 0.17984496124031008
+        },
+        {
+          "scale": 1.0,
+          "queries": 129,
+          "hit_rate_at_5": 0.3488372093023256,
+          "mrr_at_5": 0.18436692506459948
+        },
+        {
+          "scale": 0.25,
+          "queries": 129,
+          "hit_rate_at_5": 0.3643410852713178,
+          "mrr_at_5": 0.20516795865633075
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 97,
+          "hit_rate_at_5": 0.26804123711340205,
+          "mrr_at_5": 0.10085910652920962
+        },
+        "fixed": {
+          "queries": 97,
+          "hit_rate_at_5": 0.32989690721649484,
+          "mrr_at_5": 0.14621993127147767
+        },
+        "adaptive": {
+          "queries": 97,
+          "hit_rate_at_5": 0.32989690721649484,
+          "mrr_at_5": 0.14621993127147767
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 97,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 97,
+        "hit_rate_difference": 0.061855670103092786,
+        "mrr_difference": 0.04536082474226805,
+        "hit_rate_ci95": [
+          -0.06122448979591836,
+          0.17525773195876287
+        ],
+        "mrr_ci95": [
+          -0.008419489007724299,
+          0.10003006872852231
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.15166666666666667
+          },
+          "fixed": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.15166666666666667
+          },
+          "adaptive": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.15166666666666667
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 77,
+            "hit_rate_at_5": 0.2597402597402597,
+            "mrr_at_5": 0.08766233766233766
+          },
+          "fixed": {
+            "queries": 77,
+            "hit_rate_at_5": 0.33766233766233766,
+            "mrr_at_5": 0.1448051948051948
+          },
+          "adaptive": {
+            "queries": 77,
+            "hit_rate_at_5": 0.33766233766233766,
+            "mrr_at_5": 0.1448051948051948
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "scenario": "context",
+      "week": 1,
+      "start": "2026-10-04T00:00:00+00:00",
+      "end": "2026-10-11T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.23770491803278687,
+          "mrr_at_5": 0.09603825136612022
+        },
+        {
+          "scale": 2.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.23770491803278687,
+          "mrr_at_5": 0.09603825136612022
+        },
+        {
+          "scale": 1.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.30327868852459017,
+          "mrr_at_5": 0.1360655737704918
+        },
+        {
+          "scale": 0.25,
+          "queries": 122,
+          "hit_rate_at_5": 0.3524590163934426,
+          "mrr_at_5": 0.15778688524590165
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 101,
+          "hit_rate_at_5": 0.2871287128712871,
+          "mrr_at_5": 0.1297029702970297
+        },
+        "fixed": {
+          "queries": 101,
+          "hit_rate_at_5": 0.5148514851485149,
+          "mrr_at_5": 0.24191419141914192
+        },
+        "adaptive": {
+          "queries": 101,
+          "hit_rate_at_5": 0.5148514851485149,
+          "mrr_at_5": 0.24191419141914192
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.22772277227722773,
+        "mrr_difference": 0.11221122112211222,
+        "hit_rate_ci95": [
+          0.1274200456881782,
+          0.32
+        ],
+        "mrr_ci95": [
+          0.0705358734402852,
+          0.15702301980198022
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 17,
+            "hit_rate_at_5": 0.23529411764705882,
+            "mrr_at_5": 0.12254901960784313
+          },
+          "fixed": {
+            "queries": 17,
+            "hit_rate_at_5": 0.23529411764705882,
+            "mrr_at_5": 0.12254901960784313
+          },
+          "adaptive": {
+            "queries": 17,
+            "hit_rate_at_5": 0.23529411764705882,
+            "mrr_at_5": 0.12254901960784313
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 84,
+            "hit_rate_at_5": 0.2976190476190476,
+            "mrr_at_5": 0.13115079365079366
+          },
+          "fixed": {
+            "queries": 84,
+            "hit_rate_at_5": 0.5714285714285714,
+            "mrr_at_5": 0.26607142857142857
+          },
+          "adaptive": {
+            "queries": 84,
+            "hit_rate_at_5": 0.5714285714285714,
+            "mrr_at_5": 0.26607142857142857
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "scenario": "context",
+      "week": 2,
+      "start": "2026-10-11T00:00:00+00:00",
+      "end": "2026-10-18T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.336,
+          "mrr_at_5": 0.14773333333333333
+        },
+        {
+          "scale": 2.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.336,
+          "mrr_at_5": 0.14773333333333333
+        },
+        {
+          "scale": 1.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.392,
+          "mrr_at_5": 0.1784
+        },
+        {
+          "scale": 0.25,
+          "queries": 125,
+          "hit_rate_at_5": 0.512,
+          "mrr_at_5": 0.23506666666666667
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 102,
+          "hit_rate_at_5": 0.2647058823529412,
+          "mrr_at_5": 0.12401960784313726
+        },
+        "fixed": {
+          "queries": 102,
+          "hit_rate_at_5": 0.5,
+          "mrr_at_5": 0.2552287581699346
+        },
+        "adaptive": {
+          "queries": 102,
+          "hit_rate_at_5": 0.5,
+          "mrr_at_5": 0.2552287581699346
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 102,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 102,
+        "hit_rate_difference": 0.23529411764705882,
+        "mrr_difference": 0.1312091503267974,
+        "hit_rate_ci95": [
+          0.15786893704850363,
+          0.30927835051546393
+        ],
+        "mrr_ci95": [
+          0.0915807560137457,
+          0.16682242990654203
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 19,
+            "hit_rate_at_5": 0.21052631578947367,
+            "mrr_at_5": 0.09385964912280702
+          },
+          "fixed": {
+            "queries": 19,
+            "hit_rate_at_5": 0.21052631578947367,
+            "mrr_at_5": 0.09385964912280702
+          },
+          "adaptive": {
+            "queries": 19,
+            "hit_rate_at_5": 0.21052631578947367,
+            "mrr_at_5": 0.09385964912280702
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 83,
+            "hit_rate_at_5": 0.27710843373493976,
+            "mrr_at_5": 0.13092369477911647
+          },
+          "fixed": {
+            "queries": 83,
+            "hit_rate_at_5": 0.5662650602409639,
+            "mrr_at_5": 0.2921686746987952
+          },
+          "adaptive": {
+            "queries": 83,
+            "hit_rate_at_5": 0.5662650602409639,
+            "mrr_at_5": 0.2921686746987952
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "scenario": "context",
+      "week": 3,
+      "start": "2026-10-18T00:00:00+00:00",
+      "end": "2026-10-25T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 129,
+          "hit_rate_at_5": 0.34108527131782945,
+          "mrr_at_5": 0.17661498708010337
+        },
+        {
+          "scale": 2.0,
+          "queries": 129,
+          "hit_rate_at_5": 0.34108527131782945,
+          "mrr_at_5": 0.17661498708010337
+        },
+        {
+          "scale": 1.0,
+          "queries": 129,
+          "hit_rate_at_5": 0.37209302325581395,
+          "mrr_at_5": 0.18695090439276485
+        },
+        {
+          "scale": 0.25,
+          "queries": 129,
+          "hit_rate_at_5": 0.5116279069767442,
+          "mrr_at_5": 0.2595607235142119
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 97,
+          "hit_rate_at_5": 0.26804123711340205,
+          "mrr_at_5": 0.10515463917525773
+        },
+        "fixed": {
+          "queries": 97,
+          "hit_rate_at_5": 0.44329896907216493,
+          "mrr_at_5": 0.1888316151202749
+        },
+        "adaptive": {
+          "queries": 97,
+          "hit_rate_at_5": 0.44329896907216493,
+          "mrr_at_5": 0.1888316151202749
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 97,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 97,
+        "hit_rate_difference": 0.17525773195876287,
+        "mrr_difference": 0.08367697594501719,
+        "hit_rate_ci95": [
+          0.06780852767490742,
+          0.28726968633472255
+        ],
+        "mrr_ci95": [
+          0.040268308080808085,
+          0.12642204122340425
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.15166666666666667
+          },
+          "fixed": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.15166666666666667
+          },
+          "adaptive": {
+            "queries": 20,
+            "hit_rate_at_5": 0.3,
+            "mrr_at_5": 0.15166666666666667
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 77,
+            "hit_rate_at_5": 0.2597402597402597,
+            "mrr_at_5": 0.09307359307359307
+          },
+          "fixed": {
+            "queries": 77,
+            "hit_rate_at_5": 0.4805194805194805,
+            "mrr_at_5": 0.1984848484848485
+          },
+          "adaptive": {
+            "queries": 77,
+            "hit_rate_at_5": 0.4805194805194805,
+            "mrr_at_5": 0.1984848484848485
+          }
+        }
+      }
+    },
+    {
+      "seed": 137,
+      "scenario": "no-context",
+      "week": 1,
+      "start": "2026-10-04T00:00:00+00:00",
+      "end": "2026-10-11T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 117,
+          "hit_rate_at_5": 0.26495726495726496,
+          "mrr_at_5": 0.12507122507122506
+        },
+        {
+          "scale": 2.0,
+          "queries": 117,
+          "hit_rate_at_5": 0.26495726495726496,
+          "mrr_at_5": 0.12507122507122506
+        },
+        {
+          "scale": 1.0,
+          "queries": 117,
+          "hit_rate_at_5": 0.26495726495726496,
+          "mrr_at_5": 0.1319088319088319
+        },
+        {
+          "scale": 0.25,
+          "queries": 117,
+          "hit_rate_at_5": 0.1452991452991453,
+          "mrr_at_5": 0.05740740740740741
+        }
+      ],
+      "scale": 1.0,
+      "metrics": {
+        "history": {
+          "queries": 98,
+          "hit_rate_at_5": 0.32653061224489793,
+          "mrr_at_5": 0.14574829931972788
+        },
+        "fixed": {
+          "queries": 98,
+          "hit_rate_at_5": 0.2653061224489796,
+          "mrr_at_5": 0.1284013605442177
+        },
+        "adaptive": {
+          "queries": 98,
+          "hit_rate_at_5": 0.29591836734693877,
+          "mrr_at_5": 0.13996598639455782
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": 0.030612244897959183,
+        "mrr_difference": 0.011564625850340135,
+        "hit_rate_ci95": [
+          -0.02040816326530612,
+          0.10101010101010102
+        ],
+        "mrr_ci95": [
+          -0.019794323979591834,
+          0.040573705808080805
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": -0.030612244897959183,
+        "mrr_difference": -0.005782312925170068,
+        "hit_rate_ci95": [
+          -0.09278350515463918,
+          0.020838815789473684
+        ],
+        "mrr_ci95": [
+          -0.02704661410018553,
+          0.010996649484536082
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 24,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.15069444444444444
+          },
+          "fixed": {
+            "queries": 24,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.15069444444444444
+          },
+          "adaptive": {
+            "queries": 24,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.15069444444444444
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 74,
+            "hit_rate_at_5": 0.32432432432432434,
+            "mrr_at_5": 0.14414414414414414
+          },
+          "fixed": {
+            "queries": 74,
+            "hit_rate_at_5": 0.24324324324324326,
+            "mrr_at_5": 0.12117117117117117
+          },
+          "adaptive": {
+            "queries": 74,
+            "hit_rate_at_5": 0.28378378378378377,
+            "mrr_at_5": 0.13648648648648648
+          }
+        }
+      }
+    },
+    {
+      "seed": 137,
+      "scenario": "no-context",
+      "week": 2,
+      "start": "2026-10-11T00:00:00+00:00",
+      "end": "2026-10-18T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.29508196721311475,
+          "mrr_at_5": 0.1431693989071038
+        },
+        {
+          "scale": 2.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.29508196721311475,
+          "mrr_at_5": 0.1431693989071038
+        },
+        {
+          "scale": 1.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.2786885245901639,
+          "mrr_at_5": 0.13497267759562842
+        },
+        {
+          "scale": 0.25,
+          "queries": 122,
+          "hit_rate_at_5": 0.23770491803278687,
+          "mrr_at_5": 0.11297814207650274
+        }
+      ],
+      "scale": 4.0,
+      "metrics": {
+        "history": {
+          "queries": 101,
+          "hit_rate_at_5": 0.31683168316831684,
+          "mrr_at_5": 0.13993399339933993
+        },
+        "fixed": {
+          "queries": 101,
+          "hit_rate_at_5": 0.2079207920792079,
+          "mrr_at_5": 0.08102310231023102
+        },
+        "adaptive": {
+          "queries": 101,
+          "hit_rate_at_5": 0.297029702970297,
+          "mrr_at_5": 0.1316831683168317
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0891089108910891,
+        "mrr_difference": 0.05066006600660067,
+        "hit_rate_ci95": [
+          0.04950495049504951,
+          0.14
+        ],
+        "mrr_ci95": [
+          0.02706270627062706,
+          0.07066715655940595
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": -0.019801980198019802,
+        "mrr_difference": -0.008250825082508252,
+        "hit_rate_ci95": [
+          -0.09900990099009901,
+          0.05102040816326531
+        ],
+        "mrr_ci95": [
+          -0.04461279461279462,
+          0.028619528619528618
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 25,
+            "hit_rate_at_5": 0.16,
+            "mrr_at_5": 0.04666666666666666
+          },
+          "fixed": {
+            "queries": 25,
+            "hit_rate_at_5": 0.16,
+            "mrr_at_5": 0.04666666666666666
+          },
+          "adaptive": {
+            "queries": 25,
+            "hit_rate_at_5": 0.16,
+            "mrr_at_5": 0.04666666666666666
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 76,
+            "hit_rate_at_5": 0.3684210526315789,
+            "mrr_at_5": 0.1706140350877193
+          },
+          "fixed": {
+            "queries": 76,
+            "hit_rate_at_5": 0.2236842105263158,
+            "mrr_at_5": 0.09232456140350877
+          },
+          "adaptive": {
+            "queries": 76,
+            "hit_rate_at_5": 0.34210526315789475,
+            "mrr_at_5": 0.15964912280701754
+          }
+        }
+      }
+    },
+    {
+      "seed": 137,
+      "scenario": "no-context",
+      "week": 3,
+      "start": "2026-10-18T00:00:00+00:00",
+      "end": "2026-10-25T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.288,
+          "mrr_at_5": 0.1256
+        },
+        {
+          "scale": 2.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.288,
+          "mrr_at_5": 0.1256
+        },
+        {
+          "scale": 1.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.28,
+          "mrr_at_5": 0.11386666666666667
+        },
+        {
+          "scale": 0.25,
+          "queries": 125,
+          "hit_rate_at_5": 0.2,
+          "mrr_at_5": 0.07506666666666667
+        }
+      ],
+      "scale": 4.0,
+      "metrics": {
+        "history": {
+          "queries": 99,
+          "hit_rate_at_5": 0.26262626262626265,
+          "mrr_at_5": 0.1164983164983165
+        },
+        "fixed": {
+          "queries": 99,
+          "hit_rate_at_5": 0.18181818181818182,
+          "mrr_at_5": 0.09141414141414142
+        },
+        "adaptive": {
+          "queries": 99,
+          "hit_rate_at_5": 0.26262626262626265,
+          "mrr_at_5": 0.1234006734006734
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": 0.08080808080808081,
+        "mrr_difference": 0.03198653198653199,
+        "hit_rate_ci95": [
+          0.020202020202020204,
+          0.13402061855670105
+        ],
+        "mrr_ci95": [
+          -0.010996563573883164,
+          0.07619914470642626
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.006902356902356903,
+        "hit_rate_ci95": [
+          -0.03125,
+          0.028846153846153844
+        ],
+        "mrr_ci95": [
+          -0.0046875,
+          0.01633404356060606
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 23,
+            "hit_rate_at_5": 0.30434782608695654,
+            "mrr_at_5": 0.15869565217391304
+          },
+          "fixed": {
+            "queries": 23,
+            "hit_rate_at_5": 0.30434782608695654,
+            "mrr_at_5": 0.15869565217391304
+          },
+          "adaptive": {
+            "queries": 23,
+            "hit_rate_at_5": 0.30434782608695654,
+            "mrr_at_5": 0.15869565217391304
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 76,
+            "hit_rate_at_5": 0.25,
+            "mrr_at_5": 0.1037280701754386
+          },
+          "fixed": {
+            "queries": 76,
+            "hit_rate_at_5": 0.14473684210526316,
+            "mrr_at_5": 0.07105263157894737
+          },
+          "adaptive": {
+            "queries": 76,
+            "hit_rate_at_5": 0.25,
+            "mrr_at_5": 0.11271929824561404
+          }
+        }
+      }
+    },
+    {
+      "seed": 137,
+      "scenario": "weak-context",
+      "week": 1,
+      "start": "2026-10-04T00:00:00+00:00",
+      "end": "2026-10-11T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 117,
+          "hit_rate_at_5": 0.23076923076923078,
+          "mrr_at_5": 0.10128205128205128
+        },
+        {
+          "scale": 2.0,
+          "queries": 117,
+          "hit_rate_at_5": 0.23076923076923078,
+          "mrr_at_5": 0.10128205128205128
+        },
+        {
+          "scale": 1.0,
+          "queries": 117,
+          "hit_rate_at_5": 0.23931623931623933,
+          "mrr_at_5": 0.11025641025641025
+        },
+        {
+          "scale": 0.25,
+          "queries": 117,
+          "hit_rate_at_5": 0.23076923076923078,
+          "mrr_at_5": 0.10854700854700855
+        }
+      ],
+      "scale": 1.0,
+      "metrics": {
+        "history": {
+          "queries": 98,
+          "hit_rate_at_5": 0.2857142857142857,
+          "mrr_at_5": 0.13214285714285715
+        },
+        "fixed": {
+          "queries": 98,
+          "hit_rate_at_5": 0.3673469387755102,
+          "mrr_at_5": 0.20697278911564626
+        },
+        "adaptive": {
+          "queries": 98,
+          "hit_rate_at_5": 0.3469387755102041,
+          "mrr_at_5": 0.1921768707482993
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": -0.02040816326530612,
+        "mrr_difference": -0.014795918367346938,
+        "hit_rate_ci95": [
+          -0.09790568730786123,
+          0.05001262626262627
+        ],
+        "mrr_ci95": [
+          -0.07000083139341537,
+          0.02772277227722772
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": 0.061224489795918366,
+        "mrr_difference": 0.06003401360544217,
+        "hit_rate_ci95": [
+          -0.03061224489795918,
+          0.15
+        ],
+        "mrr_ci95": [
+          0.028014184397163116,
+          0.08977058580858086
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 24,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.15069444444444444
+          },
+          "fixed": {
+            "queries": 24,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.15069444444444444
+          },
+          "adaptive": {
+            "queries": 24,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.15069444444444444
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 74,
+            "hit_rate_at_5": 0.2702702702702703,
+            "mrr_at_5": 0.12612612612612611
+          },
+          "fixed": {
+            "queries": 74,
+            "hit_rate_at_5": 0.3783783783783784,
+            "mrr_at_5": 0.22522522522522523
+          },
+          "adaptive": {
+            "queries": 74,
+            "hit_rate_at_5": 0.35135135135135137,
+            "mrr_at_5": 0.20563063063063064
+          }
+        }
+      }
+    },
+    {
+      "seed": 137,
+      "scenario": "weak-context",
+      "week": 2,
+      "start": "2026-10-11T00:00:00+00:00",
+      "end": "2026-10-18T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.29508196721311475,
+          "mrr_at_5": 0.148224043715847
+        },
+        {
+          "scale": 2.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.29508196721311475,
+          "mrr_at_5": 0.148224043715847
+        },
+        {
+          "scale": 1.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.3360655737704918,
+          "mrr_at_5": 0.17691256830601093
+        },
+        {
+          "scale": 0.25,
+          "queries": 122,
+          "hit_rate_at_5": 0.319672131147541,
+          "mrr_at_5": 0.17650273224043717
+        }
+      ],
+      "scale": 1.0,
+      "metrics": {
+        "history": {
+          "queries": 101,
+          "hit_rate_at_5": 0.24752475247524752,
+          "mrr_at_5": 0.10214521452145214
+        },
+        "fixed": {
+          "queries": 101,
+          "hit_rate_at_5": 0.27722772277227725,
+          "mrr_at_5": 0.14504950495049504
+        },
+        "adaptive": {
+          "queries": 101,
+          "hit_rate_at_5": 0.27722772277227725,
+          "mrr_at_5": 0.12574257425742574
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": -0.019306930693069307,
+        "hit_rate_ci95": [
+          -0.08080808080808081,
+          0.08823529411764706
+        ],
+        "mrr_ci95": [
+          -0.06858214285714286,
+          0.02745098039215686
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0297029702970297,
+        "mrr_difference": 0.023597359735973596,
+        "hit_rate_ci95": [
+          -0.020194444444444445,
+          0.09
+        ],
+        "mrr_ci95": [
+          -0.001133246819827614,
+          0.052088439542483655
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 25,
+            "hit_rate_at_5": 0.16,
+            "mrr_at_5": 0.04666666666666666
+          },
+          "fixed": {
+            "queries": 25,
+            "hit_rate_at_5": 0.16,
+            "mrr_at_5": 0.04666666666666666
+          },
+          "adaptive": {
+            "queries": 25,
+            "hit_rate_at_5": 0.16,
+            "mrr_at_5": 0.04666666666666666
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 76,
+            "hit_rate_at_5": 0.27631578947368424,
+            "mrr_at_5": 0.12039473684210526
+          },
+          "fixed": {
+            "queries": 76,
+            "hit_rate_at_5": 0.3157894736842105,
+            "mrr_at_5": 0.17741228070175438
+          },
+          "adaptive": {
+            "queries": 76,
+            "hit_rate_at_5": 0.3157894736842105,
+            "mrr_at_5": 0.15175438596491228
+          }
+        }
+      }
+    },
+    {
+      "seed": 137,
+      "scenario": "weak-context",
+      "week": 3,
+      "start": "2026-10-18T00:00:00+00:00",
+      "end": "2026-10-25T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.296,
+          "mrr_at_5": 0.12373333333333333
+        },
+        {
+          "scale": 2.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.296,
+          "mrr_at_5": 0.12373333333333333
+        },
+        {
+          "scale": 1.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.288,
+          "mrr_at_5": 0.1248
+        },
+        {
+          "scale": 0.25,
+          "queries": 125,
+          "hit_rate_at_5": 0.28,
+          "mrr_at_5": 0.1384
+        }
+      ],
+      "scale": 4.0,
+      "metrics": {
+        "history": {
+          "queries": 99,
+          "hit_rate_at_5": 0.20202020202020202,
+          "mrr_at_5": 0.09646464646464646
+        },
+        "fixed": {
+          "queries": 99,
+          "hit_rate_at_5": 0.2828282828282828,
+          "mrr_at_5": 0.13383838383838384
+        },
+        "adaptive": {
+          "queries": 99,
+          "hit_rate_at_5": 0.2222222222222222,
+          "mrr_at_5": 0.10791245791245792
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": -0.06060606060606061,
+        "mrr_difference": -0.025925925925925925,
+        "hit_rate_ci95": [
+          -0.16326530612244897,
+          0.030935889175257737
+        ],
+        "mrr_ci95": [
+          -0.07306560502989075,
+          0.02254901960784314
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": 0.020202020202020204,
+        "mrr_difference": 0.011447811447811448,
+        "hit_rate_ci95": [
+          0.0,
+          0.04081632653061224
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.022442244224422443
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 23,
+            "hit_rate_at_5": 0.17391304347826086,
+            "mrr_at_5": 0.10652173913043478
+          },
+          "fixed": {
+            "queries": 23,
+            "hit_rate_at_5": 0.17391304347826086,
+            "mrr_at_5": 0.10652173913043478
+          },
+          "adaptive": {
+            "queries": 23,
+            "hit_rate_at_5": 0.17391304347826086,
+            "mrr_at_5": 0.10652173913043478
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 76,
+            "hit_rate_at_5": 0.21052631578947367,
+            "mrr_at_5": 0.09342105263157895
+          },
+          "fixed": {
+            "queries": 76,
+            "hit_rate_at_5": 0.3157894736842105,
+            "mrr_at_5": 0.14210526315789473
+          },
+          "adaptive": {
+            "queries": 76,
+            "hit_rate_at_5": 0.23684210526315788,
+            "mrr_at_5": 0.10833333333333334
+          }
+        }
+      }
+    },
+    {
+      "seed": 137,
+      "scenario": "context",
+      "week": 1,
+      "start": "2026-10-04T00:00:00+00:00",
+      "end": "2026-10-11T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 117,
+          "hit_rate_at_5": 0.26495726495726496,
+          "mrr_at_5": 0.11766381766381766
+        },
+        {
+          "scale": 2.0,
+          "queries": 117,
+          "hit_rate_at_5": 0.26495726495726496,
+          "mrr_at_5": 0.11766381766381766
+        },
+        {
+          "scale": 1.0,
+          "queries": 117,
+          "hit_rate_at_5": 0.27350427350427353,
+          "mrr_at_5": 0.1198005698005698
+        },
+        {
+          "scale": 0.25,
+          "queries": 117,
+          "hit_rate_at_5": 0.3418803418803419,
+          "mrr_at_5": 0.149002849002849
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 98,
+          "hit_rate_at_5": 0.30612244897959184,
+          "mrr_at_5": 0.1477891156462585
+        },
+        "fixed": {
+          "queries": 98,
+          "hit_rate_at_5": 0.46938775510204084,
+          "mrr_at_5": 0.24353741496598638
+        },
+        "adaptive": {
+          "queries": 98,
+          "hit_rate_at_5": 0.46938775510204084,
+          "mrr_at_5": 0.24353741496598638
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 98,
+        "hit_rate_difference": 0.16326530612244897,
+        "mrr_difference": 0.09574829931972789,
+        "hit_rate_ci95": [
+          0.10306648432568903,
+          0.21212121212121215
+        ],
+        "mrr_ci95": [
+          0.05582745523602821,
+          0.1408354372676906
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 24,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.12986111111111112
+          },
+          "fixed": {
+            "queries": 24,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.12986111111111112
+          },
+          "adaptive": {
+            "queries": 24,
+            "hit_rate_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.12986111111111112
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 74,
+            "hit_rate_at_5": 0.2972972972972973,
+            "mrr_at_5": 0.15360360360360362
+          },
+          "fixed": {
+            "queries": 74,
+            "hit_rate_at_5": 0.5135135135135135,
+            "mrr_at_5": 0.28040540540540543
+          },
+          "adaptive": {
+            "queries": 74,
+            "hit_rate_at_5": 0.5135135135135135,
+            "mrr_at_5": 0.28040540540540543
+          }
+        }
+      }
+    },
+    {
+      "seed": 137,
+      "scenario": "context",
+      "week": 2,
+      "start": "2026-10-11T00:00:00+00:00",
+      "end": "2026-10-18T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.29508196721311475,
+          "mrr_at_5": 0.14262295081967213
+        },
+        {
+          "scale": 2.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.29508196721311475,
+          "mrr_at_5": 0.14262295081967213
+        },
+        {
+          "scale": 1.0,
+          "queries": 122,
+          "hit_rate_at_5": 0.3524590163934426,
+          "mrr_at_5": 0.1774590163934426
+        },
+        {
+          "scale": 0.25,
+          "queries": 122,
+          "hit_rate_at_5": 0.4180327868852459,
+          "mrr_at_5": 0.2157103825136612
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 101,
+          "hit_rate_at_5": 0.21782178217821782,
+          "mrr_at_5": 0.09059405940594059
+        },
+        "fixed": {
+          "queries": 101,
+          "hit_rate_at_5": 0.3564356435643564,
+          "mrr_at_5": 0.2089108910891089
+        },
+        "adaptive": {
+          "queries": 101,
+          "hit_rate_at_5": 0.3564356435643564,
+          "mrr_at_5": 0.2089108910891089
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 101,
+        "hit_rate_difference": 0.13861386138613863,
+        "mrr_difference": 0.11831683168316831,
+        "hit_rate_ci95": [
+          0.0833118556701031,
+          0.20388844858331684
+        ],
+        "mrr_ci95": [
+          0.056122028019128446,
+          0.18532195888063963
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 25,
+            "hit_rate_at_5": 0.16,
+            "mrr_at_5": 0.04666666666666666
+          },
+          "fixed": {
+            "queries": 25,
+            "hit_rate_at_5": 0.16,
+            "mrr_at_5": 0.04666666666666666
+          },
+          "adaptive": {
+            "queries": 25,
+            "hit_rate_at_5": 0.16,
+            "mrr_at_5": 0.04666666666666666
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 76,
+            "hit_rate_at_5": 0.23684210526315788,
+            "mrr_at_5": 0.1050438596491228
+          },
+          "fixed": {
+            "queries": 76,
+            "hit_rate_at_5": 0.42105263157894735,
+            "mrr_at_5": 0.26228070175438595
+          },
+          "adaptive": {
+            "queries": 76,
+            "hit_rate_at_5": 0.42105263157894735,
+            "mrr_at_5": 0.26228070175438595
+          }
+        }
+      }
+    },
+    {
+      "seed": 137,
+      "scenario": "context",
+      "week": 3,
+      "start": "2026-10-18T00:00:00+00:00",
+      "end": "2026-10-25T00:00:00+00:00",
+      "validation_grid": [
+        {
+          "scale": 4.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.248,
+          "mrr_at_5": 0.10106666666666667
+        },
+        {
+          "scale": 2.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.248,
+          "mrr_at_5": 0.10106666666666667
+        },
+        {
+          "scale": 1.0,
+          "queries": 125,
+          "hit_rate_at_5": 0.304,
+          "mrr_at_5": 0.14573333333333333
+        },
+        {
+          "scale": 0.25,
+          "queries": 125,
+          "hit_rate_at_5": 0.36,
+          "mrr_at_5": 0.20066666666666666
+        }
+      ],
+      "scale": 0.25,
+      "metrics": {
+        "history": {
+          "queries": 99,
+          "hit_rate_at_5": 0.24242424242424243,
+          "mrr_at_5": 0.13518518518518519
+        },
+        "fixed": {
+          "queries": 99,
+          "hit_rate_at_5": 0.3939393939393939,
+          "mrr_at_5": 0.19545454545454546
+        },
+        "adaptive": {
+          "queries": 99,
+          "hit_rate_at_5": 0.3939393939393939,
+          "mrr_at_5": 0.19545454545454546
+        }
+      },
+      "adaptive_vs_fixed": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": 0.0,
+        "mrr_difference": 0.0,
+        "hit_rate_ci95": [
+          0.0,
+          0.0
+        ],
+        "mrr_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive_vs_history": {
+        "users": 8,
+        "queries": 99,
+        "hit_rate_difference": 0.15151515151515152,
+        "mrr_difference": 0.060269360269360264,
+        "hit_rate_ci95": [
+          0.0587116368286445,
+          0.25743339797897313
+        ],
+        "mrr_ci95": [
+          -0.011443627450980393,
+          0.1217697025618758
+        ]
+      },
+      "by_signal": {
+        "absent": {
+          "history": {
+            "queries": 23,
+            "hit_rate_at_5": 0.21739130434782608,
+            "mrr_at_5": 0.15
+          },
+          "fixed": {
+            "queries": 23,
+            "hit_rate_at_5": 0.21739130434782608,
+            "mrr_at_5": 0.15
+          },
+          "adaptive": {
+            "queries": 23,
+            "hit_rate_at_5": 0.21739130434782608,
+            "mrr_at_5": 0.15
+          }
+        },
+        "present": {
+          "history": {
+            "queries": 76,
+            "hit_rate_at_5": 0.25,
+            "mrr_at_5": 0.1307017543859649
+          },
+          "fixed": {
+            "queries": 76,
+            "hit_rate_at_5": 0.4473684210526316,
+            "mrr_at_5": 0.20921052631578949
+          },
+          "adaptive": {
+            "queries": 76,
+            "hit_rate_at_5": 0.4473684210526316,
+            "mrr_at_5": 0.20921052631578949
+          }
+        }
+      }
+    }
+  ],
+  "reference": {
+    "recorded_order": 0,
+    "popularity_distinguishes": 15,
+    "start_time_tiebreak": 0
+  },
+  "baseline_metrics": {
+    "line_or_popularity": {
+      "queries": 15,
+      "hit_rate_at_5": 0.13333333333333333,
+      "mrr_at_5": 0.08888888888888889
+    },
+    "context_rule": {
+      "queries": 15,
+      "hit_rate_at_5": 0.4666666666666667,
+      "mrr_at_5": 0.20777777777777778
+    },
+    "start": {
+      "queries": 15,
+      "hit_rate_at_5": 0.26666666666666666,
+      "mrr_at_5": 0.08333333333333333
+    }
+  },
+  "delays": {
+    "summary": [
+      {
+        "delay": 0,
+        "queries": 15,
+        "slots": 75,
+        "stale_slots": 0,
+        "stale_rate": 0.0,
+        "source_targets_lost": 2,
+        "snapshot_targets_lost": 2,
+        "raw_hit_rate": 0.4,
+        "valid_hit_rate": 0.4,
+        "valid_mrr": 0.19666666666666666,
+        "valid_hit_change": 0.0
+      },
+      {
+        "delay": 1,
+        "queries": 15,
+        "slots": 75,
+        "stale_slots": 1,
+        "stale_rate": 0.013333333333333334,
+        "source_targets_lost": 2,
+        "snapshot_targets_lost": 2,
+        "raw_hit_rate": 0.4,
+        "valid_hit_rate": 0.4,
+        "valid_mrr": 0.19666666666666666,
+        "valid_hit_change": 0.0
+      },
+      {
+        "delay": 5,
+        "queries": 15,
+        "slots": 75,
+        "stale_slots": 7,
+        "stale_rate": 0.09333333333333334,
+        "source_targets_lost": 2,
+        "snapshot_targets_lost": 1,
+        "raw_hit_rate": 0.4666666666666667,
+        "valid_hit_rate": 0.4,
+        "valid_mrr": 0.19,
+        "valid_hit_change": 0.0
+      },
+      {
+        "delay": 10,
+        "queries": 15,
+        "slots": 75,
+        "stale_slots": 15,
+        "stale_rate": 0.2,
+        "source_targets_lost": 2,
+        "snapshot_targets_lost": 0,
+        "raw_hit_rate": 0.4666666666666667,
+        "valid_hit_rate": 0.3333333333333333,
+        "valid_mrr": 0.14,
+        "valid_hit_change": -0.06666666666666671
+      }
+    ],
+    "detail": {
+      "0": [
+        {
+          "request_id": "R-20-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-20T16:35:00+00:00",
+          "withdrawn_id": "nba-401810871",
+          "source_change_at": "2026-03-20T16:31:00+00:00",
+          "received_at": "2026-03-20T16:31:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-20-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-20T16:38:00+00:00",
+          "withdrawn_id": "nhl-2025021094",
+          "source_change_at": "2026-03-20T16:31:00+00:00",
+          "received_at": "2026-03-20T16:31:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 1,
+          "raw_hit": 1.0,
+          "raw_rr": 1.0,
+          "valid_hit": 1.0,
+          "valid_rr": 1.0
+        },
+        {
+          "request_id": "R-20-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-20T16:40:00+00:00",
+          "withdrawn_id": "nba-401810874",
+          "source_change_at": "2026-03-20T16:36:00+00:00",
+          "received_at": "2026-03-20T16:36:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-1-1",
+          "profile": "C-001",
+          "query_at": "2026-03-21T08:39:00+00:00",
+          "withdrawn_id": "openliga-77495",
+          "source_change_at": "2026-03-21T08:30:00+00:00",
+          "received_at": "2026-03-21T08:30:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-1-2",
+          "profile": "C-002",
+          "query_at": "2026-03-21T08:40:00+00:00",
+          "withdrawn_id": "nhl-2025021105",
+          "source_change_at": "2026-03-21T08:33:00+00:00",
+          "received_at": "2026-03-21T08:33:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 5,
+          "raw_hit": 1.0,
+          "raw_rr": 0.2,
+          "valid_hit": 1.0,
+          "valid_rr": 0.2
+        },
+        {
+          "request_id": "R-21-1-3",
+          "profile": "C-003",
+          "query_at": "2026-03-21T08:45:00+00:00",
+          "withdrawn_id": "openliga-77498",
+          "source_change_at": "2026-03-21T08:36:00+00:00",
+          "received_at": "2026-03-21T08:36:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-21T16:36:00+00:00",
+          "withdrawn_id": "nba-401810878",
+          "source_change_at": "2026-03-21T16:29:00+00:00",
+          "received_at": "2026-03-21T16:29:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-21T16:38:00+00:00",
+          "withdrawn_id": "nhl-2025021100",
+          "source_change_at": "2026-03-21T16:36:00+00:00",
+          "received_at": "2026-03-21T16:36:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 4,
+          "raw_hit": 1.0,
+          "raw_rr": 0.25,
+          "valid_hit": 1.0,
+          "valid_rr": 0.25
+        },
+        {
+          "request_id": "R-21-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-21T16:40:00+00:00",
+          "withdrawn_id": "nba-401810877",
+          "source_change_at": "2026-03-21T16:38:00+00:00",
+          "received_at": "2026-03-21T16:38:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-1-1",
+          "profile": "C-001",
+          "query_at": "2026-03-22T08:37:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T08:35:00+00:00",
+          "received_at": "2026-03-22T08:35:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 4,
+          "raw_hit": 1.0,
+          "raw_rr": 0.25,
+          "valid_hit": 1.0,
+          "valid_rr": 0.25
+        },
+        {
+          "request_id": "R-22-1-2",
+          "profile": "C-002",
+          "query_at": "2026-03-22T08:42:00+00:00",
+          "withdrawn_id": "nhl-2025021114",
+          "source_change_at": "2026-03-22T08:41:30+00:00",
+          "received_at": "2026-03-22T08:41:30+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-1-3",
+          "profile": "C-003",
+          "query_at": "2026-03-22T08:45:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T08:36:00+00:00",
+          "received_at": "2026-03-22T08:36:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 4,
+          "raw_hit": 1.0,
+          "raw_rr": 0.25,
+          "valid_hit": 1.0,
+          "valid_rr": 0.25
+        },
+        {
+          "request_id": "R-22-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-22T16:35:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T16:26:00+00:00",
+          "received_at": "2026-03-22T16:26:00+00:00",
+          "target_at_source": false,
+          "target_in_snapshot": false,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-22T16:37:00+00:00",
+          "withdrawn_id": "nba-401810891",
+          "source_change_at": "2026-03-22T16:30:00+00:00",
+          "received_at": "2026-03-22T16:30:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 1,
+          "raw_hit": 1.0,
+          "raw_rr": 1.0,
+          "valid_hit": 1.0,
+          "valid_rr": 1.0
+        },
+        {
+          "request_id": "R-22-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-22T16:42:00+00:00",
+          "withdrawn_id": "nba-401810888",
+          "source_change_at": "2026-03-22T16:40:00+00:00",
+          "received_at": "2026-03-22T16:40:00+00:00",
+          "target_at_source": false,
+          "target_in_snapshot": false,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        }
+      ],
+      "1": [
+        {
+          "request_id": "R-20-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-20T16:35:00+00:00",
+          "withdrawn_id": "nba-401810871",
+          "source_change_at": "2026-03-20T16:31:00+00:00",
+          "received_at": "2026-03-20T16:32:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-20-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-20T16:38:00+00:00",
+          "withdrawn_id": "nhl-2025021094",
+          "source_change_at": "2026-03-20T16:31:00+00:00",
+          "received_at": "2026-03-20T16:32:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 1,
+          "raw_hit": 1.0,
+          "raw_rr": 1.0,
+          "valid_hit": 1.0,
+          "valid_rr": 1.0
+        },
+        {
+          "request_id": "R-20-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-20T16:40:00+00:00",
+          "withdrawn_id": "nba-401810874",
+          "source_change_at": "2026-03-20T16:36:00+00:00",
+          "received_at": "2026-03-20T16:37:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-1-1",
+          "profile": "C-001",
+          "query_at": "2026-03-21T08:39:00+00:00",
+          "withdrawn_id": "openliga-77495",
+          "source_change_at": "2026-03-21T08:30:00+00:00",
+          "received_at": "2026-03-21T08:31:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-1-2",
+          "profile": "C-002",
+          "query_at": "2026-03-21T08:40:00+00:00",
+          "withdrawn_id": "nhl-2025021105",
+          "source_change_at": "2026-03-21T08:33:00+00:00",
+          "received_at": "2026-03-21T08:34:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 5,
+          "raw_hit": 1.0,
+          "raw_rr": 0.2,
+          "valid_hit": 1.0,
+          "valid_rr": 0.2
+        },
+        {
+          "request_id": "R-21-1-3",
+          "profile": "C-003",
+          "query_at": "2026-03-21T08:45:00+00:00",
+          "withdrawn_id": "openliga-77498",
+          "source_change_at": "2026-03-21T08:36:00+00:00",
+          "received_at": "2026-03-21T08:37:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-21T16:36:00+00:00",
+          "withdrawn_id": "nba-401810878",
+          "source_change_at": "2026-03-21T16:29:00+00:00",
+          "received_at": "2026-03-21T16:30:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-21T16:38:00+00:00",
+          "withdrawn_id": "nhl-2025021100",
+          "source_change_at": "2026-03-21T16:36:00+00:00",
+          "received_at": "2026-03-21T16:37:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 4,
+          "raw_hit": 1.0,
+          "raw_rr": 0.25,
+          "valid_hit": 1.0,
+          "valid_rr": 0.25
+        },
+        {
+          "request_id": "R-21-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-21T16:40:00+00:00",
+          "withdrawn_id": "nba-401810877",
+          "source_change_at": "2026-03-21T16:38:00+00:00",
+          "received_at": "2026-03-21T16:39:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-1-1",
+          "profile": "C-001",
+          "query_at": "2026-03-22T08:37:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T08:35:00+00:00",
+          "received_at": "2026-03-22T08:36:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 4,
+          "raw_hit": 1.0,
+          "raw_rr": 0.25,
+          "valid_hit": 1.0,
+          "valid_rr": 0.25
+        },
+        {
+          "request_id": "R-22-1-2",
+          "profile": "C-002",
+          "query_at": "2026-03-22T08:42:00+00:00",
+          "withdrawn_id": "nhl-2025021114",
+          "source_change_at": "2026-03-22T08:41:30+00:00",
+          "received_at": "2026-03-22T08:42:30+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-1-3",
+          "profile": "C-003",
+          "query_at": "2026-03-22T08:45:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T08:36:00+00:00",
+          "received_at": "2026-03-22T08:37:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 4,
+          "raw_hit": 1.0,
+          "raw_rr": 0.25,
+          "valid_hit": 1.0,
+          "valid_rr": 0.25
+        },
+        {
+          "request_id": "R-22-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-22T16:35:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T16:26:00+00:00",
+          "received_at": "2026-03-22T16:27:00+00:00",
+          "target_at_source": false,
+          "target_in_snapshot": false,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-22T16:37:00+00:00",
+          "withdrawn_id": "nba-401810891",
+          "source_change_at": "2026-03-22T16:30:00+00:00",
+          "received_at": "2026-03-22T16:31:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 1,
+          "raw_hit": 1.0,
+          "raw_rr": 1.0,
+          "valid_hit": 1.0,
+          "valid_rr": 1.0
+        },
+        {
+          "request_id": "R-22-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-22T16:42:00+00:00",
+          "withdrawn_id": "nba-401810888",
+          "source_change_at": "2026-03-22T16:40:00+00:00",
+          "received_at": "2026-03-22T16:41:00+00:00",
+          "target_at_source": false,
+          "target_in_snapshot": false,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        }
+      ],
+      "5": [
+        {
+          "request_id": "R-20-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-20T16:35:00+00:00",
+          "withdrawn_id": "nba-401810871",
+          "source_change_at": "2026-03-20T16:31:00+00:00",
+          "received_at": "2026-03-20T16:36:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-20-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-20T16:38:00+00:00",
+          "withdrawn_id": "nhl-2025021094",
+          "source_change_at": "2026-03-20T16:31:00+00:00",
+          "received_at": "2026-03-20T16:36:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 1,
+          "raw_hit": 1.0,
+          "raw_rr": 1.0,
+          "valid_hit": 1.0,
+          "valid_rr": 1.0
+        },
+        {
+          "request_id": "R-20-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-20T16:40:00+00:00",
+          "withdrawn_id": "nba-401810874",
+          "source_change_at": "2026-03-20T16:36:00+00:00",
+          "received_at": "2026-03-20T16:41:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-1-1",
+          "profile": "C-001",
+          "query_at": "2026-03-21T08:39:00+00:00",
+          "withdrawn_id": "openliga-77495",
+          "source_change_at": "2026-03-21T08:30:00+00:00",
+          "received_at": "2026-03-21T08:35:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-1-2",
+          "profile": "C-002",
+          "query_at": "2026-03-21T08:40:00+00:00",
+          "withdrawn_id": "nhl-2025021105",
+          "source_change_at": "2026-03-21T08:33:00+00:00",
+          "received_at": "2026-03-21T08:38:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 5,
+          "raw_hit": 1.0,
+          "raw_rr": 0.2,
+          "valid_hit": 1.0,
+          "valid_rr": 0.2
+        },
+        {
+          "request_id": "R-21-1-3",
+          "profile": "C-003",
+          "query_at": "2026-03-21T08:45:00+00:00",
+          "withdrawn_id": "openliga-77498",
+          "source_change_at": "2026-03-21T08:36:00+00:00",
+          "received_at": "2026-03-21T08:41:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-21T16:36:00+00:00",
+          "withdrawn_id": "nba-401810878",
+          "source_change_at": "2026-03-21T16:29:00+00:00",
+          "received_at": "2026-03-21T16:34:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-21T16:38:00+00:00",
+          "withdrawn_id": "nhl-2025021100",
+          "source_change_at": "2026-03-21T16:36:00+00:00",
+          "received_at": "2026-03-21T16:41:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": 5,
+          "raw_hit": 1.0,
+          "raw_rr": 0.2,
+          "valid_hit": 1.0,
+          "valid_rr": 0.2
+        },
+        {
+          "request_id": "R-21-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-21T16:40:00+00:00",
+          "withdrawn_id": "nba-401810877",
+          "source_change_at": "2026-03-21T16:38:00+00:00",
+          "received_at": "2026-03-21T16:43:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-1-1",
+          "profile": "C-001",
+          "query_at": "2026-03-22T08:37:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T08:35:00+00:00",
+          "received_at": "2026-03-22T08:40:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": 5,
+          "raw_hit": 1.0,
+          "raw_rr": 0.2,
+          "valid_hit": 1.0,
+          "valid_rr": 0.2
+        },
+        {
+          "request_id": "R-22-1-2",
+          "profile": "C-002",
+          "query_at": "2026-03-22T08:42:00+00:00",
+          "withdrawn_id": "nhl-2025021114",
+          "source_change_at": "2026-03-22T08:41:30+00:00",
+          "received_at": "2026-03-22T08:46:30+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-1-3",
+          "profile": "C-003",
+          "query_at": "2026-03-22T08:45:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T08:36:00+00:00",
+          "received_at": "2026-03-22T08:41:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 4,
+          "raw_hit": 1.0,
+          "raw_rr": 0.25,
+          "valid_hit": 1.0,
+          "valid_rr": 0.25
+        },
+        {
+          "request_id": "R-22-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-22T16:35:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T16:26:00+00:00",
+          "received_at": "2026-03-22T16:31:00+00:00",
+          "target_at_source": false,
+          "target_in_snapshot": false,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-22T16:37:00+00:00",
+          "withdrawn_id": "nba-401810891",
+          "source_change_at": "2026-03-22T16:30:00+00:00",
+          "received_at": "2026-03-22T16:35:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 0,
+          "target_rank": 1,
+          "raw_hit": 1.0,
+          "raw_rr": 1.0,
+          "valid_hit": 1.0,
+          "valid_rr": 1.0
+        },
+        {
+          "request_id": "R-22-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-22T16:42:00+00:00",
+          "withdrawn_id": "nba-401810888",
+          "source_change_at": "2026-03-22T16:40:00+00:00",
+          "received_at": "2026-03-22T16:45:00+00:00",
+          "target_at_source": false,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": 2,
+          "raw_hit": 1.0,
+          "raw_rr": 0.5,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        }
+      ],
+      "10": [
+        {
+          "request_id": "R-20-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-20T16:35:00+00:00",
+          "withdrawn_id": "nba-401810871",
+          "source_change_at": "2026-03-20T16:31:00+00:00",
+          "received_at": "2026-03-20T16:41:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-20-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-20T16:38:00+00:00",
+          "withdrawn_id": "nhl-2025021094",
+          "source_change_at": "2026-03-20T16:31:00+00:00",
+          "received_at": "2026-03-20T16:41:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": 2,
+          "raw_hit": 1.0,
+          "raw_rr": 0.5,
+          "valid_hit": 1.0,
+          "valid_rr": 0.5
+        },
+        {
+          "request_id": "R-20-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-20T16:40:00+00:00",
+          "withdrawn_id": "nba-401810874",
+          "source_change_at": "2026-03-20T16:36:00+00:00",
+          "received_at": "2026-03-20T16:46:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-1-1",
+          "profile": "C-001",
+          "query_at": "2026-03-21T08:39:00+00:00",
+          "withdrawn_id": "openliga-77495",
+          "source_change_at": "2026-03-21T08:30:00+00:00",
+          "received_at": "2026-03-21T08:40:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-1-2",
+          "profile": "C-002",
+          "query_at": "2026-03-21T08:40:00+00:00",
+          "withdrawn_id": "nhl-2025021105",
+          "source_change_at": "2026-03-21T08:33:00+00:00",
+          "received_at": "2026-03-21T08:43:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-1-3",
+          "profile": "C-003",
+          "query_at": "2026-03-21T08:45:00+00:00",
+          "withdrawn_id": "openliga-77498",
+          "source_change_at": "2026-03-21T08:36:00+00:00",
+          "received_at": "2026-03-21T08:46:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-21T16:36:00+00:00",
+          "withdrawn_id": "nba-401810878",
+          "source_change_at": "2026-03-21T16:29:00+00:00",
+          "received_at": "2026-03-21T16:39:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-21-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-21T16:38:00+00:00",
+          "withdrawn_id": "nhl-2025021100",
+          "source_change_at": "2026-03-21T16:36:00+00:00",
+          "received_at": "2026-03-21T16:46:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": 5,
+          "raw_hit": 1.0,
+          "raw_rr": 0.2,
+          "valid_hit": 1.0,
+          "valid_rr": 0.2
+        },
+        {
+          "request_id": "R-21-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-21T16:40:00+00:00",
+          "withdrawn_id": "nba-401810877",
+          "source_change_at": "2026-03-21T16:38:00+00:00",
+          "received_at": "2026-03-21T16:48:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-1-1",
+          "profile": "C-001",
+          "query_at": "2026-03-22T08:37:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T08:35:00+00:00",
+          "received_at": "2026-03-22T08:45:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": 5,
+          "raw_hit": 1.0,
+          "raw_rr": 0.2,
+          "valid_hit": 1.0,
+          "valid_rr": 0.2
+        },
+        {
+          "request_id": "R-22-1-2",
+          "profile": "C-002",
+          "query_at": "2026-03-22T08:42:00+00:00",
+          "withdrawn_id": "nhl-2025021114",
+          "source_change_at": "2026-03-22T08:41:30+00:00",
+          "received_at": "2026-03-22T08:51:30+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": null,
+          "raw_hit": 0.0,
+          "raw_rr": 0.0,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-1-3",
+          "profile": "C-003",
+          "query_at": "2026-03-22T08:45:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T08:36:00+00:00",
+          "received_at": "2026-03-22T08:46:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": 5,
+          "raw_hit": 1.0,
+          "raw_rr": 0.2,
+          "valid_hit": 1.0,
+          "valid_rr": 0.2
+        },
+        {
+          "request_id": "R-22-2-1",
+          "profile": "C-001",
+          "query_at": "2026-03-22T16:35:00+00:00",
+          "withdrawn_id": "nba-401810890",
+          "source_change_at": "2026-03-22T16:26:00+00:00",
+          "received_at": "2026-03-22T16:36:00+00:00",
+          "target_at_source": false,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": 4,
+          "raw_hit": 1.0,
+          "raw_rr": 0.25,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        },
+        {
+          "request_id": "R-22-2-2",
+          "profile": "C-002",
+          "query_at": "2026-03-22T16:37:00+00:00",
+          "withdrawn_id": "nba-401810891",
+          "source_change_at": "2026-03-22T16:30:00+00:00",
+          "received_at": "2026-03-22T16:40:00+00:00",
+          "target_at_source": true,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": 1,
+          "raw_hit": 1.0,
+          "raw_rr": 1.0,
+          "valid_hit": 1.0,
+          "valid_rr": 1.0
+        },
+        {
+          "request_id": "R-22-2-3",
+          "profile": "C-003",
+          "query_at": "2026-03-22T16:42:00+00:00",
+          "withdrawn_id": "nba-401810888",
+          "source_change_at": "2026-03-22T16:40:00+00:00",
+          "received_at": "2026-03-22T16:50:00+00:00",
+          "target_at_source": false,
+          "target_in_snapshot": true,
+          "slots": 5,
+          "stale_slots": 1,
+          "target_rank": 2,
+          "raw_hit": 1.0,
+          "raw_rr": 0.5,
+          "valid_hit": 0.0,
+          "valid_rr": 0.0
+        }
+      ]
+    },
+    "otherwise_available_queries": 15,
+    "withdrawal_ages_minutes": [
+      0.5,
+      2,
+      4,
+      7,
+      9
+    ],
+    "seed": 7
+  },
+  "half_life_days": 30,
+  "bootstrap": 1000,
+  "seeds": [
+    7,
+    42,
+    137
+  ],
+  "input_sha256": "d72bfa8f17940a1674165016ec5e33494c6557b4a65f55054e585331db2818f4",
+  "simulated_bets": true
+}
