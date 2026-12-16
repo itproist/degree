@@ -6,3 +6,7 @@
 __pycache__/
 .pytest_cache/
 ~$*.docx
+*.inspect.ndjson
+/quality.json
+/quick.json
+/quick.json`

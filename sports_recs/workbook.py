@@ -1,4 +1,4 @@
-"""Импорт учебной книги с зарегистрированными пользователями и порядком линии."""
+"""Импорт синтетического журнала с зарегистрированными пользователями и порядком линии."""
 
 from dataclasses import replace
 from datetime import datetime, time, timedelta, timezone
