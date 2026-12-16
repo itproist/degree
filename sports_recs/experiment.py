@@ -8,12 +8,12 @@ import random
 from collections import Counter, defaultdict
 from dataclasses import asdict, dataclass, replace
 from datetime import datetime, timedelta, timezone
-from math import exp
 from pathlib import Path
 from statistics import mean, median
 from time import perf_counter_ns
 
 from .experiment_data import DATA_VERSION, SCENARIOS, Dataset, LoggedRequest, generate_dataset, load_dataset
+from .pairwise import fit_pairwise
 from .ranking import (
     DEVICE_SPORT_PREFIX, TIME_SPORT_PREFIX, CardVersion, Opening, RankingRequest, RankingResult,
     load_catalog, rank, score_candidates,
@@ -76,7 +76,8 @@ def _observations(data, periods):
             logs_by_request[log.request_id].add(log)
     sessions = defaultdict(list)
     for logged in data.requests:
-        sessions[logged.ranking.session_id].append(logged)
+        request = logged.ranking
+        sessions[request.user_id or None, request.session_id].append(logged)
     next_request = {}
     repeat_requests = set()
     for requests in sessions.values():
@@ -160,24 +161,8 @@ def _training_pairs(observations):
 def _fit(pairs, feature_set, excluded=(), excluded_prefixes=()):
     feature_pairs = [(getattr(positive, feature_set), getattr(negative, feature_set))
                      for positive, negative in pairs]
-    features = {name for pair in feature_pairs for candidate in pair for name in candidate}
-    names = sorted(name for name in features if name not in excluded
-                   and not name.startswith(excluded_prefixes))
-    differences = [
-        tuple(positive.get(name, 0.0) - negative.get(name, 0.0) for name in names)
-        for positive, negative in feature_pairs
-    ]
-    weights = [0.0] * len(names)
-    for _ in range(EPOCHS):
-        gradient = [0.0] * len(names)
-        for values in differences:
-            margin = sum(weight * value for weight, value in zip(weights, values))
-            factor = 1.0 / (1.0 + exp(max(-700.0, min(700.0, margin))))
-            for index, value in enumerate(values):
-                gradient[index] += factor * value
-        weights = [weight + LEARNING_RATE * (update / len(pairs) - L2 * weight)
-                   for weight, update in zip(weights, gradient)]
-    return dict(zip(names, weights))
+    return fit_pairwise(feature_pairs, epochs=EPOCHS, learning_rate=LEARNING_RATE, l2=L2,
+                        excluded=excluded, excluded_prefixes=excluded_prefixes)
 
 
 def _ranked_ids(row, models):
@@ -203,15 +188,16 @@ def _metrics(rows, method):
 
 
 def _comparison(scored, seed, bootstrap_samples, *, method="context", baseline="base",
-                group="session_id"):
+                empty_unit="sessions"):
     clusters = defaultdict(list)
     for row, scores in scored:
         if method in scores and baseline in scores:
-            clusters[getattr(row.logged.ranking, group)].append(scores[method] - scores[baseline])
+            request = row.logged.ranking
+            key = ("users", request.user_id) if request.user_id else ("sessions", request.session_id)
+            clusters[key].append(scores[method] - scores[baseline])
     groups = [(sum(values), len(values)) for values in clusters.values()]
-    unit = "users" if group == "user_id" else "sessions"
     if not groups:
-        return {unit: 0, "mrr_difference": None, "confidence_interval_95": None}
+        return {empty_unit: 0, "mrr_difference": None, "confidence_interval_95": None}
     rng = random.Random(seed)
     differences = []
     for _ in range(bootstrap_samples):
@@ -219,7 +205,7 @@ def _comparison(scored, seed, bootstrap_samples, *, method="context", baseline="
         differences.append(sum(value for value, _ in sample) / sum(count for _, count in sample))
     bounds = [_percentile(differences, 0.025), _percentile(differences, 0.975)]
     return {
-        unit: len(groups),
+        **Counter(unit for unit, _ in clusters),
         "mrr_difference": sum(value for value, _ in groups) / sum(count for _, count in groups),
         "confidence_interval_95": bounds,
     }
@@ -377,10 +363,10 @@ def _line_comparison(rows, models, line, seed, bootstrap_samples):
         "excluded_without_prior_open": len(rows) - len(eligible),
         "metrics": {method: _metrics(scored, method) for method in ("line", "base", "context")},
         "context_minus_line": _comparison(scored, seed, bootstrap_samples,
-                                          baseline="line", group="user_id"),
+                                          baseline="line", empty_unit="users"),
         "base_minus_line": _comparison(scored, seed, bootstrap_samples,
-                                       method="base", baseline="line", group="user_id"),
-        "context_minus_base": _comparison(scored, seed, bootstrap_samples, group="user_id"),
+                                       method="base", baseline="line", empty_unit="users"),
+        "context_minus_base": _comparison(scored, seed, bootstrap_samples, empty_unit="users"),
     }
 
 
@@ -514,8 +500,13 @@ def main():
         destinations = [path.resolve() for path in (args.output, args.log, args.benchmark) if path]
         if len(set(destinations)) != len(destinations):
             raise ValueError("У отчёта, журнала и замеров должны быть разные пути")
-        if args.input and args.input.resolve() in destinations:
-            raise ValueError("Выходной файл не должен перезаписывать входной журнал")
+        for source in (args.input, args.catalog):
+            if source and any(
+                source.resolve() == destination
+                or (source.exists() and destination.exists() and source.samefile(destination))
+                for destination in destinations
+            ):
+                raise ValueError(f"Выходной файл не должен перезаписывать входной файл {source}")
         workbook = args.input is not None and args.input.suffix.lower() == ".xlsx"
         line = boundaries = None
         if workbook:

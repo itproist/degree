@@ -1,0 +1,238 @@
+{
+  "snapshot_at": "2026-12-16T23:07:50.695142+03:00",
+  "candidate_count": 98,
+  "seed": 42,
+  "choice_probabilities": {
+    "session_tournament": 0.6,
+    "historical_sport": 0.3,
+    "all_events": 0.1
+  },
+  "target_source": "simulated_choice_on_real_fixtures",
+  "weights_source": "синтетический сценарий context",
+  "simulated_prior_bets_on_candidates": 287,
+  "reference_distribution": {
+    "recorded_order": 0,
+    "popularity_distinguishes": 6,
+    "start_time_tiebreak": 0
+  },
+  "model_report": "outputs/project-vkr/report.json",
+  "k": 5,
+  "metrics": {
+    "popularity": {
+      "queries": 6,
+      "hit_rate_at_5": 0.0,
+      "mrr_at_5": 0.0
+    },
+    "history_rule": {
+      "queries": 6,
+      "hit_rate_at_5": 0.5,
+      "mrr_at_5": 0.125
+    },
+    "context_rule": {
+      "queries": 6,
+      "hit_rate_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.3194444444444444
+    },
+    "history_pairwise": {
+      "queries": 6,
+      "hit_rate_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.18611111111111112
+    },
+    "context_pairwise": {
+      "queries": 6,
+      "hit_rate_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.45
+    },
+    "without_time": {
+      "queries": 6,
+      "hit_rate_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.45
+    },
+    "without_device": {
+      "queries": 6,
+      "hit_rate_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.45
+    },
+    "without_actions": {
+      "queries": 6,
+      "hit_rate_at_5": 0.16666666666666666,
+      "mrr_at_5": 0.041666666666666664
+    },
+    "line_or_popularity": {
+      "queries": 6,
+      "hit_rate_at_5": 0.0,
+      "mrr_at_5": 0.0
+    },
+    "history_trees": {
+      "queries": 6,
+      "hit_rate_at_5": 0.16666666666666666,
+      "mrr_at_5": 0.03333333333333333
+    },
+    "context_trees": {
+      "queries": 6,
+      "hit_rate_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.5
+    },
+    "trees_without_time": {
+      "queries": 6,
+      "hit_rate_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.5
+    },
+    "trees_without_device": {
+      "queries": 6,
+      "hit_rate_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.5
+    },
+    "trees_without_actions": {
+      "queries": 6,
+      "hit_rate_at_5": 0.0,
+      "mrr_at_5": 0.0
+    }
+  },
+  "clients": [
+    {
+      "user_id": "client-01",
+      "name": "Антон",
+      "choice_pool": "historical_sport",
+      "event_id": "openliga-83273",
+      "match": "FC Bayern München — SV Werder Bremen",
+      "sport": "Футбол",
+      "positions_at_5": {
+        "popularity": null,
+        "history_rule": 4,
+        "context_rule": null,
+        "history_pairwise": 5,
+        "context_pairwise": null,
+        "without_time": null,
+        "without_device": null,
+        "without_actions": null,
+        "line_or_popularity": null,
+        "history_trees": null,
+        "context_trees": null,
+        "trees_without_time": null,
+        "trees_without_device": null,
+        "trees_without_actions": null
+      }
+    },
+    {
+      "user_id": "client-02",
+      "name": "Марина",
+      "choice_pool": "historical_sport",
+      "event_id": "nhl-2026020562",
+      "match": "Philadelphia Flyers — Detroit Red Wings",
+      "sport": "Хоккей",
+      "positions_at_5": {
+        "popularity": null,
+        "history_rule": null,
+        "context_rule": null,
+        "history_pairwise": 3,
+        "context_pairwise": null,
+        "without_time": null,
+        "without_device": null,
+        "without_actions": null,
+        "line_or_popularity": null,
+        "history_trees": null,
+        "context_trees": null,
+        "trees_without_time": null,
+        "trees_without_device": null,
+        "trees_without_actions": null
+      }
+    },
+    {
+      "user_id": "client-03",
+      "name": "Денис",
+      "choice_pool": "session_tournament",
+      "event_id": "nfl-15-phi-sea",
+      "match": "Philadelphia Eagles — Seattle Seahawks",
+      "sport": "Американский футбол",
+      "positions_at_5": {
+        "popularity": null,
+        "history_rule": null,
+        "context_rule": 3,
+        "history_pairwise": null,
+        "context_pairwise": 1,
+        "without_time": 1,
+        "without_device": 1,
+        "without_actions": null,
+        "line_or_popularity": null,
+        "history_trees": null,
+        "context_trees": 2,
+        "trees_without_time": 2,
+        "trees_without_device": 2,
+        "trees_without_actions": null
+      }
+    },
+    {
+      "user_id": "client-04",
+      "name": "Елена",
+      "choice_pool": "session_tournament",
+      "event_id": "ncaa-wvb-psu-lou",
+      "match": "Penn State — Louisville",
+      "sport": "Волейбол",
+      "positions_at_5": {
+        "popularity": null,
+        "history_rule": 4,
+        "context_rule": 1,
+        "history_pairwise": 4,
+        "context_pairwise": 1,
+        "without_time": 1,
+        "without_device": 1,
+        "without_actions": 4,
+        "line_or_popularity": null,
+        "history_trees": null,
+        "context_trees": 1,
+        "trees_without_time": 1,
+        "trees_without_device": 1,
+        "trees_without_actions": null
+      }
+    },
+    {
+      "user_id": "client-05",
+      "name": "Илья",
+      "choice_pool": "session_tournament",
+      "event_id": "openliga-83273",
+      "match": "FC Bayern München — SV Werder Bremen",
+      "sport": "Футбол",
+      "positions_at_5": {
+        "popularity": null,
+        "history_rule": null,
+        "context_rule": 4,
+        "history_pairwise": null,
+        "context_pairwise": 5,
+        "without_time": 5,
+        "without_device": 5,
+        "without_actions": null,
+        "line_or_popularity": null,
+        "history_trees": 5,
+        "context_trees": 1,
+        "trees_without_time": 1,
+        "trees_without_device": 1,
+        "trees_without_actions": null
+      }
+    },
+    {
+      "user_id": "client-06",
+      "name": "София",
+      "choice_pool": "session_tournament",
+      "event_id": "bbl16-05",
+      "match": "Melbourne Stars — Adelaide Strikers",
+      "sport": "Крикет",
+      "positions_at_5": {
+        "popularity": null,
+        "history_rule": 4,
+        "context_rule": 3,
+        "history_pairwise": 3,
+        "context_pairwise": 2,
+        "without_time": 2,
+        "without_device": 2,
+        "without_actions": null,
+        "line_or_popularity": null,
+        "history_trees": null,
+        "context_trees": 2,
+        "trees_without_time": 2,
+        "trees_without_device": 2,
+        "trees_without_actions": null
+      }
+    }
+  ]
+}

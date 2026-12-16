@@ -1,0 +1,3864 @@
+{
+  "source": "синтетический журнал ставок на реальные матчи",
+  "seed": 42,
+  "periods": {
+    "start": "2026-03-12T21:00:00+00:00",
+    "validation_start": "2026-03-16T21:00:00+00:00",
+    "test_start": "2026-03-20T14:45:00+00:00",
+    "end": "2026-03-23T05:00:00+00:00"
+  },
+  "protocol": {
+    "k": 5,
+    "window_minutes": 30,
+    "min_weekly_bets": 101,
+    "min_sports": 2,
+    "bootstrap_samples": 1000,
+    "max_sampled_alternatives": 8,
+    "epochs": 20,
+    "learning_rate": 0.2,
+    "trees": {
+      "iterations": 24,
+      "depth": 2,
+      "learning_rate": 0.15,
+      "l2": 1.0,
+      "max_bins": 8,
+      "min_leaf": 8
+    }
+  },
+  "cohort_users": 3,
+  "eligible_catalog_events": 47,
+  "query_counts": {
+    "train": {
+      "requests": 28,
+      "no_bet": 3,
+      "available_target": 25,
+      "unavailable_target": 0
+    },
+    "validation": {
+      "requests": 24,
+      "no_bet": 1,
+      "available_target": 23,
+      "unavailable_target": 0
+    },
+    "test": {
+      "requests": 17,
+      "outside_cohort": 2,
+      "available_target": 15,
+      "unavailable_target": 0
+    }
+  },
+  "training_pairs": 140,
+  "validation_grid": [
+    {
+      "half_life_days": 7,
+      "l2": 0.01,
+      "queries": 23,
+      "hit_rate_at_5": 0.2608695652173913,
+      "mrr_at_5": 0.14130434782608695
+    },
+    {
+      "half_life_days": 7,
+      "l2": 0.1,
+      "queries": 23,
+      "hit_rate_at_5": 0.2608695652173913,
+      "mrr_at_5": 0.14130434782608695
+    },
+    {
+      "half_life_days": 30,
+      "l2": 0.01,
+      "queries": 23,
+      "hit_rate_at_5": 0.2608695652173913,
+      "mrr_at_5": 0.14130434782608695
+    },
+    {
+      "half_life_days": 30,
+      "l2": 0.1,
+      "queries": 23,
+      "hit_rate_at_5": 0.2608695652173913,
+      "mrr_at_5": 0.14130434782608695
+    },
+    {
+      "half_life_days": 60,
+      "l2": 0.01,
+      "queries": 23,
+      "hit_rate_at_5": 0.2608695652173913,
+      "mrr_at_5": 0.14130434782608695
+    },
+    {
+      "half_life_days": 60,
+      "l2": 0.1,
+      "queries": 23,
+      "hit_rate_at_5": 0.2608695652173913,
+      "mrr_at_5": 0.14130434782608695
+    }
+  ],
+  "parameters": {
+    "half_life_days": 7,
+    "l2": 0.01
+  },
+  "test_metrics": {
+    "popularity": {
+      "queries": 15,
+      "hit_rate_at_5": 0.13333333333333333,
+      "mrr_at_5": 0.08888888888888889,
+      "recommended_events": 22,
+      "catalog_coverage_at_5": 0.46808510638297873
+    },
+    "history_rule": {
+      "queries": 15,
+      "hit_rate_at_5": 0.3333333333333333,
+      "mrr_at_5": 0.09888888888888889,
+      "recommended_events": 29,
+      "catalog_coverage_at_5": 0.6170212765957447
+    },
+    "context_rule": {
+      "queries": 15,
+      "hit_rate_at_5": 0.4666666666666667,
+      "mrr_at_5": 0.20777777777777778,
+      "recommended_events": 31,
+      "catalog_coverage_at_5": 0.6595744680851063
+    },
+    "line_or_popularity": {
+      "queries": 15,
+      "hit_rate_at_5": 0.13333333333333333,
+      "mrr_at_5": 0.08888888888888889,
+      "recommended_events": 22,
+      "catalog_coverage_at_5": 0.46808510638297873
+    },
+    "history_pairwise": {
+      "queries": 15,
+      "hit_rate_at_5": 0.3333333333333333,
+      "mrr_at_5": 0.16,
+      "recommended_events": 23,
+      "catalog_coverage_at_5": 0.48936170212765956
+    },
+    "context_pairwise": {
+      "queries": 15,
+      "hit_rate_at_5": 0.3333333333333333,
+      "mrr_at_5": 0.08555555555555555,
+      "recommended_events": 21,
+      "catalog_coverage_at_5": 0.44680851063829785
+    },
+    "without_time": {
+      "queries": 15,
+      "hit_rate_at_5": 0.4,
+      "mrr_at_5": 0.12444444444444444,
+      "recommended_events": 20,
+      "catalog_coverage_at_5": 0.425531914893617
+    },
+    "without_device": {
+      "queries": 15,
+      "hit_rate_at_5": 0.3333333333333333,
+      "mrr_at_5": 0.14666666666666667,
+      "recommended_events": 32,
+      "catalog_coverage_at_5": 0.6808510638297872
+    },
+    "without_actions": {
+      "queries": 15,
+      "hit_rate_at_5": 0.3333333333333333,
+      "mrr_at_5": 0.08555555555555555,
+      "recommended_events": 21,
+      "catalog_coverage_at_5": 0.44680851063829785
+    },
+    "history_trees": {
+      "queries": 15,
+      "hit_rate_at_5": 0.26666666666666666,
+      "mrr_at_5": 0.21333333333333335,
+      "recommended_events": 24,
+      "catalog_coverage_at_5": 0.5106382978723404
+    },
+    "context_trees": {
+      "queries": 15,
+      "hit_rate_at_5": 0.2,
+      "mrr_at_5": 0.12222222222222222,
+      "recommended_events": 24,
+      "catalog_coverage_at_5": 0.5106382978723404
+    },
+    "trees_without_time": {
+      "queries": 15,
+      "hit_rate_at_5": 0.2,
+      "mrr_at_5": 0.14666666666666667,
+      "recommended_events": 27,
+      "catalog_coverage_at_5": 0.574468085106383
+    },
+    "trees_without_device": {
+      "queries": 15,
+      "hit_rate_at_5": 0.2,
+      "mrr_at_5": 0.12222222222222222,
+      "recommended_events": 23,
+      "catalog_coverage_at_5": 0.48936170212765956
+    },
+    "trees_without_actions": {
+      "queries": 15,
+      "hit_rate_at_5": 0.2,
+      "mrr_at_5": 0.12222222222222222,
+      "recommended_events": 24,
+      "catalog_coverage_at_5": 0.5106382978723404
+    }
+  },
+  "reference_distribution": {
+    "recorded_order": 0,
+    "popularity_distinguishes": 15,
+    "start_time_tiebreak": 0
+  },
+  "depth_analysis": {
+    "observed_targets": 15,
+    "available_targets": 15,
+    "target_recall": 1.0,
+    "depths": [
+      {
+        "k": 1,
+        "history_hits": 1,
+        "context_hits": 0
+      },
+      {
+        "k": 3,
+        "history_hits": 3,
+        "context_hits": 1
+      },
+      {
+        "k": 5,
+        "history_hits": 5,
+        "context_hits": 5
+      },
+      {
+        "k": 10,
+        "history_hits": 6,
+        "context_hits": 9
+      }
+    ]
+  },
+  "paired_comparisons": {
+    "context_vs_history": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": 0.0,
+      "mrr_difference": -0.07444444444444445,
+      "hit_rate_ci95": [
+        -0.4,
+        0.4
+      ],
+      "mrr_ci95": [
+        -0.13999999999999996,
+        -0.03333333333333334
+      ]
+    },
+    "context_rule_vs_history_rule": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": 0.13333333333333333,
+      "mrr_difference": 0.10888888888888888,
+      "hit_rate_ci95": [
+        0.0,
+        0.4
+      ],
+      "mrr_ci95": [
+        0.0,
+        0.2666666666666667
+      ]
+    },
+    "history_vs_reference": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": 0.2,
+      "mrr_difference": 0.07111111111111111,
+      "hit_rate_ci95": [
+        0.0,
+        0.4
+      ],
+      "mrr_ci95": [
+        0.0,
+        0.13999999999999996
+      ]
+    },
+    "context_vs_reference": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": 0.2,
+      "mrr_difference": -0.0033333333333333327,
+      "hit_rate_ci95": [
+        0.0,
+        0.4
+      ],
+      "mrr_ci95": [
+        -0.03333333333333334,
+        0.023333333333333338
+      ]
+    },
+    "context_vs_without_time": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": -0.06666666666666667,
+      "mrr_difference": -0.03888888888888888,
+      "hit_rate_ci95": [
+        -0.2,
+        0.0
+      ],
+      "mrr_ci95": [
+        -0.1,
+        0.0
+      ]
+    },
+    "context_vs_without_device": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": 0.0,
+      "mrr_difference": -0.061111111111111116,
+      "hit_rate_ci95": [
+        -0.2,
+        0.2
+      ],
+      "mrr_ci95": [
+        -0.13333333333333336,
+        -0.009999999999999998
+      ]
+    },
+    "context_vs_without_actions": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": 0.0,
+      "mrr_difference": 0.0,
+      "hit_rate_ci95": [
+        0.0,
+        0.0
+      ],
+      "mrr_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "trees_context_vs_history": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": -0.06666666666666667,
+      "mrr_difference": -0.09111111111111111,
+      "hit_rate_ci95": [
+        -0.2,
+        0.2
+      ],
+      "mrr_ci95": [
+        -0.3,
+        0.06666666666666668
+      ]
+    },
+    "trees_vs_linear_history": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": -0.06666666666666667,
+      "mrr_difference": 0.05333333333333334,
+      "hit_rate_ci95": [
+        -0.4,
+        0.2
+      ],
+      "mrr_ci95": [
+        -0.13999999999999996,
+        0.2
+      ]
+    },
+    "trees_vs_linear_context": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": -0.13333333333333333,
+      "mrr_difference": 0.03666666666666667,
+      "hit_rate_ci95": [
+        -0.4,
+        0.2
+      ],
+      "mrr_ci95": [
+        -0.06666666666666668,
+        0.2
+      ]
+    },
+    "trees_context_vs_without_time": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": 0.0,
+      "mrr_difference": -0.024444444444444446,
+      "hit_rate_ci95": [
+        0.0,
+        0.0
+      ],
+      "mrr_ci95": [
+        -0.1,
+        0.02666666666666666
+      ]
+    },
+    "trees_context_vs_without_device": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": 0.0,
+      "mrr_difference": 0.0,
+      "hit_rate_ci95": [
+        0.0,
+        0.0
+      ],
+      "mrr_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "trees_context_vs_without_actions": {
+      "users": 3,
+      "queries": 15,
+      "hit_rate_difference": 0.0,
+      "mrr_difference": 0.0,
+      "hit_rate_ci95": [
+        0.0,
+        0.0
+      ],
+      "mrr_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "slices": [
+    {
+      "dimension": "actions",
+      "value": "no",
+      "context": {
+        "queries": 1,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "history": {
+        "queries": 1,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "actions",
+      "value": "yes",
+      "context": {
+        "queries": 14,
+        "hit_rate_at_5": 0.35714285714285715,
+        "mrr_at_5": 0.09166666666666666
+      },
+      "history": {
+        "queries": 14,
+        "hit_rate_at_5": 0.35714285714285715,
+        "mrr_at_5": 0.17142857142857143
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-03-20",
+      "context": {
+        "queries": 3,
+        "hit_rate_at_5": 0.6666666666666666,
+        "mrr_at_5": 0.19444444444444445
+      },
+      "history": {
+        "queries": 3,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-03-21",
+      "context": {
+        "queries": 6,
+        "hit_rate_at_5": 0.16666666666666666,
+        "mrr_at_5": 0.041666666666666664
+      },
+      "history": {
+        "queries": 6,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-03-22",
+      "context": {
+        "queries": 6,
+        "hit_rate_at_5": 0.3333333333333333,
+        "mrr_at_5": 0.075
+      },
+      "history": {
+        "queries": 6,
+        "hit_rate_at_5": 0.8333333333333334,
+        "mrr_at_5": 0.4
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Баскетбол",
+      "context": {
+        "queries": 10,
+        "hit_rate_at_5": 0.2,
+        "mrr_at_5": 0.045
+      },
+      "history": {
+        "queries": 10,
+        "hit_rate_at_5": 0.5,
+        "mrr_at_5": 0.24
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Хоккей",
+      "context": {
+        "queries": 5,
+        "hit_rate_at_5": 0.6,
+        "mrr_at_5": 0.16666666666666666
+      },
+      "history": {
+        "queries": 5,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Баскетбол / НБА",
+      "context": {
+        "queries": 10,
+        "hit_rate_at_5": 0.2,
+        "mrr_at_5": 0.045
+      },
+      "history": {
+        "queries": 10,
+        "hit_rate_at_5": 0.5,
+        "mrr_at_5": 0.24
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Хоккей / НХЛ",
+      "context": {
+        "queries": 5,
+        "hit_rate_at_5": 0.6,
+        "mrr_at_5": 0.16666666666666666
+      },
+      "history": {
+        "queries": 5,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    }
+  ],
+  "tree_slices": [
+    {
+      "dimension": "actions",
+      "value": "no",
+      "context": {
+        "queries": 1,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "history": {
+        "queries": 1,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "actions",
+      "value": "yes",
+      "context": {
+        "queries": 14,
+        "hit_rate_at_5": 0.21428571428571427,
+        "mrr_at_5": 0.13095238095238096
+      },
+      "history": {
+        "queries": 14,
+        "hit_rate_at_5": 0.2857142857142857,
+        "mrr_at_5": 0.22857142857142856
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-03-20",
+      "context": {
+        "queries": 3,
+        "hit_rate_at_5": 0.3333333333333333,
+        "mrr_at_5": 0.3333333333333333
+      },
+      "history": {
+        "queries": 3,
+        "hit_rate_at_5": 0.3333333333333333,
+        "mrr_at_5": 0.3333333333333333
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-03-21",
+      "context": {
+        "queries": 6,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "history": {
+        "queries": 6,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "date_utc",
+      "value": "2026-03-22",
+      "context": {
+        "queries": 6,
+        "hit_rate_at_5": 0.3333333333333333,
+        "mrr_at_5": 0.1388888888888889
+      },
+      "history": {
+        "queries": 6,
+        "hit_rate_at_5": 0.5,
+        "mrr_at_5": 0.3666666666666667
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Баскетбол",
+      "context": {
+        "queries": 10,
+        "hit_rate_at_5": 0.3,
+        "mrr_at_5": 0.18333333333333332
+      },
+      "history": {
+        "queries": 10,
+        "hit_rate_at_5": 0.4,
+        "mrr_at_5": 0.32
+      }
+    },
+    {
+      "dimension": "sport",
+      "value": "Хоккей",
+      "context": {
+        "queries": 5,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "history": {
+        "queries": 5,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Баскетбол / НБА",
+      "context": {
+        "queries": 10,
+        "hit_rate_at_5": 0.3,
+        "mrr_at_5": 0.18333333333333332
+      },
+      "history": {
+        "queries": 10,
+        "hit_rate_at_5": 0.4,
+        "mrr_at_5": 0.32
+      }
+    },
+    {
+      "dimension": "tournament",
+      "value": "Хоккей / НХЛ",
+      "context": {
+        "queries": 5,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "history": {
+        "queries": 5,
+        "hit_rate_at_5": 0.0,
+        "mrr_at_5": 0.0
+      }
+    }
+  ],
+  "tree_examples": {
+    "improved": {
+      "request": "R-22-2-3",
+      "target": "Sacramento Kings — Brooklyn Nets",
+      "target_top_5_positions": {
+        "popularity": 3,
+        "history_rule": 2,
+        "context_rule": 2,
+        "line_or_popularity": 3,
+        "history_pairwise": 2,
+        "context_pairwise": 5,
+        "without_time": 5,
+        "without_device": 2,
+        "without_actions": 5,
+        "history_trees": null,
+        "context_trees": 3,
+        "trees_without_time": 5,
+        "trees_without_device": 3,
+        "trees_without_actions": 3
+      },
+      "top_5": {
+        "popularity": [
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 1.791759469228055
+          },
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 1.3862943611198906
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 1.3862943611198906
+          },
+          {
+            "title": "New York Knicks — Washington Wizards",
+            "score": 1.3862943611198906
+          },
+          {
+            "title": "Boston Celtics — Minnesota Timberwolves",
+            "score": 1.3862943611198906
+          }
+        ],
+        "history_rule": [
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 9.55558742600892
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 9.262777124367346
+          },
+          {
+            "title": "New York Knicks — Washington Wizards",
+            "score": 9.253619615209837
+          },
+          {
+            "title": "Boston Celtics — Minnesota Timberwolves",
+            "score": 9.251302655061552
+          },
+          {
+            "title": "Phoenix Suns — Toronto Raptors",
+            "score": 9.247416141264429
+          }
+        ],
+        "context_rule": [
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 11.575148854279483
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 11.28233855263791
+          },
+          {
+            "title": "New York Knicks — Washington Wizards",
+            "score": 11.2731810434804
+          },
+          {
+            "title": "Boston Celtics — Minnesota Timberwolves",
+            "score": 11.270864083332114
+          },
+          {
+            "title": "Phoenix Suns — Toronto Raptors",
+            "score": 11.26697756953499
+          }
+        ],
+        "line_or_popularity": [
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 1.791759469228055
+          },
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 1.3862943611198906
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 1.3862943611198906
+          },
+          {
+            "title": "New York Knicks — Washington Wizards",
+            "score": 1.3862943611198906
+          },
+          {
+            "title": "Boston Celtics — Minnesota Timberwolves",
+            "score": 1.3862943611198906
+          }
+        ],
+        "history_pairwise": [
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 0.4991040670037868
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 0.4392604373321008
+          },
+          {
+            "title": "New York Knicks — Washington Wizards",
+            "score": 0.43908235715370236
+          },
+          {
+            "title": "Boston Celtics — Minnesota Timberwolves",
+            "score": 0.43903730072302327
+          },
+          {
+            "title": "Phoenix Suns — Toronto Raptors",
+            "score": 0.43896172219414215
+          }
+        ],
+        "context_pairwise": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.55373289515212
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.5139844451435891
+          },
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 0.49878970850706117
+          },
+          {
+            "title": "Calgary Flames — Tampa Bay Lightning",
+            "score": 0.4592388191666222
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 0.44396517340180686
+          }
+        ],
+        "without_time": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.5035095524870444
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.4613095291470555
+          },
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 0.43746211834430215
+          },
+          {
+            "title": "Calgary Flames — Tampa Bay Lightning",
+            "score": 0.40310291111236524
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 0.3791769430898298
+          }
+        ],
+        "without_device": [
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 0.544466451351774
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 0.48854173830468844
+          },
+          {
+            "title": "New York Knicks — Washington Wizards",
+            "score": 0.4883628004503622
+          },
+          {
+            "title": "Boston Celtics — Minnesota Timberwolves",
+            "score": 0.4883175270173399
+          },
+          {
+            "title": "Phoenix Suns — Toronto Raptors",
+            "score": 0.48824158448452826
+          }
+        ],
+        "without_actions": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.5542719562010906
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.5145361087814543
+          },
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 0.48678267531660446
+          },
+          {
+            "title": "Calgary Flames — Tampa Bay Lightning",
+            "score": 0.4598082631532434
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 0.4319759194477149
+          }
+        ],
+        "history_trees": [
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 0.15946891966494603
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.11656864980637535
+          },
+          {
+            "title": "New York Knicks — Washington Wizards",
+            "score": 0.02798030339574246
+          },
+          {
+            "title": "Boston Celtics — Minnesota Timberwolves",
+            "score": 0.02798030339574246
+          },
+          {
+            "title": "Phoenix Suns — Toronto Raptors",
+            "score": 0.02798030339574246
+          }
+        ],
+        "context_trees": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "New York Knicks — Washington Wizards",
+            "score": 0.1132751814461953
+          }
+        ],
+        "trees_without_time": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.003396472495621203
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.003396472495621203
+          },
+          {
+            "title": "Calgary Flames — Tampa Bay Lightning",
+            "score": 0.003396472495621203
+          },
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": -0.0018426311292368735
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": -0.08962294603442528
+          }
+        ],
+        "trees_without_device": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.063476818588602
+          },
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 0.063476818588602
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 0.063476818588602
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.063476818588602
+          },
+          {
+            "title": "New York Knicks — Washington Wizards",
+            "score": 0.063476818588602
+          }
+        ],
+        "trees_without_actions": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "New York Knicks — Washington Wizards",
+            "score": 0.1132751814461953
+          }
+        ]
+      }
+    },
+    "worsened": {
+      "request": "R-22-1-2",
+      "target": "Sacramento Kings — Brooklyn Nets",
+      "target_top_5_positions": {
+        "popularity": null,
+        "history_rule": null,
+        "context_rule": null,
+        "line_or_popularity": null,
+        "history_pairwise": null,
+        "context_pairwise": null,
+        "without_time": null,
+        "without_device": null,
+        "without_actions": null,
+        "history_trees": 1,
+        "context_trees": null,
+        "trees_without_time": null,
+        "trees_without_device": null,
+        "trees_without_actions": null
+      },
+      "top_5": {
+        "popularity": [
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 1.3862943611198906
+          },
+          {
+            "title": "1. FSV Mainz 05 — Eintracht Frankfurt",
+            "score": 1.0986122886681098
+          },
+          {
+            "title": "FC St. Pauli — SC Freiburg",
+            "score": 1.0986122886681098
+          },
+          {
+            "title": "FC Augsburg — VfB Stuttgart",
+            "score": 1.0986122886681098
+          },
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 1.0986122886681098
+          }
+        ],
+        "history_rule": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 8.387534838024044
+          },
+          {
+            "title": "New York Rangers — Winnipeg Jets",
+            "score": 8.11330516809521
+          },
+          {
+            "title": "Washington Capitals — Colorado Avalanche",
+            "score": 8.111251498872866
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 8.096768432919212
+          },
+          {
+            "title": "Calgary Flames — Tampa Bay Lightning",
+            "score": 8.095565497757416
+          }
+        ],
+        "context_rule": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 10.714118867846901
+          },
+          {
+            "title": "New York Rangers — Winnipeg Jets",
+            "score": 10.439889197918067
+          },
+          {
+            "title": "Washington Capitals — Colorado Avalanche",
+            "score": 10.437835528695723
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 10.423352462742068
+          },
+          {
+            "title": "Calgary Flames — Tampa Bay Lightning",
+            "score": 10.422149527580274
+          }
+        ],
+        "line_or_popularity": [
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 1.3862943611198906
+          },
+          {
+            "title": "1. FSV Mainz 05 — Eintracht Frankfurt",
+            "score": 1.0986122886681098
+          },
+          {
+            "title": "FC St. Pauli — SC Freiburg",
+            "score": 1.0986122886681098
+          },
+          {
+            "title": "FC Augsburg — VfB Stuttgart",
+            "score": 1.0986122886681098
+          },
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 1.0986122886681098
+          }
+        ],
+        "history_pairwise": [
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 0.3886925882646458
+          },
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.37796178180975354
+          },
+          {
+            "title": "1. FSV Mainz 05 — Eintracht Frankfurt",
+            "score": 0.3510943465626123
+          },
+          {
+            "title": "FC St. Pauli — SC Freiburg",
+            "score": 0.35089936305177233
+          },
+          {
+            "title": "FC Augsburg — VfB Stuttgart",
+            "score": 0.3507765956560583
+          }
+        ],
+        "context_pairwise": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.5727947242200743
+          },
+          {
+            "title": "New York Rangers — Winnipeg Jets",
+            "score": 0.5183336979188778
+          },
+          {
+            "title": "Washington Capitals — Colorado Avalanche",
+            "score": 0.5182935202298473
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.5180101756124361
+          },
+          {
+            "title": "Calgary Flames — Tampa Bay Lightning",
+            "score": 0.517986641562099
+          }
+        ],
+        "without_time": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.44596563669388184
+          },
+          {
+            "title": "New York Rangers — Winnipeg Jets",
+            "score": 0.38804234911492785
+          },
+          {
+            "title": "Washington Capitals — Colorado Avalanche",
+            "score": 0.38800235060504684
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.3877202696105264
+          },
+          {
+            "title": "Calgary Flames — Tampa Bay Lightning",
+            "score": 0.3876968405142378
+          }
+        ],
+        "without_device": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.5336509942684742
+          },
+          {
+            "title": "New York Rangers — Winnipeg Jets",
+            "score": 0.4780893470194694
+          },
+          {
+            "title": "Washington Capitals — Colorado Avalanche",
+            "score": 0.4780492182947451
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.4777662189877024
+          },
+          {
+            "title": "Calgary Flames — Tampa Bay Lightning",
+            "score": 0.47774271361816983
+          }
+        ],
+        "without_actions": [
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.5577894339088783
+          },
+          {
+            "title": "New York Rangers — Winnipeg Jets",
+            "score": 0.5033461919684724
+          },
+          {
+            "title": "Washington Capitals — Colorado Avalanche",
+            "score": 0.5033060137130523
+          },
+          {
+            "title": "New York Islanders — Columbus Blue Jackets",
+            "score": 0.5030226651012992
+          },
+          {
+            "title": "Calgary Flames — Tampa Bay Lightning",
+            "score": 0.5029991307191998
+          }
+        ],
+        "history_trees": [
+          {
+            "title": "Sacramento Kings — Brooklyn Nets",
+            "score": 0.432948678107458
+          },
+          {
+            "title": "FC St. Pauli — SC Freiburg",
+            "score": 0.02798030339574246
+          },
+          {
+            "title": "FC Augsburg — VfB Stuttgart",
+            "score": 0.02798030339574246
+          },
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.02798030339574246
+          },
+          {
+            "title": "Denver Nuggets — Portland Trail Blazers",
+            "score": 0.02798030339574246
+          }
+        ],
+        "context_trees": [
+          {
+            "title": "1. FSV Mainz 05 — Eintracht Frankfurt",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "New York Rangers — Winnipeg Jets",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "Washington Capitals — Colorado Avalanche",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "FC St. Pauli — SC Freiburg",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "FC Augsburg — VfB Stuttgart",
+            "score": 0.1132751814461953
+          }
+        ],
+        "trees_without_time": [
+          {
+            "title": "1. FSV Mainz 05 — Eintracht Frankfurt",
+            "score": -0.08962294603442528
+          },
+          {
+            "title": "New York Rangers — Winnipeg Jets",
+            "score": -0.08962294603442528
+          },
+          {
+            "title": "Washington Capitals — Colorado Avalanche",
+            "score": -0.08962294603442528
+          },
+          {
+            "title": "FC St. Pauli — SC Freiburg",
+            "score": -0.08962294603442528
+          },
+          {
+            "title": "FC Augsburg — VfB Stuttgart",
+            "score": -0.08962294603442528
+          }
+        ],
+        "trees_without_device": [
+          {
+            "title": "1. FSV Mainz 05 — Eintracht Frankfurt",
+            "score": 0.063476818588602
+          },
+          {
+            "title": "FC St. Pauli — SC Freiburg",
+            "score": 0.063476818588602
+          },
+          {
+            "title": "FC Augsburg — VfB Stuttgart",
+            "score": 0.063476818588602
+          },
+          {
+            "title": "Chicago Blackhawks — Nashville Predators",
+            "score": 0.063476818588602
+          },
+          {
+            "title": "New York Rangers — Winnipeg Jets",
+            "score": 0.01028568043986265
+          }
+        ],
+        "trees_without_actions": [
+          {
+            "title": "1. FSV Mainz 05 — Eintracht Frankfurt",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "New York Rangers — Winnipeg Jets",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "Washington Capitals — Colorado Avalanche",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "FC St. Pauli — SC Freiburg",
+            "score": 0.1132751814461953
+          },
+          {
+            "title": "FC Augsburg — VfB Stuttgart",
+            "score": 0.1132751814461953
+          }
+        ]
+      }
+    }
+  },
+  "example": {
+    "request": "R-20-2-2",
+    "target": "Washington Capitals — New Jersey Devils",
+    "target_top_5_positions": {
+      "popularity": null,
+      "history_rule": null,
+      "context_rule": 3,
+      "line_or_popularity": null,
+      "history_pairwise": null,
+      "context_pairwise": 3,
+      "without_time": 3,
+      "without_device": 4,
+      "without_actions": 3,
+      "history_trees": null,
+      "context_trees": null,
+      "trees_without_time": null,
+      "trees_without_device": null,
+      "trees_without_actions": null
+    },
+    "top_5": {
+      "popularity": [
+        {
+          "title": "Houston Rockets — Atlanta Hawks",
+          "score": 1.3862943611198906
+        },
+        {
+          "title": "FC Bayern München — 1. FC Union Berlin",
+          "score": 1.3862943611198906
+        },
+        {
+          "title": "RB Leipzig — TSG Hoffenheim",
+          "score": 1.0986122886681098
+        },
+        {
+          "title": "Calgary Flames — Florida Panthers",
+          "score": 1.0986122886681098
+        },
+        {
+          "title": "VfL Wolfsburg — SV Werder Bremen",
+          "score": 1.0986122886681098
+        }
+      ],
+      "history_rule": [
+        {
+          "title": "FC Bayern München — 1. FC Union Berlin",
+          "score": 8.158744549423822
+        },
+        {
+          "title": "RB Leipzig — TSG Hoffenheim",
+          "score": 8.021833772076432
+        },
+        {
+          "title": "VfL Wolfsburg — SV Werder Bremen",
+          "score": 7.957367098707577
+        },
+        {
+          "title": "Borussia Dortmund — Hamburger SV",
+          "score": 7.95584550332421
+        },
+        {
+          "title": "Calgary Flames — Florida Panthers",
+          "score": 7.703156199345293
+        }
+      ],
+      "context_rule": [
+        {
+          "title": "Calgary Flames — Florida Panthers",
+          "score": 9.962183486219686
+        },
+        {
+          "title": "Toronto Maple Leafs — Carolina Hurricanes",
+          "score": 9.687053422693534
+        },
+        {
+          "title": "Washington Capitals — New Jersey Devils",
+          "score": 9.687053422693534
+        },
+        {
+          "title": "Pittsburgh Penguins — Winnipeg Jets",
+          "score": 9.658155984814107
+        },
+        {
+          "title": "Nashville Predators — Vegas Golden Knights",
+          "score": 9.657707443321526
+        }
+      ],
+      "line_or_popularity": [
+        {
+          "title": "Houston Rockets — Atlanta Hawks",
+          "score": 1.3862943611198906
+        },
+        {
+          "title": "FC Bayern München — 1. FC Union Berlin",
+          "score": 1.3862943611198906
+        },
+        {
+          "title": "RB Leipzig — TSG Hoffenheim",
+          "score": 1.0986122886681098
+        },
+        {
+          "title": "Calgary Flames — Florida Panthers",
+          "score": 1.0986122886681098
+        },
+        {
+          "title": "VfL Wolfsburg — SV Werder Bremen",
+          "score": 1.0986122886681098
+        }
+      ],
+      "history_pairwise": [
+        {
+          "title": "FC Bayern München — 1. FC Union Berlin",
+          "score": 0.39770243454317195
+        },
+        {
+          "title": "Houston Rockets — Atlanta Hawks",
+          "score": 0.3845548523986317
+        },
+        {
+          "title": "Calgary Flames — Florida Panthers",
+          "score": 0.35846179578470666
+        },
+        {
+          "title": "RB Leipzig — TSG Hoffenheim",
+          "score": 0.3566203113596833
+        },
+        {
+          "title": "VfL Wolfsburg — SV Werder Bremen",
+          "score": 0.3553666695126682
+        }
+      ],
+      "context_pairwise": [
+        {
+          "title": "Calgary Flames — Florida Panthers",
+          "score": 0.5677076190067478
+        },
+        {
+          "title": "Toronto Maple Leafs — Carolina Hurricanes",
+          "score": 0.5132289775348293
+        },
+        {
+          "title": "Washington Capitals — New Jersey Devils",
+          "score": 0.5132289775348293
+        },
+        {
+          "title": "Pittsburgh Penguins — Winnipeg Jets",
+          "score": 0.5126636322200795
+        },
+        {
+          "title": "Nashville Predators — Vegas Golden Knights",
+          "score": 0.5126548570188884
+        }
+      ],
+      "without_time": [
+        {
+          "title": "Calgary Flames — Florida Panthers",
+          "score": 0.512218284879721
+        },
+        {
+          "title": "Toronto Maple Leafs — Carolina Hurricanes",
+          "score": 0.4542774606878561
+        },
+        {
+          "title": "Washington Capitals — New Jersey Devils",
+          "score": 0.4542774606878561
+        },
+        {
+          "title": "Pittsburgh Penguins — Winnipeg Jets",
+          "score": 0.4537146366254508
+        },
+        {
+          "title": "Nashville Predators — Vegas Golden Knights",
+          "score": 0.4537059005587426
+        }
+      ],
+      "without_device": [
+        {
+          "title": "Calgary Flames — Florida Panthers",
+          "score": 0.45315092440155447
+        },
+        {
+          "title": "Houston Rockets — Atlanta Hawks",
+          "score": 0.41365972491014213
+        },
+        {
+          "title": "Toronto Maple Leafs — Carolina Hurricanes",
+          "score": 0.3975716834493296
+        },
+        {
+          "title": "Washington Capitals — New Jersey Devils",
+          "score": 0.3975716834493296
+        },
+        {
+          "title": "Pittsburgh Penguins — Winnipeg Jets",
+          "score": 0.39700702711748953
+        }
+      ],
+      "without_actions": [
+        {
+          "title": "Calgary Flames — Florida Panthers",
+          "score": 0.5532130895319516
+        },
+        {
+          "title": "Toronto Maple Leafs — Carolina Hurricanes",
+          "score": 0.49875223217250064
+        },
+        {
+          "title": "Washington Capitals — New Jersey Devils",
+          "score": 0.49875223217250064
+        },
+        {
+          "title": "Pittsburgh Penguins — Winnipeg Jets",
+          "score": 0.4981868788880124
+        },
+        {
+          "title": "Nashville Predators — Vegas Golden Knights",
+          "score": 0.4981781035631162
+        }
+      ],
+      "history_trees": [
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 1.2578744835422226
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 1.2578744835422226
+        },
+        {
+          "title": "Chicago Blackhawks — Colorado Avalanche",
+          "score": 0.432948678107458
+        },
+        {
+          "title": "1. FC Heidenheim 1846 — Bayer 04 Leverkusen",
+          "score": 0.432948678107458
+        },
+        {
+          "title": "1. FC Köln — Borussia Mönchengladbach",
+          "score": 0.432948678107458
+        }
+      ],
+      "context_trees": [
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 0.8289552167660256
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 0.8289552167660256
+        },
+        {
+          "title": "Chicago Blackhawks — Colorado Avalanche",
+          "score": 0.4477402742368233
+        },
+        {
+          "title": "1. FC Heidenheim 1846 — Bayer 04 Leverkusen",
+          "score": 0.18570370306438166
+        },
+        {
+          "title": "1. FC Köln — Borussia Mönchengladbach",
+          "score": 0.18570370306438166
+        }
+      ],
+      "trees_without_time": [
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 1.3450791260568546
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 1.3450791260568546
+        },
+        {
+          "title": "Chicago Blackhawks — Colorado Avalanche",
+          "score": 0.4528641688547721
+        },
+        {
+          "title": "1. FC Heidenheim 1846 — Bayer 04 Leverkusen",
+          "score": 0.19614243730613812
+        },
+        {
+          "title": "1. FC Köln — Borussia Mönchengladbach",
+          "score": 0.19614243730613812
+        }
+      ],
+      "trees_without_device": [
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 0.7966315046158576
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 0.7966315046158576
+        },
+        {
+          "title": "Chicago Blackhawks — Colorado Avalanche",
+          "score": 0.346237757888544
+        },
+        {
+          "title": "1. FC Heidenheim 1846 — Bayer 04 Leverkusen",
+          "score": 0.346237757888544
+        },
+        {
+          "title": "1. FC Köln — Borussia Mönchengladbach",
+          "score": 0.346237757888544
+        }
+      ],
+      "trees_without_actions": [
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 0.8289552167660256
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 0.8289552167660256
+        },
+        {
+          "title": "Chicago Blackhawks — Colorado Avalanche",
+          "score": 0.4477402742368233
+        },
+        {
+          "title": "1. FC Heidenheim 1846 — Bayer 04 Leverkusen",
+          "score": 0.18570370306438166
+        },
+        {
+          "title": "1. FC Köln — Borussia Mönchengladbach",
+          "score": 0.18570370306438166
+        }
+      ]
+    }
+  },
+  "worse_example": {
+    "request": "R-22-2-2",
+    "target": "Denver Nuggets — Portland Trail Blazers",
+    "target_top_5_positions": {
+      "popularity": 1,
+      "history_rule": 4,
+      "context_rule": 1,
+      "line_or_popularity": 1,
+      "history_pairwise": 1,
+      "context_pairwise": 4,
+      "without_time": 4,
+      "without_device": 1,
+      "without_actions": 4,
+      "history_trees": 1,
+      "context_trees": 2,
+      "trees_without_time": 1,
+      "trees_without_device": 2,
+      "trees_without_actions": 2
+    },
+    "top_5": {
+      "popularity": [
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 1.6094379124341003
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 1.6094379124341003
+        },
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 1.3862943611198906
+        },
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": 1.0986122886681098
+        },
+        {
+          "title": "Sacramento Kings — Brooklyn Nets",
+          "score": 1.0986122886681098
+        }
+      ],
+      "history_rule": [
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": 8.545936779044185
+        },
+        {
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "score": 8.49789888248134
+        },
+        {
+          "title": "Calgary Flames — Tampa Bay Lightning",
+          "score": 8.20922654089993
+        },
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 7.782831877340568
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 7.759075903978053
+        }
+      ],
+      "context_rule": [
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 9.91433928438994
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 9.890583311027424
+        },
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 9.740466212577951
+        },
+        {
+          "title": "Sacramento Kings — Brooklyn Nets",
+          "score": 9.54803118260812
+        },
+        {
+          "title": "Boston Celtics — Minnesota Timberwolves",
+          "score": 9.536819081844556
+        }
+      ],
+      "line_or_popularity": [
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 1.6094379124341003
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 1.6094379124341003
+        },
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 1.3862943611198906
+        },
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": 1.0986122886681098
+        },
+        {
+          "title": "Sacramento Kings — Brooklyn Nets",
+          "score": 1.0986122886681098
+        }
+      ],
+      "history_pairwise": [
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 0.42552474477161967
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 0.4250627776688125
+        },
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 0.39234290684395945
+        },
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": 0.38190621836191724
+        },
+        {
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "score": 0.38097205634879155
+        }
+      ],
+      "context_pairwise": [
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": 0.5673091028872647
+        },
+        {
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "score": 0.5663692963941924
+        },
+        {
+          "title": "Calgary Flames — Tampa Bay Lightning",
+          "score": 0.511625715743876
+        },
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 0.42339509906555467
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 0.42293034062247553
+        }
+      ],
+      "without_time": [
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": 0.5230585564962137
+        },
+        {
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "score": 0.5221229412279772
+        },
+        {
+          "title": "Calgary Flames — Tampa Bay Lightning",
+          "score": 0.46391835939846005
+        },
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 0.3667741187394632
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 0.3663114329646872
+        }
+      ],
+      "without_device": [
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 0.46729079457598444
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 0.466826602531204
+        },
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": 0.4535919942715311
+        },
+        {
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "score": 0.4526533331149378
+        },
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 0.43626450002404543
+        }
+      ],
+      "without_actions": [
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": 0.568127824166366
+        },
+        {
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "score": 0.5671880044247326
+        },
+        {
+          "title": "Calgary Flames — Tampa Bay Lightning",
+          "score": 0.5124622041520054
+        },
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 0.4102255860596253
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 0.40976082106479245
+        }
+      ],
+      "history_trees": [
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 0.15946891966494603
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": 0.15946891966494603
+        },
+        {
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "score": 0.02798030339574246
+        },
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 0.02798030339574246
+        },
+        {
+          "title": "Boston Celtics — Minnesota Timberwolves",
+          "score": 0.02798030339574246
+        }
+      ],
+      "context_trees": [
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": 0.1132751814461953
+        },
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 0.1132751814461953
+        },
+        {
+          "title": "Sacramento Kings — Brooklyn Nets",
+          "score": 0.1132751814461953
+        },
+        {
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "score": 0.1132751814461953
+        },
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 0.1132751814461953
+        }
+      ],
+      "trees_without_time": [
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": -0.0018426311292368735
+        },
+        {
+          "title": "Phoenix Suns — Toronto Raptors",
+          "score": -0.0018426311292368735
+        },
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": -0.08962294603442528
+        },
+        {
+          "title": "Sacramento Kings — Brooklyn Nets",
+          "score": -0.08962294603442528
+        },
+        {
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "score": -0.08962294603442528
+        }
+      ],
+      "trees_without_device": [
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": 0.063476818588602
+        },
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 0.063476818588602
+        },
+        {
+          "title": "Sacramento Kings — Brooklyn Nets",
+          "score": 0.063476818588602
+        },
+        {
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "score": 0.063476818588602
+        },
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 0.063476818588602
+        }
+      ],
+      "trees_without_actions": [
+        {
+          "title": "Chicago Blackhawks — Nashville Predators",
+          "score": 0.1132751814461953
+        },
+        {
+          "title": "Denver Nuggets — Portland Trail Blazers",
+          "score": 0.1132751814461953
+        },
+        {
+          "title": "Sacramento Kings — Brooklyn Nets",
+          "score": 0.1132751814461953
+        },
+        {
+          "title": "New York Islanders — Columbus Blue Jackets",
+          "score": 0.1132751814461953
+        },
+        {
+          "title": "New York Knicks — Washington Wizards",
+          "score": 0.1132751814461953
+        }
+      ]
+    }
+  },
+  "models": {
+    "popularity": [
+      "base_features",
+      {
+        "popularity": 1.0
+      }
+    ],
+    "history_rule": [
+      "base_features",
+      {
+        "popularity": 0.7,
+        "sport_history": 0.9,
+        "tournament_history": 1.2,
+        "near_start": 0.3
+      }
+    ],
+    "context_rule": [
+      "context_features",
+      {
+        "popularity": 0.7,
+        "sport_history": 0.9,
+        "tournament_history": 1.2,
+        "near_start": 0.3,
+        "session_sport": 1.0,
+        "session_tournament": 2.0,
+        "hour_affinity": 0.6,
+        "weekday_affinity": 0.4
+      }
+    ],
+    "line_or_popularity": null,
+    "history_pairwise": [
+      "base_features",
+      {
+        "near_start": 0.005833906644331858,
+        "popularity": 0.1471616380878227,
+        "sport_history": -0.016267949918330474,
+        "tournament_history": 0.07595229802303295
+      }
+    ],
+    "context_pairwise": [
+      "context_features",
+      {
+        "device_sport:desktop:Баскетбол": -0.09586920244914704,
+        "device_sport:desktop:Футбол": 0.04325197348112835,
+        "device_sport:desktop:Хоккей": 0.0526172289680187,
+        "device_sport:mobile:Баскетбол": -0.03828160904877723,
+        "device_sport:mobile:Футбол": -0.08947246459690979,
+        "device_sport:mobile:Хоккей": 0.127754073645687,
+        "device_sport:tablet:Футбол": 0.0,
+        "hour_affinity": -0.036039310479600434,
+        "hour_sport:1:Баскетбол": -0.16125066977048852,
+        "hour_sport:1:Футбол": 0.031681028935386206,
+        "hour_sport:1:Хоккей": 0.12956964083510236,
+        "hour_sport:3:Баскетбол": 0.02709985827256425,
+        "hour_sport:3:Футбол": -0.07790152005116763,
+        "hour_sport:3:Хоккей": 0.050801661778603374,
+        "near_start": 0.005869156813576507,
+        "popularity": 0.1347804240784975,
+        "session_sport": 0.011745812284545765,
+        "session_tournament": 0.011745812284545765,
+        "sport_history": -0.00278071337622255,
+        "tournament_history": 0.07061354074666183,
+        "weekday_affinity": 0.07364215839285475,
+        "weekday_sport:0:Баскетбол": -0.1341508114979243,
+        "weekday_sport:0:Футбол": -0.046220491115781435,
+        "weekday_sport:0:Хоккей": 0.18037130261370568,
+        "weekday_sport:4:Футбол": 0.0,
+        "weekday_sport:5:Футбол": 0.0,
+        "weekday_sport:6:Футбол": 0.0
+      }
+    ],
+    "without_time": [
+      "context_features",
+      {
+        "device_sport:desktop:Баскетбол": -0.10862206513194535,
+        "device_sport:desktop:Футбол": 0.042083107191846325,
+        "device_sport:desktop:Хоккей": 0.06653895794009901,
+        "device_sport:mobile:Баскетбол": -0.05791858720468379,
+        "device_sport:mobile:Футбол": -0.09417962394087906,
+        "device_sport:mobile:Хоккей": 0.15209821114556288,
+        "device_sport:tablet:Футбол": 0.0,
+        "near_start": 0.0058429823234191925,
+        "popularity": 0.14331734620094508,
+        "session_sport": 0.009196076818225943,
+        "session_tournament": 0.009196076818225943,
+        "sport_history": -0.016153379819225815,
+        "tournament_history": 0.07400078494153359
+      }
+    ],
+    "without_device": [
+      "context_features",
+      {
+        "hour_affinity": -0.03694723218429566,
+        "hour_sport:1:Баскетбол": -0.1678457837726204,
+        "hour_sport:1:Футбол": 0.03269257072417772,
+        "hour_sport:1:Хоккей": 0.13515321304844272,
+        "hour_sport:3:Баскетбол": 0.023945300184883445,
+        "hour_sport:3:Футбол": -0.08001302510035556,
+        "hour_sport:3:Хоккей": 0.05606772491547212,
+        "near_start": 0.005862004107727847,
+        "popularity": 0.137494325069811,
+        "session_sport": 0.01133071012259858,
+        "session_tournament": 0.01133071012259858,
+        "sport_history": -0.002622283875718188,
+        "tournament_history": 0.07209904555632689,
+        "weekday_affinity": 0.07562565110062078,
+        "weekday_sport:0:Баскетбол": -0.14390048358773697,
+        "weekday_sport:0:Футбол": -0.047320454376177844,
+        "weekday_sport:0:Хоккей": 0.1912209379639148,
+        "weekday_sport:4:Футбол": 0.0,
+        "weekday_sport:5:Футбол": 0.0,
+        "weekday_sport:6:Футбол": 0.0
+      }
+    ],
+    "without_actions": [
+      "context_features",
+      {
+        "device_sport:desktop:Баскетбол": -0.09586615730100795,
+        "device_sport:desktop:Футбол": 0.04334017522906834,
+        "device_sport:desktop:Хоккей": 0.05252598207193961,
+        "device_sport:mobile:Баскетбол": -0.038149681037336396,
+        "device_sport:mobile:Футбол": -0.08955082809276087,
+        "device_sport:mobile:Хоккей": 0.12770050913009728,
+        "device_sport:tablet:Футбол": 0.0,
+        "hour_affinity": -0.03605690043989563,
+        "hour_sport:1:Баскетбол": -0.16125416738347254,
+        "hour_sport:1:Футбол": 0.031767091662271166,
+        "hour_sport:1:Хоккей": 0.12948707572120138,
+        "hour_sport:3:Баскетбол": 0.02723832904512819,
+        "hour_sport:3:Футбол": -0.0779777445259637,
+        "hour_sport:3:Хоккей": 0.05073941548083551,
+        "near_start": 0.00586923955176081,
+        "popularity": 0.13473656897495773,
+        "sport_history": -0.0025876305240209473,
+        "tournament_history": 0.07068948717168631,
+        "weekday_affinity": 0.07370940909603221,
+        "weekday_sport:0:Баскетбол": -0.13401583833834435,
+        "weekday_sport:0:Футбол": -0.04621065286369253,
+        "weekday_sport:0:Хоккей": 0.18022649120203685,
+        "weekday_sport:4:Футбол": 0.0,
+        "weekday_sport:5:Футбол": 0.0,
+        "weekday_sport:6:Футбол": 0.0
+      }
+    ],
+    "history_trees": {
+      "kind": "pairlogit_trees",
+      "features": "base_features",
+      "learning_rate": 0.15,
+      "trees": [
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.8923076923076924,
+            0.6
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            1.1627906976744187,
+            -0.10810810810810811
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.27027721080669437,
+            -0.8265157094615581
+          ],
+          [
+            "popularity",
+            0.6931471805599453,
+            0.5274209320281432,
+            0.09687823413951316
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.7404705759593581,
+            0.4593737831450009
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.969177125094683,
+            -0.07885766187507562
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.6589261919299326,
+            0.4078200976414415
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.8629338708201741,
+            -0.06784431658559739
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.5924220538600797,
+            0.3641121647178146
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.7776776262945966,
+            -0.0584365707111136
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.5368821484623642,
+            0.3265694297625991
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.7069533310827486,
+            -0.050339150574689476
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.48964579523304574,
+            0.29399275624754534
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.4603879014854907,
+            -0.12402207268181346
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.049576138603580754,
+            -1.3656801930538394
+          ],
+          [
+            "sport_history",
+            2.7093176918878132,
+            -0.013993468263226925,
+            0.28228204316120226
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.4462740962687179,
+            0.2623711398923526
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.6189331381952193,
+            -0.045774666967970605
+          ]
+        ],
+        [
+          "near_start",
+          0.017905102954341987,
+          [
+            "sport_history",
+            1.3621422524926985,
+            -0.298086379159211,
+            0.5898172615641676
+          ],
+          [
+            "near_start",
+            0.019874130506790325,
+            -1.0473988657688036,
+            0.029540082453907202
+          ]
+        ],
+        [
+          "popularity",
+          1.6094379124341003,
+          [
+            "sport_history",
+            2.7093176918878132,
+            0.1676835885097182,
+            -0.336635755292729
+          ],
+          [
+            "sport_history",
+            2.7093176918878132,
+            -1.4614593576493025,
+            0.18244767665980402
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.052508829145947546,
+            -1.2114475735420016
+          ],
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.11573299396949689,
+            0.19952535920019926
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.393203236074425,
+            0.2256911224685381
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.39582407393853636,
+            -0.10481373925861627
+          ]
+        ],
+        [
+          "popularity",
+          1.6094379124341003,
+          [
+            "popularity",
+            0.6931471805599453,
+            -0.1405148459245677,
+            0.21779000748060148
+          ],
+          [
+            "sport_history",
+            2.7093176918878132,
+            -1.2902788153900968,
+            0.15515457160321974
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.03818680689438302,
+            -1.1072635567157136
+          ],
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.11914041991106211,
+            0.19319350394374074
+          ]
+        ],
+        [
+          "sport_history",
+          1.3621422524926985,
+          [
+            "near_start",
+            0.019874130506790325,
+            -0.3891510374455589,
+            0.0750899439626799
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.5133360670669079,
+            -0.0644290963167344
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.3490739239129056,
+            0.21186683047959914
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.343189593075797,
+            -0.09108634486518075
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.035016630044522885,
+            -1.0212751314315909
+          ],
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.12814117071218856,
+            0.17849587020186464
+          ]
+        ],
+        [
+          "popularity",
+          1.6094379124341003,
+          [
+            "near_start",
+            0.14598540145985403,
+            0.10083608645612725,
+            -0.5400674238133638
+          ],
+          [
+            "sport_history",
+            2.7093176918878132,
+            -1.1567386391104284,
+            0.1396252784797892
+          ]
+        ],
+        [
+          "near_start",
+          0.017905102954341987,
+          [
+            "sport_history",
+            1.3621422524926985,
+            -0.2149102817927263,
+            0.4554504189101081
+          ],
+          [
+            "near_start",
+            0.019874130506790325,
+            -0.9002092064536201,
+            0.022844677822961953
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.03076934204773297,
+            -0.952260138074952
+          ],
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.12938578697071265,
+            0.16795072439941974
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.31430704325840086,
+            0.19293972969253434
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.3078952716558202,
+            -0.07998999967695307
+          ]
+        ],
+        [
+          "popularity",
+          1.6094379124341003,
+          [
+            "sport_history",
+            2.7093176918878132,
+            0.12590860740275558,
+            -0.25663653629011246
+          ],
+          [
+            "sport_history",
+            2.7093176918878132,
+            -1.0571206481632947,
+            0.12471705073909826
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.019774753526068292,
+            -0.8836464616034982
+          ],
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.13071974986577684,
+            0.16417278591677292
+          ]
+        ]
+      ]
+    },
+    "context_trees": {
+      "kind": "pairlogit_trees",
+      "features": "context_features",
+      "learning_rate": 0.15,
+      "trees": [
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.7397260273972602,
+            -0.12935323383084577
+          ],
+          -1.5555555555555556
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.6553059967137516,
+            -0.12096693362176444
+          ],
+          -1.3202254004412481
+        ],
+        [
+          "weekday_sport:0:Хоккей",
+          1.0,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.5265074110343971,
+            0.2446043165467626
+          ],
+          0.7976346605510269
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.5646077424251666,
+            -0.11093620573502874
+          ],
+          -1.0963868320259074
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.5164415715495915,
+            -0.10468589166306776
+          ],
+          -0.9929199358326809
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "popularity",
+            0.6931471805599453,
+            -0.833256012403257,
+            0.22308126384893553
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.39469797912253035,
+            -0.07774993624701498
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.25556743841950064,
+            -0.7323755856402125
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.3754933763045465,
+            -0.07499221021912643
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.4439213307298978,
+            -0.08976308426145138
+          ],
+          -0.8889824545298425
+        ],
+        [
+          "weekday_sport:0:Хоккей",
+          1.0,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.35899388158450646,
+            0.1662708171921041
+          ],
+          0.5301847457596298
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.7297057689806902,
+            0.4531653193541233
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.8035844404992667,
+            -0.06016629679692373
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.3788053245469347,
+            -0.07701255016450734
+          ],
+          -0.7741674679339218
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.664810341635594,
+            0.40350493418223166
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.5170765261840949,
+            -0.14551555530117735
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.35154444199460017,
+            -0.07273392331297363
+          ],
+          -0.7072935644502578
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.04350069157547445,
+            -1.2840027865158046
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.30626796943223245,
+            -0.14925024852346044
+          ]
+        ],
+        [
+          "weekday_affinity",
+          0.7438884667162893,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.4529432990714516,
+            0.17173302584308056
+          ],
+          [
+            "popularity",
+            1.6094379124341003,
+            0.5345002193472853,
+            -1.4603639003550433
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.587596628015909,
+            0.3279405702315992
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.45719632263321336,
+            -0.12307778170165871
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.31380390732503544,
+            -0.06425581502498559
+          ],
+          -0.6496440871619912
+        ],
+        [
+          "weekday_affinity",
+          0.7438884667162893,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.4056091883096154,
+            0.1439801249321809
+          ],
+          [
+            "popularity",
+            1.6094379124341003,
+            0.4675442062164922,
+            -1.2450650322204273
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.5322671656172245,
+            0.2785141856767469
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.41422009085848394,
+            -0.10679822621190267
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.283905644095788,
+            -0.057358624011627286
+          ],
+          -0.5994541347969676
+        ],
+        [
+          "weekday_affinity",
+          0.7438884667162893,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.36508127842880006,
+            0.12117776891168153
+          ],
+          [
+            "popularity",
+            1.6094379124341003,
+            0.41458202372012193,
+            -1.0947905521020183
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.48515426885787494,
+            0.23787627373456352
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.3780081793604038,
+            -0.09320814207992612
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.03558402672913223,
+            -1.0438113262891067
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.23923246065356688,
+            -0.12922629398046617
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.25962220331574265,
+            -0.0524576989128765
+          ],
+          -0.5552115157431412
+        ]
+      ]
+    },
+    "trees_without_time": {
+      "kind": "pairlogit_trees",
+      "features": "context_features",
+      "learning_rate": 0.15,
+      "trees": [
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.5316455696202531,
+            -0.12935323383084577
+          ],
+          -1.3333333333333333
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.8935747366053668,
+            0.6
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            1.1336806689235437,
+            -0.10076327160944391
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.46045946470474486,
+            -0.11028336930267074
+          ],
+          -1.1630158401931259
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.24775711142502843,
+            -0.7958748553718532
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.39832635978433845,
+            -0.05657122818871969
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.40301108084233234,
+            -0.09598759922221693
+          ],
+          -1.037502216284383
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.7663008298922795,
+            0.47935498362415063
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.9148637374520024,
+            -0.06417584795024353
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.3597832757670089,
+            -0.08292363474292852
+          ],
+          -0.9401385042553513
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.6930041367709421,
+            0.4253846166941715
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.8025757051941622,
+            -0.05040404589953675
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.32633626749472017,
+            -0.0724190275531706
+          ],
+          -0.8612202823588859
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.63395296365387,
+            0.37946706618084813
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.5092788620912483,
+            -0.12295059181907875
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.31033889050854024,
+            -0.06878112915065578
+          ],
+          -0.795026091348823
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.026427479723907656,
+            -1.3682373817470743
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.3273956313969428,
+            -0.12232443171045194
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.5783486487835939,
+            0.33011725050909374
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.6605904065154216,
+            -0.038902089979836046
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.28657065440751095,
+            -0.061547600765607516
+          ],
+          -0.7374854158501027
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.5362484631860064,
+            0.2968903170914762
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.43946971352223724,
+            -0.1093293021742629
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.2751660794116731,
+            -0.058916698223874166
+          ],
+          -0.6870423211216349
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.03434855857740129,
+            -1.2212238600473888
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.28678680774107435,
+            -0.13165578991815582
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.494804804744701,
+            0.2625307924991698
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.3951602051079526,
+            -0.09685475194572103
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.264972907340213,
+            -0.05708443666996667
+          ],
+          -0.6417489038871744
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.029306120522536033,
+            -1.1158602117335137
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.26119758231492896,
+            -0.12722037926961466
+          ]
+        ],
+        [
+          "popularity",
+          1.6094379124341003,
+          [
+            "sport_history",
+            2.7093176918878132,
+            0.19571573034036813,
+            -0.4244137265266084
+          ],
+          [
+            "sport_history",
+            2.7093176918878132,
+            -1.4085810510497994,
+            0.16078837284131428
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.24693503083434643,
+            -0.05303936633472795
+          ],
+          -0.6148729654276094
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.4636219412447836,
+            0.23454726774316378
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.5013115581294169,
+            -0.02490857020778597
+          ]
+        ],
+        [
+          "device_sport:desktop:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.23161855212277208,
+            -0.0481543942242711
+          ],
+          -0.5766831476766136
+        ]
+      ]
+    },
+    "trees_without_device": {
+      "kind": "pairlogit_trees",
+      "features": "context_features",
+      "learning_rate": 0.15,
+      "trees": [
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.7397260273972602,
+            -0.12935323383084577
+          ],
+          -1.5555555555555556
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.6553059967137516,
+            -0.12096693362176444
+          ],
+          -1.3202254004412481
+        ],
+        [
+          "weekday_sport:0:Хоккей",
+          1.0,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.5265074110343971,
+            0.2446043165467626
+          ],
+          0.7976346605510269
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.5646077424251666,
+            -0.11093620573502874
+          ],
+          -1.0963868320259074
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.5164415715495915,
+            -0.10468589166306776
+          ],
+          -0.9929199358326809
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "popularity",
+            0.6931471805599453,
+            -0.833256012403257,
+            0.22308126384893553
+          ],
+          [
+            "hour_affinity",
+            0.8741593621577126,
+            0.3047030577092551,
+            -0.30648030434572826
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.25556743841950064,
+            -0.7304730597292276
+          ],
+          [
+            "hour_affinity",
+            0.8741593621577126,
+            0.2864856470536187,
+            -0.2820563140801056
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.4439642653283662,
+            -0.08982470434718177
+          ],
+          -0.8889824545298425
+        ],
+        [
+          "weekday_sport:0:Хоккей",
+          1.0,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.3568396419618492,
+            0.16452500283619426
+          ],
+          0.5301946820911132
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.7273452482348411,
+            0.44310916431941283
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.8036579993004218,
+            -0.05826540256449947
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.37890414547915463,
+            -0.07709786285951387
+          ],
+          -0.7742532382622392
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.6629483744126978,
+            0.3943974299687948
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.5161732377683976,
+            -0.14251818159488314
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.35163559430901437,
+            -0.07282652591096249
+          ],
+          -0.7073940015128791
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.043450466145462156,
+            -1.275828497055194
+          ],
+          [
+            "hour_affinity",
+            0.8741593621577126,
+            0.2077543430405365,
+            -0.31280280163716184
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.6007205920310539,
+            0.3403529255021531
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.46032290742804455,
+            -0.12659573070863903
+          ]
+        ],
+        [
+          "weekday_affinity",
+          0.7438884667162893,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.43069432807896046,
+            0.15244606569746888
+          ],
+          [
+            "popularity",
+            1.6094379124341003,
+            0.5264862408083574,
+            -1.4112053558845576
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.3143248285255582,
+            -0.06460071932924254
+          ],
+          -0.6495666457199483
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.5426455474306109,
+            0.28768039948864516
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.41461921631482584,
+            -0.10851937013646266
+          ]
+        ],
+        [
+          "weekday_affinity",
+          0.7438884667162893,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.38687983732290215,
+            0.12784886755762973
+          ],
+          [
+            "popularity",
+            1.6094379124341003,
+            0.4632837985084507,
+            -1.2138765880482125
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.2846730555079476,
+            -0.057797183678138526
+          ],
+          -0.5992740412435209
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.4936095952132138,
+            0.24455534200281154
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.3768551671849895,
+            -0.09368657003824075
+          ]
+        ],
+        [
+          "weekday_affinity",
+          0.7438884667162893,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.3490086494730808,
+            0.10752078375872734
+          ],
+          [
+            "popularity",
+            1.6094379124341003,
+            0.4128061651246335,
+            -1.0739384336418185
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.0356871196156717,
+            -1.0405956375449286
+          ],
+          [
+            "popularity",
+            1.0986122886681098,
+            -0.15145088729748482,
+            0.20315670036077754
+          ]
+        ],
+        [
+          "weekday_affinity",
+          0.7438884667162893,
+          [
+            "weekday_sport:0:Баскетбол",
+            1.0,
+            -0.018191477951819635,
+            -0.7731594396620721
+          ],
+          [
+            "popularity",
+            1.6094379124341003,
+            0.3745056214704989,
+            -0.9804677046616839
+          ]
+        ]
+      ]
+    },
+    "trees_without_actions": {
+      "kind": "pairlogit_trees",
+      "features": "context_features",
+      "learning_rate": 0.15,
+      "trees": [
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.7397260273972602,
+            -0.12935323383084577
+          ],
+          -1.5555555555555556
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.6553059967137516,
+            -0.12096693362176444
+          ],
+          -1.3202254004412481
+        ],
+        [
+          "weekday_sport:0:Хоккей",
+          1.0,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.5265074110343971,
+            0.2446043165467626
+          ],
+          0.7976346605510269
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.5646077424251666,
+            -0.11093620573502874
+          ],
+          -1.0963868320259074
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.5164415715495915,
+            -0.10468589166306776
+          ],
+          -0.9929199358326809
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "popularity",
+            0.6931471805599453,
+            -0.833256012403257,
+            0.22308126384893553
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.39469797912253035,
+            -0.07774993624701498
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.25556743841950064,
+            -0.7323755856402125
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.3754933763045465,
+            -0.07499221021912643
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.4439213307298978,
+            -0.08976308426145138
+          ],
+          -0.8889824545298425
+        ],
+        [
+          "weekday_sport:0:Хоккей",
+          1.0,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.35899388158450646,
+            0.1662708171921041
+          ],
+          0.5301847457596298
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.7297057689806902,
+            0.4531653193541233
+          ],
+          [
+            "near_start",
+            0.017905102954341987,
+            0.8035844404992667,
+            -0.06016629679692373
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.3788053245469347,
+            -0.07701255016450734
+          ],
+          -0.7741674679339218
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.664810341635594,
+            0.40350493418223166
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.5170765261840949,
+            -0.14551555530117735
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.35154444199460017,
+            -0.07273392331297363
+          ],
+          -0.7072935644502578
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.04350069157547445,
+            -1.2840027865158046
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.30626796943223245,
+            -0.14925024852346044
+          ]
+        ],
+        [
+          "weekday_affinity",
+          0.7438884667162893,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.4529432990714516,
+            0.17173302584308056
+          ],
+          [
+            "popularity",
+            1.6094379124341003,
+            0.5345002193472853,
+            -1.4603639003550433
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.587596628015909,
+            0.3279405702315992
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.45719632263321336,
+            -0.12307778170165871
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.31380390732503544,
+            -0.06425581502498559
+          ],
+          -0.6496440871619912
+        ],
+        [
+          "weekday_affinity",
+          0.7438884667162893,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.4056091883096154,
+            0.1439801249321809
+          ],
+          [
+            "popularity",
+            1.6094379124341003,
+            0.4675442062164922,
+            -1.2450650322204273
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.5322671656172245,
+            0.2785141856767469
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.41422009085848394,
+            -0.10679822621190267
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.283905644095788,
+            -0.057358624011627286
+          ],
+          -0.5994541347969676
+        ],
+        [
+          "weekday_affinity",
+          0.7438884667162893,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.36508127842880006,
+            0.12117776891168153
+          ],
+          [
+            "popularity",
+            1.6094379124341003,
+            0.41458202372012193,
+            -1.0947905521020183
+          ]
+        ],
+        [
+          "popularity",
+          0.6931471805599453,
+          [
+            "near_start",
+            0.037243947858472994,
+            -0.48515426885787494,
+            0.23787627373456352
+          ],
+          [
+            "near_start",
+            0.02866698518872432,
+            0.3780081793604038,
+            -0.09320814207992612
+          ]
+        ],
+        [
+          "near_start",
+          0.037243947858472994,
+          [
+            "near_start",
+            0.02866698518872432,
+            0.03558402672913223,
+            -1.0438113262891067
+          ],
+          [
+            "device_sport:mobile:Футбол",
+            1.0,
+            0.23923246065356688,
+            -0.12922629398046617
+          ]
+        ],
+        [
+          "hour_sport:1:Баскетбол",
+          1.0,
+          [
+            "near_start",
+            0.017905102954341987,
+            0.25962220331574265,
+            -0.0524576989128765
+          ],
+          -0.5552115157431412
+        ]
+      ]
+    }
+  },
+  "input_sha256": "d72bfa8f17940a1674165016ec5e33494c6557b4a65f55054e585331db2818f4"
+}
