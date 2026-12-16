@@ -1,0 +1,151 @@
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from sports_recs.experiment import run_experiment
+from sports_recs.experiment_data import Dataset, Interaction, LoggedRequest, generate_dataset
+from sports_recs.ranking import CardVersion, RankingRequest
+
+
+START = datetime(2026, 1, 1, tzinfo=timezone.utc)
+MINUTE = timedelta(minutes=1)
+
+
+def card(event_id, start=0, **kwargs):
+    return CardVersion(event_id, "Футбол", "Кубок", event_id, (),
+                       START + start * MINUTE, START, **kwargs)
+
+
+def request(request_id, minute, *, end=105, session=None):
+    ranking = RankingRequest(START + minute * MINUTE, session_id=session or request_id)
+    return LoggedRequest(request_id, ranking, START + end * MINUTE)
+
+
+def interaction(request_id, event_id, kind, minute):
+    return Interaction(request_id, event_id, kind, START + minute * MINUTE, position=1)
+
+
+class ExperimentTest(unittest.TestCase):
+    def test_quality_uses_only_opened_targets_with_prior_visible_impressions(self):
+        requests = (request("observed", 85), request("unlinked", 91), request("empty", 94))
+        interactions = (
+            interaction("observed", "B", "impression", 86),
+            interaction("observed", "B", "open", 87),
+            interaction("unlinked", "A", "open", 92),
+            interaction("unlinked", "A", "impression", 93),
+        )
+        data = Dataset((card("A"), card("B", 1)), requests, interactions,
+                       START, START + 100 * MINUTE)
+        report = run_experiment(data)
+        test = report["periods"]["test"]
+        self.assertEqual(test["labels"]["observed"], 1)
+        self.assertEqual(test["labels"]["unlinked"], 1)
+        self.assertEqual(test["labels"]["no_open"], 1)
+        self.assertEqual(test["metrics"]["popularity"], {
+            "targets": 1, "mrr_at_10": 0.5, "hit_rate_at_10": 1.0,
+        })
+        self.assertEqual(report["training"]["pairs"], 0)
+        self.assertTrue(report["training"]["fallback_reason"])
+
+
+    def test_windows_end_at_the_split_next_request_or_session_end(self):
+        requests = (
+            request("cross-split", 69), request("validation", 70),
+            request("before-next", 85, session="repeat"),
+            request("next", 87, session="repeat"),
+            request("end-session", 90, end=91),
+            request("five-minutes", 93),
+        )
+        interactions = (
+            interaction("cross-split", "A", "impression", 69),
+            interaction("cross-split", "A", "open", 70),
+            interaction("validation", "A", "impression", 70),
+            interaction("validation", "A", "open", 71),
+            interaction("before-next", "A", "impression", 86),
+            interaction("before-next", "A", "open", 87),
+            interaction("end-session", "A", "impression", 90),
+            interaction("end-session", "A", "open", 91),
+            interaction("five-minutes", "A", "impression", 94),
+            interaction("five-minutes", "A", "open", 98),
+        )
+        data = Dataset((card("A"),), requests, interactions, START, START + 100 * MINUTE)
+        periods = run_experiment(data)["periods"]
+        self.assertEqual(periods["train"]["labels"]["incomplete"], 1)
+        self.assertEqual(periods["validation"]["labels"]["observed"], 1)
+        self.assertEqual(periods["test"]["labels"]["observed"], 1)
+        self.assertEqual(periods["test"]["labels"]["no_open"], 3)
+        self.assertEqual(periods["test"]["slices"]["request"]["repeat"]["base"]["targets"], 0)
+
+    def test_pairs_use_unique_eligible_alternatives_visible_strictly_before_open(self):
+        requests = (request("train", 11), request("lost", 86), request("unknown", 91))
+        prior = interaction("train", "B", "impression", 12)
+        interactions = (
+            interaction("train", "A", "impression", 11),
+            prior,
+            prior,
+            interaction("train", "D", "impression", 12),
+            interaction("train", "A", "open", 13),
+            interaction("train", "C", "impression", 13),
+            interaction("lost", "D", "impression", 87),
+            interaction("lost", "D", "open", 88),
+            interaction("unknown", "Z", "impression", 92),
+            interaction("unknown", "Z", "open", 93),
+        )
+        versions = (card("A"), card("B"), card("C"), card("D", available=False))
+        data = Dataset(versions, requests, interactions, START, START + 100 * MINUTE)
+        report = run_experiment(data)
+        test = report["periods"]["test"]
+        self.assertEqual(report["training"]["pairs"], 1)
+        self.assertEqual(test["labels"]["lost_target"], 2)
+        self.assertIsNone(test["metrics"]["base"]["mrr_at_10"])
+        self.assertIsNone(test["context_minus_base"]["confidence_interval_95"])
+        self.assertEqual(test["coverage"]["tournaments"]["Футбол / Кубок"]["lost_targets"], 1)
+        self.assertEqual(test["coverage"]["tournaments"]["Неизвестный турнир"]["lost_targets"], 1)
+
+    def test_seed_reproduces_quality_and_all_ablations_use_same_training_pairs(self):
+        config = {"seed": 22, "scenario": "seasonal", "days": 7}
+        data = generate_dataset(**config)
+        self.assertEqual(data, generate_dataset(**config))
+        report = run_experiment(data, seed=22, bootstrap_samples=30)
+        self.assertEqual(report, run_experiment(data, seed=22, bootstrap_samples=30))
+        weights = report["training"]["weights"]
+        self.assertIsNone(report["training"]["fallback_reason"])
+        self.assertGreater(report["training"]["pairs"], 10)
+        self.assertIn("session_sport_match", weights["context"])
+        self.assertNotIn("session_sport_match", weights["without_session_actions"])
+        self.assertNotIn("evening_near_start", weights["without_time"])
+        self.assertNotIn("mobile_live", weights["without_device"])
+        self.assertNotIn("starts_soon", weights["without_calendar"])
+        self.assertNotIn("is_live", weights["without_calendar"])
+        test = report["periods"]["test"]
+        for metrics in test["metrics"].values():
+            self.assertEqual(metrics["targets"], test["labels"]["observed"])
+        self.assertIsNotNone(test["context_minus_base"]["confidence_interval_95"])
+
+    def test_cli_separates_timings_and_replays_saved_log(self):
+        with tempfile.TemporaryDirectory() as output:
+            output = Path(output)
+            journal, quality, timings = (output / name for name in (
+                "journal.json", "quality.json", "timings.json",
+            ))
+            cli = [sys.executable, "-m", "sports_recs.experiment", "--bootstrap-samples", "20"]
+            subprocess.run([*cli, "--days", "2", "--seed", "42", "--log", str(journal),
+                            "--output", str(quality), "--benchmark", str(timings),
+                            "--repeats", "2"], check=True)
+            saved = json.loads(quality.read_text(encoding="utf-8"))
+            replayed = subprocess.check_output([*cli, "--input", str(journal)])
+            self.assertEqual(saved["periods"], json.loads(replayed)["periods"])
+            measured = json.loads(timings.read_text(encoding="utf-8"))
+            self.assertNotIn("measurements", saved)
+            self.assertEqual(measured["repeats"], 2)
+            self.assertEqual([row["cards"] for row in measured["measurements"]], [24, 240, 2400])
+            self.assertTrue(all(row["p95_ms"] >= row["median_ms"] >= 0
+                                for row in measured["measurements"]))
+
+
+if __name__ == "__main__":
+    unittest.main()
