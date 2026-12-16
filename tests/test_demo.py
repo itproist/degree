@@ -1,4 +1,5 @@
 from contextlib import contextmanager
+import json
 import re
 import subprocess
 import sys
@@ -50,6 +51,36 @@ class DemoTests(unittest.TestCase):
         self.assertIn("Сдвиг +1", hockey)
         self.assertEqual(re.findall(r"<time [^>]+>[^<]+</time>", football),
                          re.findall(r"<time [^>]+>[^<]+</time>", hockey))
+
+    def test_experiment_weights_select_trained_rankings_in_the_browser(self):
+        with TemporaryDirectory() as directory:
+            model = Path(directory) / "quality.json"
+            model.write_text(json.dumps({"training": {"weights": {
+                "base": {"starts_soon": -1.0},
+                "context": {"session_sport_match": -1.0},
+            }}}), encoding="utf-8")
+            with serve("--model", str(model)) as url:
+                page = page_at(url)
+
+        self.assertIn("base-weights-v1", page)
+        self.assertIn("context-weights-v1", page)
+        self.assertEqual(event_order(page, "base"), ["ski-1", "hockey-1", "football-1"])
+        self.assertEqual(event_order(page, "context"), ["hockey-1", "ski-1", "football-1"])
+
+    def test_model_rejects_non_numeric_weights_before_starting_the_server(self):
+        with TemporaryDirectory() as directory:
+            model = Path(directory) / "quality.json"
+            model.write_text(json.dumps({"training": {"weights": {
+                "base": {"starts_soon": "0"},
+                "context": {"session_sport_match": 1.0},
+            }}}), encoding="utf-8")
+            process = subprocess.run(
+                [sys.executable, "-B", "-m", "sports_recs.demo", "--port", "0",
+                 "--model", str(model)], timeout=5, capture_output=True,
+            )
+        self.assertEqual(process.returncode, 2)
+        self.assertNotIn(b"http://", process.stdout)
+        self.assertIn(b"base.starts_soon", process.stderr)
 
     def test_completion_removes_cards_and_reset_restores_the_calendar(self):
         with serve() as url:

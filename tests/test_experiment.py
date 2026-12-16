@@ -1,3 +1,4 @@
+from dataclasses import asdict, replace
 import json
 import subprocess
 import sys
@@ -52,6 +53,21 @@ class ExperimentTest(unittest.TestCase):
         self.assertTrue(report["training"]["fallback_reason"])
 
 
+    def test_prior_feed_open_after_refresh_counts_in_popularity_but_never_as_a_target(self):
+        requests = (request("prior", 71, session="visit"),
+                    request("refresh", 72, session="visit"), request("test", 85))
+        interactions = (
+            interaction("prior", "B", "impression", 71),
+            interaction("prior", "B", "open", 73),
+            interaction("test", "B", "impression", 85),
+            interaction("test", "B", "open", 86),
+        )
+        data = Dataset((card("A"), card("B", 1)), requests, interactions,
+                       START, START + 100 * MINUTE)
+        periods = run_experiment(data)["periods"]
+        self.assertEqual(periods["validation"]["labels"]["observed"], 0)
+        self.assertEqual(periods["test"]["metrics"]["popularity"]["mrr_at_10"], 1.0)
+
     def test_windows_end_at_the_split_next_request_or_session_end(self):
         requests = (
             request("cross-split", 69), request("validation", 70),
@@ -103,8 +119,24 @@ class ExperimentTest(unittest.TestCase):
         self.assertEqual(test["labels"]["lost_target"], 2)
         self.assertIsNone(test["metrics"]["base"]["mrr_at_10"])
         self.assertIsNone(test["context_minus_base"]["confidence_interval_95"])
-        self.assertEqual(test["coverage"]["tournaments"]["Футбол / Кубок"]["lost_targets"], 1)
-        self.assertEqual(test["coverage"]["tournaments"]["Неизвестный турнир"]["lost_targets"], 1)
+        coverage = test["coverage"]["tournaments"]
+        self.assertEqual([(row["sport"], row["tournament"], row["lost_targets"]) for row in coverage],
+                         [("Футбол", "Кубок", 1), (None, None, 1)])
+
+    def test_tournament_coverage_and_slices_distinguish_sport_and_tournament(self):
+        versions = (replace(card("A"), sport="X / Y", tournament="Z"),
+                    replace(card("B"), sport="X", tournament="Y / Z"))
+        interactions = (interaction("test", "B", "impression", 85),
+                        interaction("test", "B", "open", 86))
+        data = Dataset(versions, (request("test", 85),), interactions,
+                       START, START + 100 * MINUTE)
+        test = run_experiment(data)["periods"]["test"]
+        self.assertEqual(test["coverage"]["loaded_tournaments"], 2)
+        coverage = test["coverage"]["tournaments"]
+        self.assertEqual([(row["sport"], row["tournament"], row["targets"]) for row in coverage],
+                         [("X", "Y / Z", 1), ("X / Y", "Z", 0)])
+        self.assertEqual([row["metrics"]["base"]["targets"] for row in test["slices"]["tournament"]],
+                         [1, 0])
 
     def test_seed_reproduces_quality_and_all_ablations_use_same_training_pairs(self):
         config = {"seed": 22, "scenario": "seasonal", "days": 7}
@@ -121,10 +153,28 @@ class ExperimentTest(unittest.TestCase):
         self.assertNotIn("mobile_live", weights["without_device"])
         self.assertNotIn("starts_soon", weights["without_calendar"])
         self.assertNotIn("is_live", weights["without_calendar"])
+        for prefix, section in (("evening_sport:", "without_time"),
+                                ("mobile_sport:", "without_device")):
+            full = {key for key in weights["context"] if key.startswith(prefix)}
+            self.assertTrue(full)
+            self.assertTrue(any(weights["context"][key] for key in full))
+            self.assertTrue(full.issubset(weights["without_calendar"]))
+            self.assertTrue(full.isdisjoint(weights[section]))
         test = report["periods"]["test"]
         for metrics in test["metrics"].values():
             self.assertEqual(metrics["targets"], test["labels"]["observed"])
         self.assertIsNotNone(test["context_minus_base"]["confidence_interval_95"])
+
+    def test_replay_rejects_non_boolean_catalog_availability(self):
+        data = Dataset((card("A"),), (), (), START, START + 100 * MINUTE)
+        document = asdict(data)
+        document["versions"][0]["available"] = "false"
+        with tempfile.TemporaryDirectory() as output:
+            journal = Path(output) / "journal.json"
+            journal.write_text(json.dumps(document, default=datetime.isoformat), encoding="utf-8")
+            replay = subprocess.run([sys.executable, "-m", "sports_recs.experiment",
+                                     "--input", str(journal)], capture_output=True)
+            self.assertEqual(replay.returncode, 2)
 
     def test_cli_separates_timings_and_replays_saved_log(self):
         with tempfile.TemporaryDirectory() as output:

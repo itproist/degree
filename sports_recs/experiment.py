@@ -14,7 +14,10 @@ from statistics import mean, median
 from time import perf_counter_ns
 
 from .experiment_data import DATA_VERSION, SCENARIOS, Dataset, LoggedRequest, generate_dataset, load_dataset
-from .ranking import CardVersion, Candidate, Opening, RankingRequest, RankingResult, load_catalog, rank
+from .ranking import (
+    DEVICE_SPORT_PREFIX, TIME_SPORT_PREFIX, CardVersion, Opening, RankingRequest, RankingResult,
+    load_catalog, rank, score_candidates,
+)
 
 
 WINDOW = timedelta(minutes=5)
@@ -29,6 +32,10 @@ ABLATIONS = {
     "without_time": {"evening_near_start"},
     "without_device": {"mobile_live"},
     "without_calendar": {"starts_soon", "is_live", "evening_near_start", "mobile_live"},
+}
+ABLATION_PREFIXES = {
+    "without_time": (TIME_SPORT_PREFIX,),
+    "without_device": (DEVICE_SPORT_PREFIX,),
 }
 METHODS = ("popularity", "base", "context", *ABLATIONS)
 
@@ -84,7 +91,7 @@ def _observations(data, periods):
         request = logged.ranking
         deadline = min(logged.session_end, next_request.get(logged.request_id, logged.session_end))
         logs = [log for log in logs_by_request[logged.request_id]
-                if request.at <= log.at < min(deadline, data.end)
+                if request.at <= log.at < min(logged.session_end, data.end)
                 and (log.kind == "impression" or request.at < log.at)]
         linked, opens = _links(logs)
         for log, _ in linked:
@@ -92,7 +99,7 @@ def _observations(data, periods):
 
         period, stop = next((name, stop) for name, _, stop in periods if request.at < stop)
         def in_window(log):
-            return log.at <= request.at + WINDOW and log.at < stop
+            return log.at <= request.at + WINDOW and log.at < min(deadline, stop)
 
         target_log, alternatives = next(
             ((log, alternatives) for log, alternatives in linked if in_window(log)),
@@ -142,12 +149,15 @@ def _training_pairs(observations):
     return pairs
 
 
-def _fit(pairs, feature_set, excluded=()):
-    names = sorted(set(getattr(pairs[0][0], feature_set)) - set(excluded))
+def _fit(pairs, feature_set, excluded=(), excluded_prefixes=()):
+    feature_pairs = [(getattr(positive, feature_set), getattr(negative, feature_set))
+                     for positive, negative in pairs]
+    features = {name for pair in feature_pairs for candidate in pair for name in candidate}
+    names = sorted(name for name in features if name not in excluded
+                   and not name.startswith(excluded_prefixes))
     differences = [
-        tuple(getattr(positive, feature_set)[name] - getattr(negative, feature_set)[name]
-              for name in names)
-        for positive, negative in pairs
+        tuple(positive.get(name, 0.0) - negative.get(name, 0.0) for name in names)
+        for positive, negative in feature_pairs
     ]
     weights = [0.0] * len(names)
     for _ in range(EPOCHS):
@@ -170,13 +180,8 @@ def _ranked_ids(row, models):
         "context": tuple(item.card.event_id for item in ranking.context),
     }
     for method, (feature_set, weights) in models.items():
-        def key(item: Candidate):
-            features = getattr(item, feature_set)
-            score = sum(features[name] * weight for name, weight in weights.items())
-            return -score, item.card.starts_at, item.card.event_id
-
-        ordered = sorted(ranking.candidates, key=key)
-        result[method] = tuple(item.card.event_id for item in ordered[:TOP_K])
+        ordered = score_candidates(ranking.candidates, feature_set, weights, TOP_K)
+        result[method] = tuple(item.card.event_id for item in ordered)
     return result
 
 
@@ -216,13 +221,19 @@ def _scores(target, order):
 
 
 def _tournament(card):
-    return f"{card.sport} / {card.tournament}"
+    return card.sport, card.tournament
+
+
+def _tournament_fields(key):
+    sport, tournament = key
+    return {"sport": sport, "tournament": tournament}
 
 
 def _summarize(rows, models):
     methods = tuple(method for method in METHODS if method in models or method in METHODS[:3])
     scored, coverage = [], defaultdict(Counter)
-    slices = {key: defaultdict(list) for key in ("request", "visit", "device", "status", "tournament")}
+    slices = {key: defaultdict(list) for key in ("request", "visit", "device", "status")}
+    tournament_slices = defaultdict(list)
     position_examples = {"improved": [], "worsened": []}
     for row in rows:
         request, ranking = row.logged.ranking, row.ranking
@@ -253,14 +264,14 @@ def _summarize(rows, models):
             key = _tournament(target_card)
             coverage[key]["targets"] += 1
             slices["status"][target_card.status].append(entry)
-            slices["tournament"][key].append(entry)
+            tournament_slices[key].append(entry)
             direction = "improved" if scores["context"] > scores["base"] else "worsened"
             examples = position_examples[direction]
             if scores["context"] != scores["base"] and len(examples) < 5:
                 examples.append({
                     "request_id": row.logged.request_id,
                     "event_id": row.target,
-                    "tournament": key,
+                    **_tournament_fields(key),
                     "base_position": order["base"].index(row.target) + 1
                     if row.target in order["base"] else None,
                     "context_position": order["context"].index(row.target) + 1
@@ -268,7 +279,7 @@ def _summarize(rows, models):
                 })
         elif row.label == "lost_target":
             known = excluded.get(row.target)
-            key = _tournament(known.card) if known else "Неизвестный турнир"
+            key = _tournament(known.card) if known else (None, None)
             coverage[key]["lost_targets"] += 1
 
     labels = Counter(row.label for row in rows)
@@ -279,11 +290,9 @@ def _summarize(rows, models):
         / len(eligible_tournaments) if eligible_tournaments else None for method in methods
     }
     tournament_metrics = {
-        method: [_metrics(entries, method)["mrr_at_10"] for entries in slices["tournament"].values()]
+        method: [_metrics(entries, method)["mrr_at_10"] for entries in tournament_slices.values()]
         for method in methods
     }
-    for key in tournament_set:
-        slices["tournament"].setdefault(key, [])
     return {
         "requests": len(rows),
         "labels": {label: labels[label] for label in LABELS},
@@ -292,19 +301,26 @@ def _summarize(rows, models):
         if labels["observed"] + labels["lost_target"] else None,
         "metrics": {method: _metrics(scored, method) for method in methods},
         "slices": {
-            group: {key: {method: _metrics(entries, method) for method in methods}
-                    for key, entries in sorted(entries_by_key.items())}
-            for group, entries_by_key in slices.items()
+            **{
+                group: {key: {method: _metrics(entries, method) for method in methods}
+                        for key, entries in sorted(entries_by_key.items())}
+                for group, entries_by_key in slices.items()
+            },
+            "tournament": [
+                {**_tournament_fields(key),
+                 "metrics": {method: _metrics(tournament_slices[key], method) for method in methods}}
+                for key in sorted(tournament_set)
+            ],
         },
         "coverage": {
-            "tournaments": {
-                key: {"loaded": counts["loaded"], "eligible": counts["eligible"],
-                      "targets": counts["targets"], "lost_targets": counts["lost_targets"],
-                      "top_10": {method: counts[f"top_10_{method}"] for method in methods},
-                      "excluded": {reason: value for reason, value in counts.items()
-                                   if reason.startswith("excluded_")}}
-                for key, counts in sorted(coverage.items())
-            },
+            "tournaments": [
+                {**_tournament_fields(key), "loaded": counts["loaded"], "eligible": counts["eligible"],
+                 "targets": counts["targets"], "lost_targets": counts["lost_targets"],
+                 "top_10": {method: counts[f"top_10_{method}"] for method in methods},
+                 "excluded": {reason: value for reason, value in counts.items()
+                              if reason.startswith("excluded_")}}
+                for key, counts in sorted(coverage.items(), key=lambda row: (row[0][0] is None, row[0]))
+            ],
             "loaded_tournaments": len(tournament_set),
             "eligible_tournaments": len(eligible_tournaments),
             "eligible_tournament_rate": len(eligible_tournaments) / len(tournament_set)
@@ -345,7 +361,10 @@ def run_experiment(data: Dataset, *, seed: int = 42, bootstrap_samples: int = 10
         models["base"] = ("base_features", _fit(pairs, "base_features"))
         models["context"] = ("context_features", _fit(pairs, "context_features"))
         for method, features in ABLATIONS.items():
-            models[method] = ("context_features", _fit(pairs, "context_features", features))
+            models[method] = (
+                "context_features", _fit(pairs, "context_features", features,
+                                         ABLATION_PREFIXES.get(method, ())),
+            )
     reports = {}
     for name, start, end in periods:
         summary, scored = _summarize(observations[name], models)
@@ -372,9 +391,6 @@ def run_experiment(data: Dataset, *, seed: int = 42, bootstrap_samples: int = 10
         },
         "periods": reports,
     }
-
-
-
 
 
 def _percentile(values, fraction):
