@@ -28,6 +28,25 @@
     "format": "multiple"
   },
   {
+    "event_id": "football-2",
+    "sport": "Футбол",
+    "tournament": "Северная футбольная лига",
+    "title": "Маяк — Атлас",
+    "participants": ["Маяк", "Атлас"],
+    "starts_at": "2026-12-16T20:30:00+03:00",
+    "received_at": "2026-12-16T17:00:00+03:00"
+  },
+  {
+    "event_id": "football-2",
+    "sport": "Футбол",
+    "tournament": "Северная футбольная лига",
+    "title": "Маяк — Атлас",
+    "participants": ["Маяк", "Атлас"],
+    "starts_at": "2026-12-16T20:30:00+03:00",
+    "received_at": "2026-12-16T20:30:00+03:00",
+    "status": "live"
+  },
+  {
     "event_id": "ski-season",
     "sport": "Лыжные гонки",
     "tournament": "Кубок перевала",

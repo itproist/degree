@@ -2,6 +2,7 @@
 
 import argparse
 import json
+from collections import Counter
 from dataclasses import replace
 from datetime import datetime, timedelta
 from functools import partial
@@ -9,15 +10,15 @@ from html import escape
 from math import isfinite
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urlencode, urlsplit
 
 from .ranking import (
     BASE_FEATURE_NAMES, CONTEXT_FEATURE_NAMES, DEVICE_SPORT_PREFIX, SAMPLE_AT, TIME_SPORT_PREFIX,
-    RankingRequest, SessionAction, load_catalog, rank, sample_catalog,
+    Opening, RankingRequest, SessionAction, catalog_snapshot, load_catalog, rank, sample_catalog,
 )
 
 
-_SESSIONS = {"football": "Футбол", "hockey": "Хоккей"}
+_SESSIONS = {"none": "Без действий", "football": "Футбол", "hockey": "Хоккей"}
 _STATUSES = {"scheduled": "До начала", "live": "В эфире"}
 
 
@@ -44,7 +45,7 @@ def _load_model(path):
     return {"base_weights": base, "context_weights": context}
 
 
-def _ranking_section(ranking, title, items, model_version, local_zone, previous=None):
+def _ranking_section(ranking, title, items, model_version, local_zone, event_url, previous=None):
     rows = []
     for item in items:
         card = item.card
@@ -70,7 +71,7 @@ def _ranking_section(ranking, title, items, model_version, local_zone, previous=
             <span class="position" aria-label="Позиция {item.position}">{item.position}</span>
             <div class="event">
               <small>{escape(card.sport)} · {escape(card.tournament)}</small>
-              <h3>{escape(card.title)}</h3>
+              <h3><a href="{event_url(card.event_id)}">{escape(card.title)}</a></h3>
               <p>{_STATUSES[card.status]} · {starts}</p>
             </div>
             <div class="metrics">
@@ -85,28 +86,72 @@ def _ranking_section(ranking, title, items, model_version, local_zone, previous=
       </section>"""
 
 
-def _page(calendar, at, session, completed, eligible, model):
-    sport = _SESSIONS[session]
-    action = SessionAction(at - timedelta(minutes=1), sport=sport)
+def _page(calendar, at, session, completed, eligible, model, path, filters, opened, current, device):
+    actions = []
+    if session != "none":
+        actions.append(SessionAction(at - timedelta(minutes=2), sport=_SESSIONS[session]))
+    for index, event_id in enumerate(opened):
+        card = eligible[event_id]
+        action_at = at - timedelta(seconds=1, microseconds=len(opened) - index)
+        actions.append(SessionAction(action_at, card.sport, card.tournament))
+    openings = [Opening(event_id, at - timedelta(minutes=1)) for event_id in opened]
     completed_cards = [eligible[event_id] for event_id in sorted(completed)]
     if completed_cards:
         calendar = tuple(card for card in calendar if card.received_at <= at)
         at += timedelta(seconds=1)
         calendar += tuple(replace(card, received_at=at, status="finished")
                           for card in completed_cards)
-    result = rank(calendar, RankingRequest(at, device="desktop", actions=(action,)), **model)
+    if current:
+        filters = {"event": current.event_id}
+
+    def matching(card):
+        if current:
+            related = (card.sport == current.sport
+                       or bool(set(card.participants) & set(current.participants)))
+            return card.event_id != current.event_id and related
+        return (all(getattr(card, key) == value for key, value in filters.items())
+                and (path != "/live" or card.status == "live"))
+
+    snapshot, excluded = catalog_snapshot(calendar, at)
+    if path == "/" and not filters:
+        scoped_calendar = calendar
+    else:
+        known = (*snapshot, *(item.card for item in excluded))
+        wanted = {card.event_id for card in known if matching(card)}
+        scoped_calendar = tuple(card for card in calendar if card.event_id in wanted)
+    result = rank(scoped_calendar, RankingRequest(at, device=device, actions=actions),
+                  openings, **model)
+    input_cards = (*[item.card for item in result.candidates],
+                   *[item.card for item in result.excluded])
+    reasons = Counter(item.reason for item in result.excluded)
+    reason_labels = {
+        "season_outcome": "Итоги сезона", "unsupported_kind": "Другой тип записи",
+        "unavailable": "Недоступно", "ineligible_status": "Статус исключает показ",
+    }
+    explanation = ", ".join(f"{reason_labels[reason]} — {count}"
+                            for reason, count in sorted(reasons.items()))
+    device_label = {"desktop": "Компьютер", "mobile": "Смартфон"}.get(device, "Устройство неизвестно")
+    state_fields = [("session", session), *(("opened", event) for event in opened),
+                    *(("finished", event) for event in sorted(completed))]
+
+    def url(destination, **params):
+        return escape(destination + "?" + urlencode([*state_fields, *params.items()]))
+
+    def event_url(event):
+        return url("/event", event=event)
     popularity = _ranking_section(
         "popularity", "По популярности", result.popularity, result.model_versions["popularity"],
-        at.tzinfo,
+        at.tzinfo, event_url,
     )
     base = _ranking_section(
-        "base", "Базовая модель", result.base, result.model_versions["base"], at.tzinfo,
+        "base", "Базовая модель", result.base, result.model_versions["base"], at.tzinfo, event_url,
     ) if model else ""
     layout = "rankings trained" if model else "rankings"
     comparison = result.base if model else result.popularity
     context = _ranking_section(
-        "context", "С учётом контекста", result.context, result.model_versions["context"],
-        at.tzinfo, previous={item.card.event_id: item.position for item in comparison},
+        "context", "Связанные события" if current else "С учётом контекста",
+        result.context, result.model_versions["context"], at.tzinfo, event_url,
+        previous={item.card.event_id: item.position for item in comparison},
     )
     method = (
         "Базовая и контекстная модели используют веса из отчёта. "
@@ -119,10 +164,28 @@ def _page(calendar, at, session, completed, eligible, model):
         f'<button name="session" value="{key}" aria-pressed="{str(key == session).lower()}">'
         f'{label}</button>' for key, label in _SESSIONS.items()
     )
-    state = "".join(
-        f'<input type="hidden" name="finished" value="{escape(event_id)}">'
-        for event_id in sorted(completed)
+    def hidden(fields):
+        return "".join(f'<input type="hidden" name="{key}" value="{escape(value)}">'
+                       for key, value in fields)
+
+    state = hidden([*state_fields[1:], *filters.items()])
+    sports = sorted({card.sport for card in eligible.values()})
+    tournaments = sorted({(card.sport, card.tournament) for card in eligible.values()})
+    sport_links = " ".join(f'<a href="{url("/sport", sport=sport)}">{escape(sport)}</a>'
+                           for sport in sports)
+    tournament_links = " ".join(
+        f'<a href="{url("/tournament", sport=sport, tournament=tournament)}">'
+        f'{escape(tournament)} <small>({escape(sport)})</small></a>'
+        for sport, tournament in tournaments
+        if path != "/sport" or filters.get("sport") == sport
     )
+    title = {"/": "Рекомендации спортивных событий", "/live": "Live",
+             "/sport": filters.get("sport", "Виды спорта"),
+             "/tournament": filters.get("tournament", "Турниры"),
+             "/event": current.title if current else ""}[path]
+    detail = (f"<p>{escape(current.sport)} · {escape(current.tournament)} · "
+              f"{_STATUSES[current.status]}</p>"
+              f"<p>{escape(', '.join(current.participants))}</p>") if current else ""
     finished_notes = "".join(
         f"<li>{escape(card.title)} · Завершено</li>" for card in completed_cards
     )
@@ -139,27 +202,37 @@ def _page(calendar, at, session, completed, eligible, model):
 <body>
   <main>
     <header class="intro">
-      <h1>Рекомендации спортивных событий</h1>
+      <h1>{escape(title)}</h1>
+      {detail}
     </header>
     <div class="controls">
-      <form method="get" action="/">
+      <nav aria-label="Разделы каталога">
+        <a href="{url('/')}">Главная</a> <a href="{url('/live')}">Live</a>
+        <details><summary>Виды спорта</summary>{sport_links}</details>
+        <details><summary>Турниры</summary>{tournament_links}</details>
+      </nav>
+      <form method="get" action="{path}">
         {state}
         <fieldset><legend>Контекст сессии</legend>{options}</fieldset>
       </form>
-      <form method="get" action="/" id="finish-event">
+      <form method="get" action="{path}" id="finish-event">
         {state}<input type="hidden" name="session" value="{session}">
       </form>
       <a class="reset" href="/">Сбросить демонстрацию</a>
-      <p>Просмотр раздела «{sport}» · Компьютер</p>
+      <p>Контекст «{escape(actions[-1].sport if actions else _SESSIONS[session])}» · {device_label}</p>
     </div>
     <section id="calendar" aria-labelledby="calendar-title">
       <h2 id="calendar-title">Снимок календаря</h2>
       <p><time datetime="{at.isoformat()}">{timestamp}</time> · Допущено {len(result.candidates)}
         из {len(result.candidates) + len(result.excluded)} карточек</p>
+      <p>Турниров на входе {len({(card.sport, card.tournament) for card in input_cards})},
+        среди кандидатов {len({(item.card.sport, item.card.tournament) for item in result.candidates})},
+        в контекстной выдаче {len({(item.card.sport, item.card.tournament) for item in result.context})}</p>
+      {f"<p>Исключения. {explanation}</p>" if explanation else ""}
       {finished_list}
     </section>
     <div class="{layout}">{popularity}{base}{context}</div>
-    <p class="method">Открытий за 24 часа нет. Выдача по популярности следует расписанию.
+    <p class="method">{'Популярность учитывает открытия за предыдущие 24 часа.' if opened else 'Открытий за 24 часа нет. Выдача по популярности следует расписанию.'}
       {method}</p>
   </main>
 </body>
@@ -179,15 +252,30 @@ class _Handler(BaseHTTPRequestHandler):
         if target.path == "/demo.css":
             content = Path(__file__).with_name("demo.css").read_bytes()
             content_type = "text/css; charset=utf-8"
-        elif target.path == "/":
+        elif target.path in {"/", "/sport", "/tournament", "/live", "/event"}:
             params = parse_qs(target.query)
-            session = params.get("session", ["football"])[0]
+            session = params.get("session", ["none"])[0]
             completed = set(params.get("finished", []) + params.get("finish", []))
-            if session not in _SESSIONS or not completed.issubset(self.eligible):
+            opened = list(dict.fromkeys(params.get("opened", [])))
+            if session not in _SESSIONS or not completed.union(opened).issubset(self.eligible):
                 self.send_error(400)
                 return
+            current = None
+            if target.path == "/event":
+                event_id = params.get("event", [""])[0]
+                current = self.eligible.get(event_id)
+                if current is None or event_id in completed:
+                    self.send_error(404)
+                    return
+                opened = [event for event in opened if event != event_id] + [event_id]
+            filters = {name: params[name][0] for name in ("sport", "tournament") if name in params}
+            agent = self.headers.get("User-Agent", "").lower()
+            device = None
+            if "mozilla" in agent:
+                device = "mobile" if "mobile" in agent or "android" in agent else "desktop"
             content = _page(
                 self.calendar, self.at, session, completed, self.eligible, self.model,
+                target.path, filters, opened, current, device,
             ).encode("utf-8")
             content_type = "text/html; charset=utf-8"
         else:
