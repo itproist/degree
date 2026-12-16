@@ -1,0 +1,8 @@
+/.agents/skills/
+/.codex/
+/.env
+/.env.*
+/.venv/
+__pycache__/
+.pytest_cache/
+~$*.docx
