@@ -1,19 +1,47 @@
 """Локальная браузерная демонстрация выдачи спортивных событий."""
 
 import argparse
+import json
 from dataclasses import replace
 from datetime import datetime, timedelta
 from functools import partial
 from html import escape
+from math import isfinite
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-from .ranking import SAMPLE_AT, RankingRequest, SessionAction, load_catalog, rank, sample_catalog
+from .ranking import (
+    BASE_FEATURE_NAMES, CONTEXT_FEATURE_NAMES, DEVICE_SPORT_PREFIX, SAMPLE_AT, TIME_SPORT_PREFIX,
+    RankingRequest, SessionAction, load_catalog, rank, sample_catalog,
+)
 
 
 _SESSIONS = {"football": "Футбол", "hockey": "Хоккей"}
 _STATUSES = {"scheduled": "До начала", "live": "В эфире"}
+
+
+def _load_model(path):
+    with path.open(encoding="utf-8-sig") as file:
+        report = json.load(file)
+    try:
+        weights = report["training"]["weights"]
+        base, context = weights["base"], weights["context"]
+    except (TypeError, KeyError) as error:
+        raise ValueError("В отчёте нужны веса обученных моделей base и context") from error
+
+    for name, model, features, prefixes in (
+        ("base", base, BASE_FEATURE_NAMES, ()),
+        ("context", context, CONTEXT_FEATURE_NAMES, (TIME_SPORT_PREFIX, DEVICE_SPORT_PREFIX)),
+    ):
+        if not isinstance(model, dict) or not model:
+            raise ValueError(f"Модель {name} должна содержать веса признаков")
+        for feature, weight in model.items():
+            if feature not in features and not feature.startswith(prefixes):
+                raise ValueError(f"Неизвестный признак модели {name}: {feature}")
+            if type(weight) not in (int, float) or not isfinite(weight):
+                raise ValueError(f"Вес признака {name}.{feature} должен быть конечным числом")
+    return {"base_weights": base, "context_weights": context}
 
 
 def _ranking_section(ranking, title, items, model_version, local_zone, previous=None):
@@ -57,7 +85,7 @@ def _ranking_section(ranking, title, items, model_version, local_zone, previous=
       </section>"""
 
 
-def _page(calendar, at, session, completed, eligible):
+def _page(calendar, at, session, completed, eligible, model):
     sport = _SESSIONS[session]
     action = SessionAction(at - timedelta(minutes=1), sport=sport)
     completed_cards = [eligible[event_id] for event_id in sorted(completed)]
@@ -66,14 +94,26 @@ def _page(calendar, at, session, completed, eligible):
         at += timedelta(seconds=1)
         calendar += tuple(replace(card, received_at=at, status="finished")
                           for card in completed_cards)
-    result = rank(calendar, RankingRequest(at, device="desktop", actions=(action,)))
+    result = rank(calendar, RankingRequest(at, device="desktop", actions=(action,)), **model)
     popularity = _ranking_section(
         "popularity", "По популярности", result.popularity, result.model_versions["popularity"],
         at.tzinfo,
     )
+    base = _ranking_section(
+        "base", "Базовая модель", result.base, result.model_versions["base"], at.tzinfo,
+    ) if model else ""
+    layout = "rankings trained" if model else "rankings"
+    comparison = result.base if model else result.popularity
     context = _ranking_section(
         "context", "С учётом контекста", result.context, result.model_versions["context"],
-        at.tzinfo, previous={item.card.event_id: item.position for item in result.popularity},
+        at.tzinfo, previous={item.card.event_id: item.position for item in comparison},
+    )
+    method = (
+        "Базовая и контекстная модели используют веса из отчёта. "
+        "Сдвиг показывает изменение позиции относительно базовой модели."
+        if model else
+        "Контекстное правило работает без обученных весов. "
+        "Сдвиг показывает изменение позиции относительно выдачи по популярности."
     )
     options = "".join(
         f'<button name="session" value="{key}" aria-pressed="{str(key == session).lower()}">'
@@ -118,20 +158,20 @@ def _page(calendar, at, session, completed, eligible):
         из {len(result.candidates) + len(result.excluded)} карточек</p>
       {finished_list}
     </section>
-    <div class="rankings">{popularity}{context}</div>
+    <div class="{layout}">{popularity}{base}{context}</div>
     <p class="method">Открытий за 24 часа нет. Выдача по популярности следует расписанию.
-      Контекстное правило работает без обученных весов.
-      Сдвиг показывает изменение позиции относительно выдачи по популярности.</p>
+      {method}</p>
   </main>
 </body>
 </html>"""
 
 
 class _Handler(BaseHTTPRequestHandler):
-    def __init__(self, *args, calendar, at, eligible, **kwargs):
+    def __init__(self, *args, calendar, at, eligible, model, **kwargs):
         self.calendar = calendar
         self.at = at
         self.eligible = eligible
+        self.model = model
         super().__init__(*args, **kwargs)
 
     def do_GET(self):
@@ -146,7 +186,9 @@ class _Handler(BaseHTTPRequestHandler):
             if session not in _SESSIONS or not completed.issubset(self.eligible):
                 self.send_error(400)
                 return
-            content = _page(self.calendar, self.at, session, completed, self.eligible).encode("utf-8")
+            content = _page(
+                self.calendar, self.at, session, completed, self.eligible, self.model,
+            ).encode("utf-8")
             content_type = "text/html; charset=utf-8"
         else:
             self.send_error(404)
@@ -164,15 +206,17 @@ class _Handler(BaseHTTPRequestHandler):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, default=8000, help="Локальный порт (0 для автовыбора)")
+    parser.add_argument("--model", type=Path, help="Путь к отчёту эксперимента с весами моделей")
     parser.add_argument("--catalog", type=Path, help="Путь к каталогу JSON")
     parser.add_argument("--at", type=datetime.fromisoformat, default=SAMPLE_AT,
                         help="Время снимка ISO 8601 со смещением")
     args = parser.parse_args()
     try:
         calendar = load_catalog(args.catalog) if args.catalog else sample_catalog()
+        model = _load_model(args.model) if args.model else {}
         result = rank(calendar, RankingRequest(args.at))
         eligible = {entry.card.event_id: entry.card for entry in result.candidates}
-        handler = partial(_Handler, calendar=calendar, at=args.at, eligible=eligible)
+        handler = partial(_Handler, calendar=calendar, at=args.at, eligible=eligible, model=model)
         server = ThreadingHTTPServer(("127.0.0.1", args.port), handler)
     except (OSError, OverflowError, ValueError) as error:
         parser.error(str(error))

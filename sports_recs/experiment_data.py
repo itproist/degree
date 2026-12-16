@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from .ranking import CardVersion, RankingRequest, SessionAction
+from .ranking import CardVersion, RankingRequest, SessionAction, catalog_snapshot, parse_catalog
 
 
 SCENARIOS = ("context", "no-context", "seasonal", "noise")
@@ -97,8 +97,8 @@ def _synthetic_calendar(days):
             finished = CardVersion(
                 **fields, received_at=scheduled.starts_at + timedelta(hours=2), status="finished",
             )
-            cards.append((scheduled, live, finished))
-            versions.extend(cards[-1])
+            cards.extend((scheduled, live, finished))
+        versions.extend(cards)
         daily.append(cards)
     return tuple(versions), daily
 
@@ -146,9 +146,7 @@ def generate_dataset(*, seed: int = 42, scenario: str = "context", days: int = 7
                 requests.append(LoggedRequest(
                     request_id, request, session_start + timedelta(minutes=8), DATA_VERSION,
                 ))
-                snapshot = [max((card for card in history if card.received_at <= at),
-                                key=lambda card: card.received_at) for history in daily_versions]
-                eligible = [card for card in snapshot if card.status in {"scheduled", "live"}]
+                eligible, _ = catalog_snapshot(daily_versions, at)
                 visible = rng.sample(eligible, min(16, len(eligible)))
                 positions = {card.event_id: position for position, card in enumerate(visible, start=1)}
                 interactions.extend(Interaction(
@@ -166,17 +164,11 @@ def generate_dataset(*, seed: int = 42, scenario: str = "context", days: int = 7
                    START + timedelta(days=days))
 
 
-
-
 def load_dataset(path: str | Path) -> Dataset:
     """Прочитать журнал в формате, который сохраняет команда эксперимента."""
     with Path(path).open(encoding="utf-8-sig") as file:
         document = json.load(file)
-    versions = tuple(CardVersion(**{
-        **row,
-        "starts_at": datetime.fromisoformat(row["starts_at"]),
-        "received_at": datetime.fromisoformat(row["received_at"]),
-    }) for row in document["versions"])
+    versions = parse_catalog(document["versions"])
     requests = []
     for row in document["requests"]:
         fields = row["ranking"]

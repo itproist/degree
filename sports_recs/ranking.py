@@ -136,6 +136,18 @@ def _exclusion_reason(card):
     return None
 
 
+def catalog_snapshot(versions, at):
+    """Разделить последние известные версии по доступности для выдачи."""
+    eligible, excluded = [], []
+    for card in _snapshot(versions, at):
+        reason = _exclusion_reason(card)
+        if reason is None:
+            eligible.append(card)
+        else:
+            excluded.append(ExcludedCard(card, reason))
+    return tuple(eligible), tuple(excluded)
+
+
 def _order(cards, scores, k):
     ordered = sorted(cards, key=lambda card: (
         -scores[card.event_id], card.starts_at, card.event_id,
@@ -159,6 +171,12 @@ _CONTEXT_RULE = {
     "mobile_live": 0.10,
 }
 
+TIME_SPORT_PREFIX = "evening_sport:"
+DEVICE_SPORT_PREFIX = "mobile_sport:"
+
+BASE_FEATURE_NAMES = frozenset(_BASE_RULE) | {"participant_count"}
+CONTEXT_FEATURE_NAMES = BASE_FEATURE_NAMES | _CONTEXT_RULE.keys()
+
 
 def _features(card, request, popularity, prior_sport, prior_tournament, last_action):
     hours_until_start = (card.starts_at - request.at).total_seconds() / 3600
@@ -181,12 +199,20 @@ def _features(card, request, popularity, prior_sport, prior_tournament, last_act
         ),
         "evening_near_start": evening * base["starts_soon"],
         "mobile_live": (request.device == "mobile") * base["is_live"],
+        f"{TIME_SPORT_PREFIX}{card.sport}": float(evening),
+        f"{DEVICE_SPORT_PREFIX}{card.sport}": float(request.device == "mobile"),
     }
     return Candidate(card, base, context)
 
 
-def _weighted_score(features, weights):
-    return sum(value * weights.get(name, 0.0) for name, value in features.items())
+def score_candidates(candidates, feature_set, weights, k):
+    """Ранжировать кандидатов по весам из указанного набора признаков."""
+    scores = {
+        item.card.event_id: sum(value * weights.get(name, 0.0)
+                                for name, value in getattr(item, feature_set).items())
+        for item in candidates
+    }
+    return _order((item.card for item in candidates), scores, k)
 
 
 def _opening_counts(openings, request, known_cards):
@@ -217,8 +243,9 @@ def rank(
     context_weights: Mapping[str, float] | None = None,
 ) -> RankingResult:
     """Вернуть три выдачи и признаки из общего снимка на момент запроса."""
-    snapshot = _snapshot(versions, request.at)
-    known_cards = {card.event_id: card for card in snapshot}
+    cards, excluded = catalog_snapshot(versions, request.at)
+    known_cards = {card.event_id: card for card in cards}
+    known_cards.update((item.card.event_id, item.card) for item in excluded)
     counts, sports, tournaments = _opening_counts(openings, request, known_cards)
     last_action = max(
         (action for action in request.actions
@@ -227,35 +254,22 @@ def rank(
         default=None,
     )
 
-    candidates, excluded = [], []
-    for card in snapshot:
-        reason = _exclusion_reason(card)
-        if reason is None:
-            candidates.append(_features(
-                card, request, counts[card.event_id], sports[card.sport],
-                tournaments[card.sport, card.tournament], last_action,
-            ))
-        else:
-            excluded.append(ExcludedCard(card, reason))
-
-    cards = [candidate.card for candidate in candidates]
+    candidates = tuple(
+        _features(card, request, counts[card.event_id], sports[card.sport],
+                  tournaments[card.sport, card.tournament], last_action)
+        for card in cards
+    )
     base_rule = _BASE_RULE if base_weights is None else base_weights
     context_rule = _CONTEXT_RULE if context_weights is None else context_weights
     popularity = _order(cards, {card.event_id: float(counts[card.event_id])
                                 for card in cards}, request.k)
-    base = _order(cards, {item.card.event_id: _weighted_score(item.base_features, base_rule)
-                          for item in candidates}, request.k)
-    context = _order(
-        cards,
-        {item.card.event_id: _weighted_score(item.context_features, context_rule)
-         for item in candidates},
-        request.k,
-    )
+    base = score_candidates(candidates, "base_features", base_rule, request.k)
+    context = score_candidates(candidates, "context_features", context_rule, request.k)
     return RankingResult(
         popularity=popularity,
         base=base,
-        excluded=tuple(excluded),
-        candidates=tuple(candidates),
+        excluded=excluded,
+        candidates=candidates,
         context=context,
         model_versions={
             "popularity": "popularity-24h-v1",
@@ -265,10 +279,8 @@ def rank(
     )
 
 
-def load_catalog(path: str | Path) -> tuple[CardVersion, ...]:
-    """Прочитать массив версий карточек из JSON."""
-    with Path(path).open(encoding="utf-8-sig") as file:
-        rows = json.load(file)
+def parse_catalog(rows: object) -> tuple[CardVersion, ...]:
+    """Проверить и разобрать записи каталога из JSON."""
     if not isinstance(rows, list):
         raise ValueError("Каталог должен быть массивом версий карточек")
     versions = []
@@ -288,6 +300,12 @@ def load_catalog(path: str | Path) -> tuple[CardVersion, ...]:
         except (AttributeError, KeyError, TypeError, ValueError) as error:
             raise ValueError(f"Ошибка каталога в записи {index} ({error})") from error
     return tuple(versions)
+
+
+def load_catalog(path: str | Path) -> tuple[CardVersion, ...]:
+    """Прочитать массив версий карточек из JSON."""
+    with Path(path).open(encoding="utf-8-sig") as file:
+        return parse_catalog(json.load(file))
 
 
 SAMPLE_AT = datetime.fromisoformat("2026-12-16T18:00:00+03:00")
