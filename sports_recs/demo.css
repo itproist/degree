@@ -1,0 +1,179 @@
+:root {
+    color-scheme: light;
+    font-family: system-ui, sans-serif;
+    color: #172521;
+    background: #f0f3f0;
+    --quiet: #465751;
+    --line: #d7e0da;
+    --green: #165741;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+main {
+    max-width: 76rem;
+    margin-inline: auto;
+    padding: clamp(0.75rem, 3vw, 2.5rem);
+}
+
+h1, h2, h3, p { margin: 0; }
+
+.intro {
+    padding: clamp(1.5rem, 4vw, 3rem);
+    color: #fff;
+    background: #16392f;
+    border-radius: 1.25rem 1.25rem 0 0;
+}
+
+h1 {
+    max-width: 25ch;
+    font-size: clamp(1.7rem, 5vw, 2.9rem);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+}
+
+.controls, #calendar {
+    background: #fff;
+    padding: clamp(1rem, 3vw, 1.5rem) clamp(1rem, 4vw, 3rem);
+}
+
+.controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 0.6rem 1rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.controls p, #calendar p, .method {
+    color: var(--quiet);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+fieldset { margin: 0; padding: 0; border: 0; }
+legend { padding: 0 0 0.5rem; font-weight: 700; }
+#finish-event { display: none; }
+
+button {
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    background: #fff;
+    color: inherit;
+    padding: 0.55rem 0.8rem;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.controls button + button { margin-left: 0.4rem; }
+button:hover { background: #e8f2ec; }
+
+button[aria-pressed="true"] {
+    background: var(--green);
+    border-color: var(--green);
+    color: #fff;
+}
+
+:focus-visible { outline: 2px solid #006753; outline-offset: 3px; }
+
+.reset {
+    color: var(--green);
+    padding-block: 0.55rem;
+    font-weight: 650;
+    text-underline-offset: 0.2em;
+}
+
+#calendar { border-radius: 0 0 1.25rem 1.25rem; }
+#calendar h2 { margin-bottom: 0.25rem; font-size: 1rem; }
+
+#calendar ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.15rem;
+    color: var(--quiet);
+    font-size: 0.9rem;
+}
+
+.rankings {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 1rem;
+    margin-block: 1.25rem 0.8rem;
+}
+
+.rankings section {
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    background: #fff;
+}
+
+.rankings header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.3rem 0.75rem;
+    padding: 1rem 1.15rem;
+    border-bottom: 1px solid var(--line);
+    background: #f8faf8;
+}
+
+#context header { background: #e1efe6; }
+.rankings h2 { font-size: 1.15rem; }
+.rankings code { color: var(--quiet); font-size: 0.75rem; }
+.rankings ol { list-style: none; margin: 0; padding: 0; }
+
+.rankings li {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr) auto;
+    align-items: start;
+    gap: 0.75rem;
+    min-height: 6rem;
+    padding: 0.85rem 1.15rem;
+}
+
+.rankings li + li { border-top: 1px solid var(--line); }
+
+.position {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 0.5rem;
+    background: #eef2ef;
+    color: #254237;
+    font-weight: 700;
+}
+
+.event { overflow-wrap: anywhere; }
+.event h3 { margin-block: 0.15rem; font-size: 1rem; }
+.event small, .event p { color: var(--quiet); font-size: 0.8rem; }
+
+.metrics {
+    display: grid;
+    justify-items: end;
+    gap: 0.3rem;
+    color: var(--quiet);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.8rem;
+}
+
+.metrics strong { color: #172521; }
+.delta { padding: 0.15rem 0.35rem; border-radius: 0.25rem; }
+.delta.moved { color: #0e4b36; background: #e1efe6; font-weight: 700; }
+.finish { padding: 0.28rem 0.45rem; color: var(--green); }
+.empty { padding: 1rem 1.15rem; color: var(--quiet); }
+
+@media (max-width: 49rem) {
+    .rankings { grid-template-columns: minmax(0, 1fr); }
+    .rankings li { min-height: auto; }
+}
+
+@media (max-width: 29rem) {
+    .controls { grid-template-columns: minmax(0, 1fr); }
+    .controls .reset { grid-row: 3; justify-self: start; }
+    .rankings li { padding-inline: 0.7rem; gap: 0.45rem; }
+}
