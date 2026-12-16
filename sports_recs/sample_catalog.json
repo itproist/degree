@@ -1,0 +1,40 @@
+[
+  {
+    "event_id": "football-1",
+    "sport": "Футбол",
+    "tournament": "Северная футбольная лига",
+    "title": "Север — Маяк",
+    "participants": ["Север", "Маяк"],
+    "starts_at": "2026-12-16T18:30:00+03:00",
+    "received_at": "2026-12-16T17:00:00+03:00"
+  },
+  {
+    "event_id": "hockey-1",
+    "sport": "Хоккей",
+    "tournament": "Ледовый кубок",
+    "title": "Барсы — Полюс",
+    "participants": ["Барсы", "Полюс"],
+    "starts_at": "2026-12-16T19:00:00+03:00",
+    "received_at": "2026-12-16T17:00:00+03:00"
+  },
+  {
+    "event_id": "ski-1",
+    "sport": "Лыжные гонки",
+    "tournament": "Кубок перевала",
+    "title": "Спринт",
+    "participants": ["М. Лесова", "А. Полянская", "В. Горная"],
+    "starts_at": "2026-12-16T20:00:00+03:00",
+    "received_at": "2026-12-16T17:00:00+03:00",
+    "format": "multiple"
+  },
+  {
+    "event_id": "ski-season",
+    "sport": "Лыжные гонки",
+    "tournament": "Кубок перевала",
+    "title": "Общий зачёт",
+    "participants": [],
+    "starts_at": "2026-12-31T20:00:00+03:00",
+    "received_at": "2026-12-16T17:00:00+03:00",
+    "kind": "season_outcome"
+  }
+]
