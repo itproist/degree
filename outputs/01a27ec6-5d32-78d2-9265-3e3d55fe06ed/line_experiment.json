@@ -13,11 +13,11 @@
     "test": {
       "context_minus_base": {
         "confidence_interval_95": [
-          -0.016329543410856736,
-          0.031122179611465926
+          -0.016571492295214926,
+          0.035950345994477675
         ],
         "mrr_difference": 0.007563373608149728,
-        "sessions": 79
+        "users": 59
       },
       "coverage": {
         "eligible_tournament_rate": 1.0,
