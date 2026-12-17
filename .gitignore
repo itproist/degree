@@ -6,5 +6,12 @@ __pycache__/
 ~$*.docx
 *.inspect.ndjson
 /quality.json
+/outputs/thesis/*
+!/outputs/thesis/ВКР — таблицы по образцу.docx
+!/outputs/thesis/ВКР — таблицы по образцу.pdf
+/outputs/defense/*
+!/outputs/defense/Защита ВКР — Максим Склянин (автопоказ).pptx
+!/outputs/defense/Доклад — Максим Склянин (обновлённый).docx
+!/outputs/defense/Вопросы комиссии — Максим Склянин.docx
 /quick.json
 /quick.json`
