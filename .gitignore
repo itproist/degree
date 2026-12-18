@@ -6,9 +6,7 @@ __pycache__/
 *.inspect.ndjson
 /quality.json
 /outputs/thesis/*
-!/outputs/thesis/ВКР — таблицы по образцу.pdf
 /outputs/defense/*
-!/outputs/defense/Защита ВКР — Максим Склянин (редактируемая).pptx
 /quick.json
 /quick.json`
 *.doc
