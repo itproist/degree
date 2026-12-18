@@ -4,8 +4,8 @@
 
 ```console
 python -m sports_recs evaluate --output outputs/project-vkr --scenario context --trees
-python -m sports_recs evaluate --output outputs/project-vkr-control --scenario no-context --trees
-python -m sports_recs study --analysis-models --output outputs/vkr-analysis/weekly --weeks 3
+python -m sports_recs evaluate --output outputs/recheck/project-vkr-control --scenario no-context --trees
+python -m sports_recs study --analysis-models --output outputs/recheck/weekly --weeks 3
 python -m sports_recs study --input bookmaker-log.json --output outputs/operator-evaluation --weeks 3
 python -m sports_recs inspect-requests --input bookmaker-log.json --request-id request-1 --output request-audit.json
 ```
@@ -117,10 +117,10 @@ python -m sports_recs inspect-requests --input bookmaker-log.json --request-id r
 | Выбор с контекстом | 114 | 26,3% | 49,1% | +22,81 [14,29; 31,36] |
 | Выбор по долгосрочному интересу | 114 | 29,8% | 27,2% | −2,63 [−4,55; 0,00] |
 
-В первом сценарии удаление действий сессии снизило Hit Rate@5 с 49,1% до 22,8%. Удаление признаков времени подняло показатель до 51,8%. Этот результат относится к конкретному генератору, одному зерну и восьми тестовым клиентам в каждом сценарии. Для оценки гипотезы по клиентам букмекера нужна разрешённая выгрузка. [Отчёт основного сценария](../outputs/project-vkr/report.md) · [Отчёт контроля](../outputs/project-vkr-control/report.md).
+В первом сценарии удаление действий сессии снизило Hit Rate@5 с 49,1% до 22,8%. Удаление признаков времени подняло показатель до 51,8%. Этот результат относится к конкретному генератору, одному зерну и восьми тестовым клиентам в каждом сценарии. Для оценки гипотезы по клиентам букмекера нужна разрешённая выгрузка. [Отчёт основного сценария](../outputs/project-vkr/report.md).
 
-В трёх отложенных неделях слабого сценария контекст прибавил линейной модели от 9,90 до 14,71 п. п. Hit Rate@5, сильного — от 18,81 до 35,29 п. п. Без зависимости выбора от контекста оценки разностей у линейной модели составили от −4,12 до −0,98 п. п., все недельные интервалы включали ноль. Сильный сценарий показал преимущество деревьев с контекстом над линейной контекстной моделью по точечной оценке на каждой неделе. Только в первой неделе интервал разности лежал выше нуля. [Недельное сравнение](../outputs/vkr-robustness/weekly/report.md).
+Итоговые результаты за три отложенные недели приведены в [отчёте недельного прогона 42](../outputs/vkr-analysis/repeated/runs/weekly-42/report.md).
 
-По книге со смоделированными ставками на реальные матчи оценено 15 запросов. Популярность различала кандидатов во всех 15. Линейные модели показали Hit Rate@5 33,33% в обеих версиях. У деревьев этот показатель составил 26,67% по истории и 20,00% с контекстом. [Отчёт по Excel](../outputs/01a28081-3298-7480-8c7a-c5ed31b0d31b/experiment/report.md) · [Восстановление трёх запросов](../outputs/vkr-robustness/request-audit.json).
+Итоговая оценка на журнале со смоделированными ставками включает 15 запросов. Метрики и примеры выдачи приведены в [отчёте по моделям](../outputs/vkr-analysis/models/report.md), а результаты повторных запусков — в [таблицах эксперимента](../outputs/vkr-analysis/repeated/Таблицы%20экспериментальной%20главы.md).
 
 [Ранние проверки по открытиям карточек](early-opening-evaluation.md) сохранены как приложение к истории проекта.
