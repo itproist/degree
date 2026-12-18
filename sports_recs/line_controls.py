@@ -104,7 +104,6 @@ def check_line(data, request_id, *, copied_versions=None):
                permissions[origin.user_id]),
         _point(data.versions, origin, index, restricted, at, control, True, "Контрольный профиль"),
     ])
-    # Check that the fixtures actually exercise the intended difference, not just removal.
     starts_under_scheduled_flag = all(point["status"] == "scheduled" and point["available_in_version"]
                                       for point in startup["points"])
     startup["passed"] = startup["passed"] and starts_under_scheduled_flag

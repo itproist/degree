@@ -121,7 +121,6 @@ def build_features(calendar, request, index, half_life, *, history_calendar=(), 
         from .analysis_models import sport_probabilities
 
         probabilities = sport_probabilities(known, index.bets, history, request.at, sport, action_sport)
-        # Only signals for sports that can affect this request contribute to the weight.
         candidate_sports = sorted({candidate.card.sport for candidate in candidates})
         evidence = sum(action_sport[sport] for sport in candidate_sports)
         candidates = [replace(candidate, interest=probabilities[candidate.card.sport],

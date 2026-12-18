@@ -138,7 +138,6 @@ def main():
         parser.error("Укажите прошедшее время со смещением UTC")
     try:
         document = fetch_snapshot(at, days=args.days, archived=args.as_of is not None)
-        # Exclusive creation keeps a checked-in snapshot or user file safe.
         with args.output.open("x", encoding="utf-8") as file:
             json.dump(document, file, ensure_ascii=False, indent=2)
             file.write("\n")

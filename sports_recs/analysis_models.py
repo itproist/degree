@@ -116,7 +116,6 @@ def score_parts(candidate, model):
         if candidate.interest is None:
             raise ValueError("Для анализа интересов нужны вероятности по видам спорта")
         bayes, long, short = candidate.interest
-        # A small calendar term orders matches of the same sport by proximity.
         calendar = 0.03 * candidate.base_features["near_start"]
         if kind == "bayes":
             return {"prior": bayes, "calendar": calendar}

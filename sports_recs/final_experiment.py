@@ -74,12 +74,10 @@ def delay_experiment(rows, data, index, *, seed):
         if not candidates or query.target not in {item.card.event_id for item in candidates}:
             continue
         order = recommend(candidates, {"fixed": FIXED})["fixed"]
-        # A traceable, deterministic choice independent of the actual bet.
         draw = sha256(f"{seed}:{query.request_id}".encode()).digest()
         age = WITHDRAWAL_AGES[draw[0] % len(WITHDRAWAL_AGES)]
         withdrawn = order[draw[1] % len(order)].card
         effective = at - timedelta(minutes=age)
-        # An injected change must follow the latest version of the chosen card.
         if effective <= withdrawn.received_at:
             continue
         source_ids = {item.card.event_id for item in candidates} - {withdrawn.event_id}
