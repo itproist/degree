@@ -1,20 +1,17 @@
 # Команды проекта
 
-Запускайте команды в PowerShell из корня репозитория. Требуется Python 3.11 или новее. Новые отчёты сохраняются в `outputs/recheck`.
+## Файлы Excel
 
-## Подготовка
-
-Для команд с Excel установите openpyxl и укажите пути к своим локальным копиям исходного журнала и аналитической книги. Файлы Excel в репозитории отсутствуют. Недельный эксперимент и тесты можно запускать без них.
+Для расчётов использую исходный журнал ставок и аналитическую книгу со сценариями.
 
 ```powershell
-python -m pip install openpyxl
 $journal = "C:/data/Журнал спортивных ставок.xlsx"
 $analysis = "C:/data/Анализ моделей и спортивной линии.xlsx"
 ```
 
-## Оценка моделей на журнале Excel
+## Оценка моделей
 
-Обучить модели и сохранить результаты сравнения в Markdown и JSON.
+Обучаю модели на журнале ставок и сравниваю их результаты.
 
 ```powershell
 python -m sports_recs evaluate --input $journal --trees --analysis-models --seed 42 --output outputs/recheck/models
@@ -22,7 +19,7 @@ python -m sports_recs evaluate --input $journal --trees --analysis-models --seed
 
 ## Разбор запроса R-20-2-3
 
-Воспроизвести выдачу по сохранённой модели и проверить изменения спортивной линии по сценариям из аналитической книги.
+Воспроизвожу выдачу для запроса и проверяю, как она меняется при обновлении спортивной линии.
 
 ```powershell
 python -m sports_recs replay-line --input $journal --model-report outputs/recheck/models/report.json --request-id R-20-2-3 --output outputs/recheck/line
@@ -31,7 +28,7 @@ python -m sports_recs check-line --input $journal --scenario-workbook $analysis 
 
 ## Недельный эксперимент
 
-Сравнить модели на трёх смоделированных неделях.
+Сравниваю модели на трёх смоделированных неделях.
 
 ```powershell
 python -m sports_recs study --analysis-models --weeks 3 --seed 42 --output outputs/recheck/weekly
@@ -39,7 +36,7 @@ python -m sports_recs study --analysis-models --weeks 3 --seed 42 --output outpu
 
 ## Итоговый расчёт
 
-Сформировать итоговый отчёт эксперимента на исходном журнале.
+Формирую итоговый отчёт эксперимента на исходном журнале.
 
 ```powershell
 python -m sports_recs.final_experiment --input $journal --output outputs/recheck/experiment.json
@@ -47,7 +44,7 @@ python -m sports_recs.final_experiment --input $journal --output outputs/recheck
 
 ## Тесты
 
-Проверить работу прототипа.
+Проверяю работу прототипа.
 
 ```powershell
 python -m unittest discover -s tests
